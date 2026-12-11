@@ -57,7 +57,7 @@ Every agent writes under its own `agent_id` (intake, risk, decision, auditor, li
 ## Data
 
 - **Applications**: HMDA 2023 public Loan/Application Register for Vermont, home purchase, actions 1 (originated) and 3 (denied), downloaded from the FFIEC/CFPB HMDA Data Browser (`data/raw/`, SHA-256 `849147f5…0d46ba`). `data/sample.py` keeps conventional, first-lien, principal-residence files with income and property value present (3,628 rows) and draws 60 with a fixed seed, stratified by the clause the policy would apply.
-- **Policy**: `knowledge/prescreen_policy.md` is an illustrative pre-screen policy built from public thresholds: Fannie Mae Selling Guide B3-6-02 (DTI 36 / 45 / 50 %), a 97 % LTV ceiling, and the FHFA 2023 conforming loan limit ($726,200). It is not any lender's real policy.
+- **Policy**: `knowledge/prescreen_policy.md` is an illustrative pre-screen policy built from public thresholds: Fannie Mae Selling Guide B3-6-02 (DTI 36 / 45 / 50%), a 97% LTV ceiling, and the FHFA 2023 conforming loan limit ($726,200). It is not any lender's real policy.
 
 ## Experiment
 
@@ -85,12 +85,12 @@ Full tables, per-run numbers and every promoted rule: [`results/results.md`](res
 
 Mean of 3 runs, range in brackets. What the numbers say:
 
-1. **Without a gate, 40 % of decisions leave the team unexplainable.** With no gate the team releases every decision, and a first-time reader with two minutes gets 40 % of them wrong on at least one of the four questions. A hand-written style guide brings that to 29 %. With the gate it is 0 %. Those files are held instead: about 10 of 60 per run go to a human.
-2. **Shared memory is what makes the gate cheaper to pass.** The gate-only arm and Cold Read run the same gate and the same resume. The only difference is that Cold Read keeps the critic's rules and promotes them. First-try pass rises from 57.8 % to 67.8 %, with no overlap between the run ranges. Files held for a human drop from 14 to 10 per run.
-3. **The rules move the answer up, they don't shorten the trace.** Every promoted rule says some version of "outcome, clause, figures and what-if first". With Cold Read the traces get longer (710 words against 654), and the what-if question improves most: 66.7 % → 75.6 %. On the stored traces of run 1, cutting at word 476 costs the baseline traces 21.7 points (whole trace 80.0 %, cut 58.3 %) and costs the Cold Read traces nothing (71.7 % both ways). With no trace at all the reader gets 0 % right.
-4. **A hand-written guide is still a strong baseline.** It has the best first-try rate overall (71.1 %) because it cuts length. Putting it under Cold Read gave the best late block (files 41-60: 81.7 %) at $0.15 per 100 decisions.
+1. **Without a gate, 40% of decisions leave the team unexplainable.** With no gate the team releases every decision, and a first-time reader with two minutes gets 40% of them wrong on at least one of the four questions. A hand-written style guide brings that to 29%. With the gate it is 0%. Those files are held instead: about 10 of 60 per run go to a human.
+2. **Shared memory makes the gate cheaper to pass.** The gate-only arm and Cold Read run the same gate and the same resume. The only difference is that Cold Read keeps the critic's rules and promotes them. First-try pass rises from 57.8% to 67.8%, with no overlap between the run ranges. Files held for a human drop from 14 to 10 per run.
+3. **The rules move the answer up, they don't shorten the trace.** Every promoted rule says some version of "outcome, clause, figures and what-if first". With Cold Read the traces get longer (710 words against 654), and the what-if question improves most: 66.7% → 75.6%. On the stored traces of run 1, cutting at word 476 costs the baseline traces 21.7 points (whole trace 80.0%, cut 58.3%) and costs the Cold Read traces nothing (71.7% both ways). With no trace at all the reader gets 0% right.
+4. **A hand-written guide is still a strong baseline.** It has the best first-try rate overall (71.1%) because it cuts length. Putting it under Cold Read gave the best late block (files 41-60: 81.7%) at $0.15 per 100 decisions.
 
-The team's decision matched the policy-as-code in 97.2-98.9 % of files in every arm, so the gate is testing explanations, not catching wrong answers.
+The team's decision matched the policy-as-code in 97.2-98.9% of files in every arm, so the gate measures how well a mostly correct decision is explained.
 
 ### Limits
 

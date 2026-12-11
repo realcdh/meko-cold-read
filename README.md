@@ -90,7 +90,7 @@ Mean of 3 runs, range in brackets. What the numbers say:
 3. **The rules move the answer up; they don't shorten the trace.** Every promoted rule says some version of "outcome, clause, figures and what-if first". Cold Read traces get longer (710 words against 654), and the what-if question improves most: 66.7% to 75.6%. On the stored traces of run 1, the 476-word cut drops the baseline from 80.0% (whole trace) to 58.3%. For the Cold Read traces the pass rate is 71.7% either way, though 7 files pass only with the cut and 7 only without it, and the whole Cold Read trace reads worse than the whole baseline trace. With no trace at all the reader gets 0% right.
 4. **A hand-written guide is still a strong baseline.** It has the best first-try rate overall (71.1%) because it cuts length. Putting it under Cold Read gave the best late block (files 41-60: 81.7%) at $0.15 per 100 decisions.
 
-The team's decision matched the policy-as-code in 97.2-98.9% of files in every arm. Across all runs, 5 decisions released through the gate differed from the policy; the gate tests the explanation, not the answer.
+The team's decision matched the policy-as-code in 97.2-98.9% of files in every arm. Across all runs, 5 decisions released through the gate differed from the policy; a decision that disagrees with the policy still passes if the reader can explain it.
 
 ### Limits
 

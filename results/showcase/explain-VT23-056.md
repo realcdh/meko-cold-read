@@ -1,12 +1,12 @@
 # Explain this decision: VT23-056
 
-**Outcome:** Your loan application (VT23-056) was denied.
+Outcome: Your application (VT23-056) was denied.
 
-**Why:** The policy has a hard limit: applications with a debt-to-income ratio (DTI, the share of your income going to debt payments) of 50% or more are denied. Your DTI was reported as 50%-60%, which counts as 50% or more. Your loan amount ($155,000) and loan-to-value ratio (LTV, loan as a share of property value: 79.5%) were both within limits, and income ($79,000) was reported.
+Why: The main reason is the debt-to-income rule (clause PS-2). Debt-to-income (DTI) is the share of your monthly income that goes to debt payments. Your reported DTI is 50% to 60%, and the policy refuses applications at or above 50%. Your loan is $155,000 on a $195,000 property, giving a loan-to-value (LTV) of 80%, which is within limits. Your income is $79,000 a year.
 
-**What would change it:** If your DTI were below 50% but at least 45%, the file would go to manual review. Below 45%, it would be approved.
+What would change it: A reported DTI below 50% would stop this rule from applying. Because the policy also refers applications in the 45%-to-under-50% band for further review, a DTI of 45% or lower would be needed to avoid review.
 
-**Which agent did what:** The intake agent checked completeness and normalised the figures. The risk agent checked each policy clause and confirmed the DTI limit was triggered. The decision agent applied the denial rule. Your age was not a factor in this decision.
+Which agent did what: The intake agent checked the file and recorded the figures. The risk agent confirmed that only the DTI rule applied and assessed what would change the result. The decision agent issued the denial.
 
 ---
-Built from the Meko trace (conversations 016a250646b4e53aa873409e08728163, 28220fd9676255d7a68b6a904be0942e, 9f096d62dd6d90c0c41124b8825947e8) by the explainer agent.
+Built from the Meko trace (conversations 166a297a7126174fa1710745fe309f92, fe8e6cac850829ef869420263174787f, 093ba60adedd9dcccf93fc1c7a99547a) by the explainer agent.

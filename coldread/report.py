@@ -1,5 +1,6 @@
 """Aggregate results/runs/*.jsonl into results/summary.json and results/results.md."""
 import json
+import random
 import statistics as st
 from collections import defaultdict
 from pathlib import Path
@@ -35,6 +36,10 @@ def arm_stats(seeds):
         for b in (1, 2, 3):
             br = [r for r in rows if r["batch"] == b]
             d[f"batch{b}"] = pct(sum(r["first"]["pass"] for r in br) / len(br)) if br else None
+        early = [r for r in rows if r["i"] <= 12]
+        late = [r for r in rows if r["i"] > 12]
+        d["early"] = pct(sum(r["first"]["pass"] for r in early) / len(early))
+        d["late"] = pct(sum(r["first"]["pass"] for r in late) / len(late))
         for q in QS:
             d[q] = pct(sum(r["first"][q] for r in rows) / len(rows))
         d["words"] = round(st.mean(r["words_full"] for r in rows))
@@ -51,6 +56,7 @@ def arm_stats(seeds):
         d["seconds_per_decision"] = round(st.mean(r["seconds"] for r in rows), 1)
         d["learnings_added"] = sum(1 for r in rows if r.get("learning") and r["learning"]["event"] == "added")
         d["promoted"] = sum(1 for r in rows if r.get("learning") and r["learning"].get("promoted"))
+        d["merged"] = sum(1 for r in rows if r.get("learning") and r["learning"].get("event") == "merged")
         d["hmda_agree"] = pct(sum((r["team"][0] == "DENY") == (r["hmda_action"] == "denied") for r in rows) / len(rows))
         per_seed.append(d)
     keys = [k for k in per_seed[0] if k not in ("seed",)]
@@ -60,6 +66,24 @@ def arm_stats(seeds):
         mean[k] = round(st.mean(vals), 3 if k == "cost_per_100" else 1) if vals else None
         mean[k + "_range"] = [round(min(vals), 1), round(max(vals), 1)] if vals else None
     return {"per_seed": per_seed, "mean": mean}
+
+
+def diff_ci(a, b, key, reps=10000):
+    """Mean of arm a minus mean of arm b over runs, with a 95% bootstrap interval (runs resampled within each arm)."""
+    va = [d[key] for d in a["per_seed"]]
+    vb = [d[key] for d in b["per_seed"]]
+    rnd = random.Random(0)
+    boots = sorted(st.mean(rnd.choices(va, k=len(va))) - st.mean(rnd.choices(vb, k=len(vb))) for _ in range(reps))
+    return round(st.mean(va) - st.mean(vb), 1), round(boots[int(0.025 * reps)], 1), round(boots[int(0.975 * reps)], 1)
+
+
+COMPARE = [("coldread", "gate", "first_pass", "First-try pass, all files"),
+           ("coldread", "gate", "late", "First-try pass, files 13-60"),
+           ("coldread", "gate", "early", "First-try pass, files 1-12 (few or no shared rules yet)"),
+           ("coldread", "gate", "held", "Files held for a human, per run of 60"),
+           ("guide+coldread", "guide", "released_unexplained", "Released but not explainable (guide with and without the gate)"),
+           ("guide+coldread", "guide", "first_pass", "First-try pass, all files"),
+           ("guide+coldread", "coldread", "first_pass", "First-try pass, all files")]
 
 
 def readers():
@@ -75,6 +99,11 @@ def readers():
     return out
 
 
+def runs_label(runs):
+    ns = sorted({len(v) for v in runs.values()})
+    return f"{ns[0]} runs" if len(ns) == 1 else f"{ns[0]}-{ns[-1]} runs"
+
+
 def main():
     runs = load()
     summary = {"arms": {a: arm_stats(runs[a]) for a in ARMS if a in runs}, "readers": readers()}
@@ -87,8 +116,8 @@ def main():
                               "text": f"[{r['note']['role']}] {r['note']['rule']}", "support": r["learning"]["support"]})
     summary["promoted_rules"] = rules
     L = ["# Results", "", "60 HMDA 2023 Vermont home-purchase applications per run, in the same order; "
-         "3 runs (seeds) per arm; Claude Haiku 5.5 for every agent; Meko 1.20261210.0 local. "
-         "Mean of the 3 runs, range in brackets.", "",
+         f"{runs_label(runs)} per arm; Claude Haiku 5.5 for every agent, model calls not seeded; Meko 1.20261210.0 local. "
+         "Mean over runs, range in brackets.", "",
          "| Arm | Cold-read pass, first try | Files 1-20 | Files 21-40 | Files 41-60 | Trace words | Over 2-min budget | Released and explainable | Released, not explainable | Held for a human (of 60) | Tokens / decision | $ / 100 decisions |",
          "|---|---|---|---|---|---|---|---|---|---|---|---|"]
     for a, s in summary["arms"].items():
@@ -114,6 +143,16 @@ def main():
         summary["arms"][a]["early_late_off"] = [pct(sum(r["first"]["pass"] for r in early) / len(early)),
                                                  pct(sum(r["first"]["pass"] for r in late) / len(late)), off]
         L.append(f"| {LABEL[a]} | {summary['arms'][a]['early_late_off'][0]:.1f}% | {summary['arms'][a]['early_late_off'][1]:.1f}% | {off} of {len(rows)} |")
+    summary["compare"] = []
+    L += ["", "Differences between arms (mean over runs, 95% bootstrap interval over runs):", "",
+          "| Comparison | Measure | Difference | 95% interval |", "|---|---|---|---|"]
+    for a, b, key, label in COMPARE:
+        if not key or a not in summary["arms"] or b not in summary["arms"]:
+            continue
+        d, lo, hi = diff_ci(summary["arms"][a], summary["arms"][b], key)
+        summary["compare"].append({"a": a, "b": b, "key": key, "diff": d, "lo": lo, "hi": hi})
+        unit = "" if key == "held" else " pts"
+        L.append(f"| {LABEL[a]} vs {LABEL[b]} | {label} | {d:+.1f}{unit} | {lo:+.1f} to {hi:+.1f} |")
     used_after = {}
     for a in ("coldread", "guide+coldread"):
         for seed, rs in runs.get(a, {}).items():
@@ -130,7 +169,7 @@ def main():
             L.append(f"| {k} | {v['no_trace']}% | {v['capped']}% | {v['full_trace']}% |")
     if rules:
         L += ["", "Learnings written and promoted (mean per run): " + "; ".join(
-            f"{LABEL[a]} {summary['arms'][a]['mean']['learnings_added']} written, {summary['arms'][a]['mean']['promoted']} promoted"
+            f"{LABEL[a]} {summary['arms'][a]['mean']['learnings_added']} written, {summary['arms'][a]['mean']['promoted']} promoted, {summary['arms'][a]['mean']['merged']} folded into a rule already shared"
             for a in ("coldread", "guide+coldread") if a in summary["arms"]), "",
               "Rules promoted to collective memory:", ""]
         for r in rules:

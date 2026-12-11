@@ -1,12 +1,18 @@
 #!/bin/sh
-# Reproduce every number in results/results.md (15 runs in parallel: about 40 minutes on a laptop, about $1.50 of Claude Haiku 5.5).
+# Reproduce every number in results/results.md (50 runs, 10 per arm, in two parallel waves: about 2 hours on a laptop, about $5 of Claude Haiku 5.5).
 # Needs: a running Meko (`meko start`), ANTHROPIC_API_KEY, Python 3.10+ (standard library only).
 set -e
 cd "$(dirname "$0")"
 python3 data/sample.py            # 60 applications from the public HMDA file (fixed seed)
 mkdir -p results/runs results/logs
-for arm in baseline guide gate coldread guide+coldread; do
-  for s in 1 2 3; do
+for arm in gate coldread; do
+  for s in 1 2 3 4 5 6 7 8 9 10; do
+    python3 -m coldread.run --arm $arm --seed $s > results/logs/${arm}_s$s.log 2>&1 &
+  done
+done
+wait
+for arm in baseline guide guide+coldread; do
+  for s in 1 2 3 4 5 6 7 8 9 10; do
     python3 -m coldread.run --arm $arm --seed $s > results/logs/${arm}_s$s.log 2>&1 &
   done
 done

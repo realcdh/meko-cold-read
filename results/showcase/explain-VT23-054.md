@@ -1,12 +1,14 @@
 # Explain this decision: VT23-054
 
-**Outcome:** Your application (VT23-054) has been referred to a human underwriter for review. It has not been approved or denied by the automated system.
+**Outcome:** Your application (VT23-054) has been referred for manual review. It was not automatically approved or denied.
 
-**Why:** The main reason is your debt-to-income ratio (DTI), the share of your monthly income that goes to debt payments. Yours is 48%. Our policy sends applications in the 45% to under-50% range to manual review. Denial applies at 50% or more, which your application does not reach. Other checks also passed: your loan amount of $155,000 is well below the $726,200 limit that triggers separate review, and your reported loan-to-value (LTV, loan size against property value) of 97% does not exceed the 97% cap that triggers denial. The file is complete.
+**Why:** Your debt-to-income ratio (DTI, the share of your income going to debt payments) is 48%. Our policy sends applications with a DTI from 45% up to just under 50% to a human underwriter (policy clause PS-3). Your DTI is below the 50% level that triggers automatic denial. The loan amount of $155,000 is below the $726,200 limit that would trigger a separate review rule. Your file is complete, with income and DTI both reported.
 
-**What would change it:** A DTI of 50% or more would lead to denial.
+**Data check:** The loan-to-value ratio (LTV, loan amount compared with property value) is reported as 97%, but $155,000 divided by $165,000 gives about 93.9%. The underwriter will verify this figure. If the true LTV were above 97%, the outcome could change to denial.
 
-**Which agents did what:** An intake agent checked the file and identified the review rule. A risk agent confirmed each rule against the figures. A decision agent recorded the referral. No agent made a final approval or denial.
+**What would change it:** A DTI of 50% or more would lead to automatic denial. A DTI below 45% would clear this review and move toward approval.
+
+**Which agents did what:** An intake agent checked completeness and standardised your figures. A risk agent identified the deciding rule and flagged the LTV mismatch. A decision agent confirmed the refer
 
 ---
-Built from the Meko trace (conversations cfa4e3741aa5a0630430c82ef819e2f6, a0cbdc8cccf24fbb81579da9bc286978, 6918dfdff7aeee4320bcc3bd6df8d3c1) by the explainer agent.
+Built from the Meko trace (conversations 003bcb6f276151eec6390e011c6b83ae, b23577ecf8d486cd490b968e682cdd56, 544105816b65ee8962a2cc3210d67621) by the explainer agent.

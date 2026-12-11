@@ -9,6 +9,8 @@
      "batch1": 45.0,
      "batch2": 60.0,
      "batch3": 70.0,
+     "early": 66.6667,
+     "late": 56.25,
      "q1_outcome": 80.0,
      "q2_clause": 81.6667,
      "q3_figures": 96.6667,
@@ -26,6 +28,7 @@
      "seconds_per_decision": 12.4,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 80.0
     },
     {
@@ -35,6 +38,8 @@
      "batch1": 70.0,
      "batch2": 45.0,
      "batch3": 60.0,
+     "early": 75.0,
+     "late": 54.1667,
      "q1_outcome": 90.0,
      "q2_clause": 91.6667,
      "q3_figures": 100.0,
@@ -52,6 +57,7 @@
      "seconds_per_decision": 12.3,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 80.0
     },
     {
@@ -61,6 +67,8 @@
      "batch1": 65.0,
      "batch2": 55.0,
      "batch3": 70.0,
+     "early": 75.0,
+     "late": 60.4167,
      "q1_outcome": 86.6667,
      "q2_clause": 90.0,
      "q3_figures": 96.6667,
@@ -78,6 +86,210 @@
      "seconds_per_decision": 12.5,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 4,
+     "n": 60,
+     "first_pass": 55.0,
+     "batch1": 60.0,
+     "batch2": 45.0,
+     "batch3": 60.0,
+     "early": 66.6667,
+     "late": 52.0833,
+     "q1_outcome": 91.6667,
+     "q2_clause": 90.0,
+     "q3_figures": 100.0,
+     "q4_what_if": 58.3333,
+     "words": 668,
+     "over_budget": 100.0,
+     "team_correct": 100.0,
+     "final_pass": 55.0,
+     "held": 0,
+     "released_unexplained": 45.0,
+     "retries": 0,
+     "tokens_per_decision": 8546,
+     "writer_tokens_per_decision": 6221,
+     "cost_per_100": 0.149,
+     "seconds_per_decision": 12.0,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 5,
+     "n": 60,
+     "first_pass": 56.6667,
+     "batch1": 45.0,
+     "batch2": 60.0,
+     "batch3": 65.0,
+     "early": 50.0,
+     "late": 58.3333,
+     "q1_outcome": 86.6667,
+     "q2_clause": 91.6667,
+     "q3_figures": 98.3333,
+     "q4_what_if": 60.0,
+     "words": 644,
+     "over_budget": 98.3333,
+     "team_correct": 98.3333,
+     "final_pass": 56.6667,
+     "held": 0,
+     "released_unexplained": 43.3333,
+     "retries": 0,
+     "tokens_per_decision": 8433,
+     "writer_tokens_per_decision": 6138,
+     "cost_per_100": 0.146,
+     "seconds_per_decision": 11.6,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 6,
+     "n": 60,
+     "first_pass": 61.6667,
+     "batch1": 50.0,
+     "batch2": 55.0,
+     "batch3": 80.0,
+     "early": 41.6667,
+     "late": 66.6667,
+     "q1_outcome": 86.6667,
+     "q2_clause": 88.3333,
+     "q3_figures": 96.6667,
+     "q4_what_if": 66.6667,
+     "words": 662,
+     "over_budget": 100.0,
+     "team_correct": 96.6667,
+     "final_pass": 61.6667,
+     "held": 0,
+     "released_unexplained": 38.3333,
+     "retries": 0,
+     "tokens_per_decision": 8434,
+     "writer_tokens_per_decision": 6215,
+     "cost_per_100": 0.148,
+     "seconds_per_decision": 11.7,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 81.6667
+    },
+    {
+     "seed": 7,
+     "n": 60,
+     "first_pass": 58.3333,
+     "batch1": 55.0,
+     "batch2": 55.0,
+     "batch3": 65.0,
+     "early": 66.6667,
+     "late": 56.25,
+     "q1_outcome": 85.0,
+     "q2_clause": 85.0,
+     "q3_figures": 95.0,
+     "q4_what_if": 63.3333,
+     "words": 663,
+     "over_budget": 98.3333,
+     "team_correct": 98.3333,
+     "final_pass": 58.3333,
+     "held": 0,
+     "released_unexplained": 41.6667,
+     "retries": 0,
+     "tokens_per_decision": 8478,
+     "writer_tokens_per_decision": 6200,
+     "cost_per_100": 0.148,
+     "seconds_per_decision": 11.9,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 8,
+     "n": 60,
+     "first_pass": 71.6667,
+     "batch1": 70.0,
+     "batch2": 60.0,
+     "batch3": 85.0,
+     "early": 75.0,
+     "late": 70.8333,
+     "q1_outcome": 95.0,
+     "q2_clause": 95.0,
+     "q3_figures": 95.0,
+     "q4_what_if": 71.6667,
+     "words": 660,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 71.6667,
+     "held": 0,
+     "released_unexplained": 28.3333,
+     "retries": 0,
+     "tokens_per_decision": 8213,
+     "writer_tokens_per_decision": 6180,
+     "cost_per_100": 0.145,
+     "seconds_per_decision": 11.5,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 9,
+     "n": 60,
+     "first_pass": 61.6667,
+     "batch1": 55.0,
+     "batch2": 65.0,
+     "batch3": 65.0,
+     "early": 66.6667,
+     "late": 60.4167,
+     "q1_outcome": 86.6667,
+     "q2_clause": 86.6667,
+     "q3_figures": 96.6667,
+     "q4_what_if": 65.0,
+     "words": 663,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 61.6667,
+     "held": 0,
+     "released_unexplained": 38.3333,
+     "retries": 0,
+     "tokens_per_decision": 8460,
+     "writer_tokens_per_decision": 6247,
+     "cost_per_100": 0.148,
+     "seconds_per_decision": 11.9,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 10,
+     "n": 60,
+     "first_pass": 60.0,
+     "batch1": 65.0,
+     "batch2": 50.0,
+     "batch3": 65.0,
+     "early": 66.6667,
+     "late": 58.3333,
+     "q1_outcome": 90.0,
+     "q2_clause": 90.0,
+     "q3_figures": 98.3333,
+     "q4_what_if": 71.6667,
+     "words": 656,
+     "over_budget": 98.3333,
+     "team_correct": 98.3333,
+     "final_pass": 60.0,
+     "held": 0,
+     "released_unexplained": 40.0,
+     "retries": 0,
+     "tokens_per_decision": 8447,
+     "writer_tokens_per_decision": 6198,
+     "cost_per_100": 0.147,
+     "seconds_per_decision": 11.8,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
      "hmda_agree": 80.0
     }
    ],
@@ -87,99 +299,109 @@
      60,
      60
     ],
-    "first_pass": 60.0,
+    "first_pass": 60.5,
     "first_pass_range": [
-     58.3,
-     63.3
+     55.0,
+     71.7
     ],
-    "batch1": 60.0,
+    "batch1": 58.0,
     "batch1_range": [
      45.0,
      70.0
     ],
-    "batch2": 53.3,
+    "batch2": 55.0,
     "batch2_range": [
      45.0,
-     60.0
+     65.0
     ],
-    "batch3": 66.7,
+    "batch3": 68.5,
     "batch3_range": [
      60.0,
-     70.0
+     85.0
     ],
-    "q1_outcome": 85.6,
+    "early": 65.0,
+    "early_range": [
+     41.7,
+     75.0
+    ],
+    "late": 59.4,
+    "late_range": [
+     52.1,
+     70.8
+    ],
+    "q1_outcome": 87.8,
     "q1_outcome_range": [
      80.0,
-     90.0
+     95.0
     ],
-    "q2_clause": 87.8,
+    "q2_clause": 89.0,
     "q2_clause_range": [
      81.7,
-     91.7
+     95.0
     ],
-    "q3_figures": 97.8,
+    "q3_figures": 97.3,
     "q3_figures_range": [
-     96.7,
+     95.0,
      100.0
     ],
-    "q4_what_if": 66.7,
+    "q4_what_if": 65.7,
     "q4_what_if_range": [
-     65.0,
-     68.3
+     58.3,
+     71.7
     ],
-    "words": 654.3,
+    "words": 657.9,
     "words_range": [
-     646,
-     665
+     644,
+     668
     ],
-    "over_budget": 100.0,
+    "over_budget": 99.5,
     "over_budget_range": [
-     100.0,
+     98.3,
      100.0
     ],
     "team_correct": 98.3,
     "team_correct_range": [
-     98.3,
-     98.3
+     96.7,
+     100.0
     ],
-    "final_pass": 60.0,
+    "final_pass": 60.5,
     "final_pass_range": [
-     58.3,
-     63.3
+     55.0,
+     71.7
     ],
     "held": 0,
     "held_range": [
      0,
      0
     ],
-    "released_unexplained": 40.0,
+    "released_unexplained": 39.5,
     "released_unexplained_range": [
-     36.7,
-     41.7
+     28.3,
+     45.0
     ],
     "retries": 0,
     "retries_range": [
      0,
      0
     ],
-    "tokens_per_decision": 8367.3,
+    "tokens_per_decision": 8411.3,
     "tokens_per_decision_range": [
-     8351,
-     8388
+     8213,
+     8546
     ],
-    "writer_tokens_per_decision": 6191.3,
+    "writer_tokens_per_decision": 6197.3,
     "writer_tokens_per_decision_range": [
-     6161,
-     6231
+     6138,
+     6247
     ],
     "cost_per_100": 0.147,
     "cost_per_100_range": [
      0.1,
      0.1
     ],
-    "seconds_per_decision": 12.4,
+    "seconds_per_decision": 12.0,
     "seconds_per_decision_range": [
-     12.3,
+     11.5,
      12.5
     ],
     "learnings_added": 0,
@@ -192,16 +414,21 @@
      0,
      0
     ],
-    "hmda_agree": 80.0,
+    "merged": 0,
+    "merged_range": [
+     0,
+     0
+    ],
+    "hmda_agree": 79.8,
     "hmda_agree_range": [
-     80.0,
-     80.0
+     78.3,
+     81.7
     ]
    },
    "early_late_off": [
-    72.2222,
-    56.9444,
-    3
+    65.0,
+    59.375,
+    10
    ]
   },
   "guide": {
@@ -213,6 +440,8 @@
      "batch1": 80.0,
      "batch2": 65.0,
      "batch3": 80.0,
+     "early": 91.6667,
+     "late": 70.8333,
      "q1_outcome": 100.0,
      "q2_clause": 98.3333,
      "q3_figures": 100.0,
@@ -230,6 +459,7 @@
      "seconds_per_decision": 9.1,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 78.3333
     },
     {
@@ -239,6 +469,8 @@
      "batch1": 65.0,
      "batch2": 75.0,
      "batch3": 70.0,
+     "early": 75.0,
+     "late": 68.75,
      "q1_outcome": 98.3333,
      "q2_clause": 93.3333,
      "q3_figures": 100.0,
@@ -256,6 +488,7 @@
      "seconds_per_decision": 9.2,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 83.3333
     },
     {
@@ -265,6 +498,8 @@
      "batch1": 65.0,
      "batch2": 65.0,
      "batch3": 75.0,
+     "early": 83.3333,
+     "late": 64.5833,
      "q1_outcome": 98.3333,
      "q2_clause": 95.0,
      "q3_figures": 100.0,
@@ -282,7 +517,211 @@
      "seconds_per_decision": 9.3,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 81.6667
+    },
+    {
+     "seed": 4,
+     "n": 60,
+     "first_pass": 71.6667,
+     "batch1": 75.0,
+     "batch2": 55.0,
+     "batch3": 85.0,
+     "early": 91.6667,
+     "late": 66.6667,
+     "q1_outcome": 100.0,
+     "q2_clause": 98.3333,
+     "q3_figures": 100.0,
+     "q4_what_if": 73.3333,
+     "words": 484,
+     "over_budget": 58.3333,
+     "team_correct": 98.3333,
+     "final_pass": 71.6667,
+     "held": 0,
+     "released_unexplained": 28.3333,
+     "retries": 0,
+     "tokens_per_decision": 7919,
+     "writer_tokens_per_decision": 5832,
+     "cost_per_100": 0.129,
+     "seconds_per_decision": 8.4,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 5,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 70.0,
+     "batch2": 65.0,
+     "batch3": 70.0,
+     "early": 83.3333,
+     "late": 64.5833,
+     "q1_outcome": 100.0,
+     "q2_clause": 98.3333,
+     "q3_figures": 100.0,
+     "q4_what_if": 70.0,
+     "words": 481,
+     "over_budget": 56.6667,
+     "team_correct": 98.3333,
+     "final_pass": 68.3333,
+     "held": 0,
+     "released_unexplained": 31.6667,
+     "retries": 0,
+     "tokens_per_decision": 7982,
+     "writer_tokens_per_decision": 5831,
+     "cost_per_100": 0.13,
+     "seconds_per_decision": 8.7,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 6,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 65.0,
+     "batch2": 60.0,
+     "batch3": 80.0,
+     "early": 75.0,
+     "late": 66.6667,
+     "q1_outcome": 98.3333,
+     "q2_clause": 95.0,
+     "q3_figures": 98.3333,
+     "q4_what_if": 70.0,
+     "words": 479,
+     "over_budget": 60.0,
+     "team_correct": 98.3333,
+     "final_pass": 68.3333,
+     "held": 0,
+     "released_unexplained": 31.6667,
+     "retries": 0,
+     "tokens_per_decision": 7955,
+     "writer_tokens_per_decision": 5810,
+     "cost_per_100": 0.129,
+     "seconds_per_decision": 8.5,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 76.6667
+    },
+    {
+     "seed": 7,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 70.0,
+     "batch2": 60.0,
+     "batch3": 75.0,
+     "early": 75.0,
+     "late": 66.6667,
+     "q1_outcome": 100.0,
+     "q2_clause": 96.6667,
+     "q3_figures": 100.0,
+     "q4_what_if": 68.3333,
+     "words": 486,
+     "over_budget": 53.3333,
+     "team_correct": 98.3333,
+     "final_pass": 68.3333,
+     "held": 0,
+     "released_unexplained": 31.6667,
+     "retries": 0,
+     "tokens_per_decision": 7978,
+     "writer_tokens_per_decision": 5829,
+     "cost_per_100": 0.13,
+     "seconds_per_decision": 8.4,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 8,
+     "n": 60,
+     "first_pass": 61.6667,
+     "batch1": 50.0,
+     "batch2": 70.0,
+     "batch3": 65.0,
+     "early": 66.6667,
+     "late": 60.4167,
+     "q1_outcome": 98.3333,
+     "q2_clause": 95.0,
+     "q3_figures": 100.0,
+     "q4_what_if": 66.6667,
+     "words": 479,
+     "over_budget": 46.6667,
+     "team_correct": 98.3333,
+     "final_pass": 61.6667,
+     "held": 0,
+     "released_unexplained": 38.3333,
+     "retries": 0,
+     "tokens_per_decision": 8110,
+     "writer_tokens_per_decision": 5828,
+     "cost_per_100": 0.131,
+     "seconds_per_decision": 8.5,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 9,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 60.0,
+     "batch2": 65.0,
+     "batch3": 80.0,
+     "early": 66.6667,
+     "late": 68.75,
+     "q1_outcome": 100.0,
+     "q2_clause": 95.0,
+     "q3_figures": 100.0,
+     "q4_what_if": 71.6667,
+     "words": 476,
+     "over_budget": 46.6667,
+     "team_correct": 100.0,
+     "final_pass": 68.3333,
+     "held": 0,
+     "released_unexplained": 31.6667,
+     "retries": 0,
+     "tokens_per_decision": 7933,
+     "writer_tokens_per_decision": 5799,
+     "cost_per_100": 0.129,
+     "seconds_per_decision": 8.4,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 10,
+     "n": 60,
+     "first_pass": 76.6667,
+     "batch1": 75.0,
+     "batch2": 70.0,
+     "batch3": 85.0,
+     "early": 83.3333,
+     "late": 75.0,
+     "q1_outcome": 98.3333,
+     "q2_clause": 93.3333,
+     "q3_figures": 100.0,
+     "q4_what_if": 81.6667,
+     "words": 476,
+     "over_budget": 48.3333,
+     "team_correct": 98.3333,
+     "final_pass": 76.6667,
+     "held": 0,
+     "released_unexplained": 23.3333,
+     "retries": 0,
+     "tokens_per_decision": 7779,
+     "writer_tokens_per_decision": 5790,
+     "cost_per_100": 0.127,
+     "seconds_per_decision": 8.3,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
     }
    ],
    "mean": {
@@ -291,99 +730,109 @@
      60,
      60
     ],
-    "first_pass": 71.1,
+    "first_pass": 69.7,
     "first_pass_range": [
-     68.3,
-     75.0
+     61.7,
+     76.7
     ],
-    "batch1": 70.0,
+    "batch1": 67.5,
     "batch1_range": [
-     65.0,
+     50.0,
      80.0
     ],
-    "batch2": 68.3,
+    "batch2": 65.0,
     "batch2_range": [
-     65.0,
+     55.0,
      75.0
     ],
-    "batch3": 75.0,
+    "batch3": 76.5,
     "batch3_range": [
-     70.0,
-     80.0
+     65.0,
+     85.0
     ],
-    "q1_outcome": 98.9,
+    "early": 79.2,
+    "early_range": [
+     66.7,
+     91.7
+    ],
+    "late": 67.3,
+    "late_range": [
+     60.4,
+     75.0
+    ],
+    "q1_outcome": 99.2,
     "q1_outcome_range": [
      98.3,
      100.0
     ],
-    "q2_clause": 95.6,
+    "q2_clause": 95.8,
     "q2_clause_range": [
      93.3,
      98.3
     ],
-    "q3_figures": 100.0,
+    "q3_figures": 99.8,
     "q3_figures_range": [
-     100.0,
+     98.3,
      100.0
     ],
-    "q4_what_if": 72.8,
+    "q4_what_if": 72.0,
     "q4_what_if_range": [
-     70.0,
-     75.0
+     66.7,
+     81.7
     ],
-    "words": 479,
+    "words": 479.8,
     "words_range": [
      476,
-     482
+     486
     ],
-    "over_budget": 47.8,
+    "over_budget": 51.3,
     "over_budget_range": [
      45.0,
-     50.0
+     60.0
     ],
-    "team_correct": 97.2,
+    "team_correct": 98.2,
     "team_correct_range": [
      95.0,
      100.0
     ],
-    "final_pass": 71.1,
+    "final_pass": 69.7,
     "final_pass_range": [
-     68.3,
-     75.0
+     61.7,
+     76.7
     ],
     "held": 0,
     "held_range": [
      0,
      0
     ],
-    "released_unexplained": 28.9,
+    "released_unexplained": 30.3,
     "released_unexplained_range": [
-     25.0,
-     31.7
+     23.3,
+     38.3
     ],
     "retries": 0,
     "retries_range": [
      0,
      0
     ],
-    "tokens_per_decision": 7851,
+    "tokens_per_decision": 7920.9,
     "tokens_per_decision_range": [
-     7785,
-     7898
+     7779,
+     8110
     ],
-    "writer_tokens_per_decision": 5811.3,
+    "writer_tokens_per_decision": 5815.3,
     "writer_tokens_per_decision_range": [
-     5804,
-     5815
+     5790,
+     5832
     ],
-    "cost_per_100": 0.128,
+    "cost_per_100": 0.129,
     "cost_per_100_range": [
      0.1,
      0.1
     ],
-    "seconds_per_decision": 9.2,
+    "seconds_per_decision": 8.7,
     "seconds_per_decision_range": [
-     9.1,
+     8.3,
      9.3
     ],
     "learnings_added": 0,
@@ -396,16 +845,21 @@
      0,
      0
     ],
-    "hmda_agree": 81.1,
+    "merged": 0,
+    "merged_range": [
+     0,
+     0
+    ],
+    "hmda_agree": 79.8,
     "hmda_agree_range": [
-     78.3,
+     76.7,
      83.3
     ]
    },
    "early_late_off": [
-    83.3333,
-    68.0556,
-    5
+    79.1667,
+    67.2917,
+    11
    ]
   },
   "gate": {
@@ -417,6 +871,8 @@
      "batch1": 40.0,
      "batch2": 45.0,
      "batch3": 80.0,
+     "early": 41.6667,
+     "late": 58.3333,
      "q1_outcome": 83.3333,
      "q2_clause": 86.6667,
      "q3_figures": 98.3333,
@@ -434,6 +890,7 @@
      "seconds_per_decision": 15.3,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 78.3333
     },
     {
@@ -443,6 +900,8 @@
      "batch1": 70.0,
      "batch2": 60.0,
      "batch3": 55.0,
+     "early": 66.6667,
+     "late": 60.4167,
      "q1_outcome": 90.0,
      "q2_clause": 93.3333,
      "q3_figures": 98.3333,
@@ -460,6 +919,7 @@
      "seconds_per_decision": 14.4,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 81.6667
     },
     {
@@ -469,6 +929,8 @@
      "batch1": 60.0,
      "batch2": 50.0,
      "batch3": 60.0,
+     "early": 66.6667,
+     "late": 54.1667,
      "q1_outcome": 88.3333,
      "q2_clause": 91.6667,
      "q3_figures": 98.3333,
@@ -486,7 +948,211 @@
      "seconds_per_decision": 15.1,
      "learnings_added": 0,
      "promoted": 0,
+     "merged": 0,
      "hmda_agree": 78.3333
+    },
+    {
+     "seed": 4,
+     "n": 60,
+     "first_pass": 60.0,
+     "batch1": 50.0,
+     "batch2": 55.0,
+     "batch3": 75.0,
+     "early": 58.3333,
+     "late": 60.4167,
+     "q1_outcome": 93.3333,
+     "q2_clause": 91.6667,
+     "q3_figures": 100.0,
+     "q4_what_if": 65.0,
+     "words": 653,
+     "over_budget": 98.3333,
+     "team_correct": 98.3333,
+     "final_pass": 76.6667,
+     "held": 14,
+     "released_unexplained": 0.0,
+     "retries": 24,
+     "tokens_per_decision": 10854,
+     "writer_tokens_per_decision": 7995,
+     "cost_per_100": 0.189,
+     "seconds_per_decision": 15.0,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 5,
+     "n": 60,
+     "first_pass": 61.6667,
+     "batch1": 50.0,
+     "batch2": 65.0,
+     "batch3": 70.0,
+     "early": 58.3333,
+     "late": 62.5,
+     "q1_outcome": 83.3333,
+     "q2_clause": 83.3333,
+     "q3_figures": 96.6667,
+     "q4_what_if": 68.3333,
+     "words": 667,
+     "over_budget": 100.0,
+     "team_correct": 95.0,
+     "final_pass": 75.0,
+     "held": 15,
+     "released_unexplained": 0.0,
+     "retries": 23,
+     "tokens_per_decision": 10978,
+     "writer_tokens_per_decision": 8165,
+     "cost_per_100": 0.193,
+     "seconds_per_decision": 15.1,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 83.3333
+    },
+    {
+     "seed": 6,
+     "n": 60,
+     "first_pass": 61.6667,
+     "batch1": 65.0,
+     "batch2": 45.0,
+     "batch3": 75.0,
+     "early": 66.6667,
+     "late": 60.4167,
+     "q1_outcome": 81.6667,
+     "q2_clause": 81.6667,
+     "q3_figures": 96.6667,
+     "q4_what_if": 73.3333,
+     "words": 651,
+     "over_budget": 98.3333,
+     "team_correct": 98.3333,
+     "final_pass": 73.3333,
+     "held": 16,
+     "released_unexplained": 0.0,
+     "retries": 23,
+     "tokens_per_decision": 10743,
+     "writer_tokens_per_decision": 7949,
+     "cost_per_100": 0.186,
+     "seconds_per_decision": 14.5,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 7,
+     "n": 60,
+     "first_pass": 66.6667,
+     "batch1": 65.0,
+     "batch2": 65.0,
+     "batch3": 70.0,
+     "early": 75.0,
+     "late": 64.5833,
+     "q1_outcome": 90.0,
+     "q2_clause": 91.6667,
+     "q3_figures": 98.3333,
+     "q4_what_if": 73.3333,
+     "words": 655,
+     "over_budget": 100.0,
+     "team_correct": 100.0,
+     "final_pass": 83.3333,
+     "held": 10,
+     "released_unexplained": 0.0,
+     "retries": 20,
+     "tokens_per_decision": 10425,
+     "writer_tokens_per_decision": 7788,
+     "cost_per_100": 0.183,
+     "seconds_per_decision": 14.3,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 8,
+     "n": 60,
+     "first_pass": 63.3333,
+     "batch1": 50.0,
+     "batch2": 65.0,
+     "batch3": 75.0,
+     "early": 50.0,
+     "late": 66.6667,
+     "q1_outcome": 86.6667,
+     "q2_clause": 93.3333,
+     "q3_figures": 98.3333,
+     "q4_what_if": 70.0,
+     "words": 655,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 68.3333,
+     "held": 19,
+     "released_unexplained": 0.0,
+     "retries": 22,
+     "tokens_per_decision": 10461,
+     "writer_tokens_per_decision": 7702,
+     "cost_per_100": 0.182,
+     "seconds_per_decision": 14.1,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 9,
+     "n": 60,
+     "first_pass": 65.0,
+     "batch1": 65.0,
+     "batch2": 60.0,
+     "batch3": 70.0,
+     "early": 83.3333,
+     "late": 60.4167,
+     "q1_outcome": 90.0,
+     "q2_clause": 91.6667,
+     "q3_figures": 98.3333,
+     "q4_what_if": 70.0,
+     "words": 660,
+     "over_budget": 100.0,
+     "team_correct": 96.6667,
+     "final_pass": 81.6667,
+     "held": 11,
+     "released_unexplained": 0.0,
+     "retries": 21,
+     "tokens_per_decision": 10723,
+     "writer_tokens_per_decision": 8028,
+     "cost_per_100": 0.189,
+     "seconds_per_decision": 15.0,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 81.6667
+    },
+    {
+     "seed": 10,
+     "n": 60,
+     "first_pass": 58.3333,
+     "batch1": 70.0,
+     "batch2": 50.0,
+     "batch3": 55.0,
+     "early": 75.0,
+     "late": 54.1667,
+     "q1_outcome": 85.0,
+     "q2_clause": 91.6667,
+     "q3_figures": 98.3333,
+     "q4_what_if": 65.0,
+     "words": 656,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 78.3333,
+     "held": 13,
+     "released_unexplained": 0.0,
+     "retries": 25,
+     "tokens_per_decision": 10979,
+     "writer_tokens_per_decision": 8069,
+     "cost_per_100": 0.191,
+     "seconds_per_decision": 15.2,
+     "learnings_added": 0,
+     "promoted": 0,
+     "merged": 0,
+     "hmda_agree": 80.0
     }
    ],
    "mean": {
@@ -495,99 +1161,109 @@
      60,
      60
     ],
-    "first_pass": 57.8,
+    "first_pass": 61.0,
     "first_pass_range": [
      55.0,
-     61.7
+     66.7
     ],
-    "batch1": 56.7,
+    "batch1": 58.5,
     "batch1_range": [
      40.0,
      70.0
     ],
-    "batch2": 51.7,
+    "batch2": 56.0,
     "batch2_range": [
      45.0,
-     60.0
+     65.0
     ],
-    "batch3": 65.0,
+    "batch3": 68.5,
     "batch3_range": [
      55.0,
      80.0
     ],
-    "q1_outcome": 87.2,
-    "q1_outcome_range": [
-     83.3,
-     90.0
+    "early": 64.2,
+    "early_range": [
+     41.7,
+     83.3
     ],
-    "q2_clause": 90.6,
-    "q2_clause_range": [
-     86.7,
-     93.3
-    ],
-    "q3_figures": 98.3,
-    "q3_figures_range": [
-     98.3,
-     98.3
-    ],
-    "q4_what_if": 63.3,
-    "q4_what_if_range": [
-     61.7,
+    "late": 60.2,
+    "late_range": [
+     54.2,
      66.7
     ],
-    "words": 663.7,
+    "q1_outcome": 87.2,
+    "q1_outcome_range": [
+     81.7,
+     93.3
+    ],
+    "q2_clause": 89.7,
+    "q2_clause_range": [
+     81.7,
+     93.3
+    ],
+    "q3_figures": 98.2,
+    "q3_figures_range": [
+     96.7,
+     100.0
+    ],
+    "q4_what_if": 67.5,
+    "q4_what_if_range": [
+     61.7,
+     73.3
+    ],
+    "words": 658.8,
     "words_range": [
-     662,
+     651,
      667
     ],
-    "over_budget": 99.4,
+    "over_budget": 99.5,
     "over_budget_range": [
      98.3,
      100.0
     ],
-    "team_correct": 98.3,
+    "team_correct": 98.0,
     "team_correct_range": [
      95.0,
      100.0
     ],
     "final_pass": 76.7,
     "final_pass_range": [
-     76.7,
-     76.7
+     68.3,
+     83.3
     ],
     "held": 14,
     "held_range": [
-     14,
-     14
+     10,
+     19
     ],
     "released_unexplained": 0.0,
     "released_unexplained_range": [
      0.0,
      0.0
     ],
-    "retries": 25.3,
+    "retries": 23.4,
     "retries_range": [
-     23,
+     20,
      27
     ],
-    "tokens_per_decision": 11001,
+    "tokens_per_decision": 10816.6,
     "tokens_per_decision_range": [
-     10629,
+     10425,
      11254
     ],
-    "writer_tokens_per_decision": 8068.7,
+    "writer_tokens_per_decision": 7990.2,
     "writer_tokens_per_decision_range": [
-     7830,
+     7702,
      8223
     ],
-    "cost_per_100": 0.191,
+    "cost_per_100": 0.189,
     "cost_per_100_range": [
      0.2,
      0.2
     ],
-    "seconds_per_decision": 14.9,
+    "seconds_per_decision": 14.8,
     "seconds_per_decision_range": [
-     14.4,
+     14.1,
      15.3
     ],
     "learnings_added": 0,
@@ -600,15 +1276,20 @@
      0,
      0
     ],
-    "hmda_agree": 79.4,
+    "merged": 0,
+    "merged_range": [
+     0,
+     0
+    ],
+    "hmda_agree": 79.8,
     "hmda_agree_range": [
      78.3,
-     81.7
+     83.3
     ]
    },
    "early_late_off": [
-    58.3333,
-    57.6389,
+    64.1667,
+    60.2083,
     1
    ]
   },
@@ -617,79 +1298,291 @@
     {
      "seed": 1,
      "n": 60,
-     "first_pass": 71.6667,
-     "batch1": 60.0,
+     "first_pass": 68.3333,
+     "batch1": 65.0,
      "batch2": 65.0,
-     "batch3": 90.0,
+     "batch3": 75.0,
+     "early": 75.0,
+     "late": 66.6667,
+     "q1_outcome": 85.0,
+     "q2_clause": 85.0,
+     "q3_figures": 96.6667,
+     "q4_what_if": 80.0,
+     "words": 703,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 78.3333,
+     "held": 13,
+     "released_unexplained": 0.0,
+     "retries": 19,
+     "tokens_per_decision": 10751,
+     "writer_tokens_per_decision": 8138,
+     "cost_per_100": 0.191,
+     "seconds_per_decision": 15.5,
+     "learnings_added": 10,
+     "promoted": 4,
+     "merged": 5,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 2,
+     "n": 60,
+     "first_pass": 71.6667,
+     "batch1": 70.0,
+     "batch2": 70.0,
+     "batch3": 75.0,
+     "early": 66.6667,
+     "late": 72.9167,
      "q1_outcome": 91.6667,
-     "q2_clause": 90.0,
-     "q3_figures": 95.0,
-     "q4_what_if": 75.0,
-     "words": 700,
+     "q2_clause": 93.3333,
+     "q3_figures": 96.6667,
+     "q4_what_if": 78.3333,
+     "words": 736,
      "over_budget": 100.0,
      "team_correct": 100.0,
      "final_pass": 85.0,
      "held": 9,
      "released_unexplained": 0.0,
      "retries": 17,
-     "tokens_per_decision": 10409,
-     "writer_tokens_per_decision": 7936,
-     "cost_per_100": 0.184,
-     "seconds_per_decision": 14.4,
+     "tokens_per_decision": 10633,
+     "writer_tokens_per_decision": 8160,
+     "cost_per_100": 0.191,
+     "seconds_per_decision": 15.7,
      "learnings_added": 10,
-     "promoted": 7,
+     "promoted": 5,
+     "merged": 2,
      "hmda_agree": 78.3333
-    },
-    {
-     "seed": 2,
-     "n": 60,
-     "first_pass": 68.3333,
-     "batch1": 70.0,
-     "batch2": 60.0,
-     "batch3": 75.0,
-     "q1_outcome": 90.0,
-     "q2_clause": 86.6667,
-     "q3_figures": 95.0,
-     "q4_what_if": 76.6667,
-     "words": 687,
-     "over_budget": 100.0,
-     "team_correct": 98.3333,
-     "final_pass": 83.3333,
-     "held": 10,
-     "released_unexplained": 0.0,
-     "retries": 19,
-     "tokens_per_decision": 10835,
-     "writer_tokens_per_decision": 8243,
-     "cost_per_100": 0.192,
-     "seconds_per_decision": 14.6,
-     "learnings_added": 10,
-     "promoted": 9,
-     "hmda_agree": 80.0
     },
     {
      "seed": 3,
      "n": 60,
-     "first_pass": 63.3333,
-     "batch1": 65.0,
+     "first_pass": 60.0,
+     "batch1": 55.0,
      "batch2": 60.0,
      "batch3": 65.0,
-     "q1_outcome": 81.6667,
-     "q2_clause": 83.3333,
-     "q3_figures": 91.6667,
-     "q4_what_if": 75.0,
-     "words": 742,
+     "early": 66.6667,
+     "late": 58.3333,
+     "q1_outcome": 90.0,
+     "q2_clause": 90.0,
+     "q3_figures": 98.3333,
+     "q4_what_if": 66.6667,
+     "words": 727,
+     "over_budget": 100.0,
+     "team_correct": 100.0,
+     "final_pass": 81.6667,
+     "held": 11,
+     "released_unexplained": 0.0,
+     "retries": 24,
+     "tokens_per_decision": 11749,
+     "writer_tokens_per_decision": 8845,
+     "cost_per_100": 0.209,
+     "seconds_per_decision": 16.5,
+     "learnings_added": 13,
+     "promoted": 5,
+     "merged": 6,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 4,
+     "n": 60,
+     "first_pass": 71.6667,
+     "batch1": 65.0,
+     "batch2": 70.0,
+     "batch3": 80.0,
+     "early": 75.0,
+     "late": 70.8333,
+     "q1_outcome": 91.6667,
+     "q2_clause": 90.0,
+     "q3_figures": 95.0,
+     "q4_what_if": 78.3333,
+     "words": 749,
+     "over_budget": 100.0,
+     "team_correct": 93.3333,
+     "final_pass": 83.3333,
+     "held": 10,
+     "released_unexplained": 0.0,
+     "retries": 17,
+     "tokens_per_decision": 10683,
+     "writer_tokens_per_decision": 8213,
+     "cost_per_100": 0.193,
+     "seconds_per_decision": 15.8,
+     "learnings_added": 9,
+     "promoted": 4,
+     "merged": 4,
+     "hmda_agree": 83.3333
+    },
+    {
+     "seed": 5,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 65.0,
+     "batch2": 70.0,
+     "batch3": 70.0,
+     "early": 75.0,
+     "late": 66.6667,
+     "q1_outcome": 91.6667,
+     "q2_clause": 90.0,
+     "q3_figures": 96.6667,
+     "q4_what_if": 78.3333,
+     "words": 777,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 80.0,
+     "held": 12,
+     "released_unexplained": 0.0,
+     "retries": 19,
+     "tokens_per_decision": 11054,
+     "writer_tokens_per_decision": 8459,
+     "cost_per_100": 0.201,
+     "seconds_per_decision": 16.3,
+     "learnings_added": 11,
+     "promoted": 4,
+     "merged": 4,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 6,
+     "n": 60,
+     "first_pass": 61.6667,
+     "batch1": 45.0,
+     "batch2": 65.0,
+     "batch3": 75.0,
+     "early": 58.3333,
+     "late": 62.5,
+     "q1_outcome": 91.6667,
+     "q2_clause": 93.3333,
+     "q3_figures": 100.0,
+     "q4_what_if": 68.3333,
+     "words": 727,
+     "over_budget": 100.0,
+     "team_correct": 100.0,
+     "final_pass": 76.6667,
+     "held": 14,
+     "released_unexplained": 0.0,
+     "retries": 23,
+     "tokens_per_decision": 11546,
+     "writer_tokens_per_decision": 8661,
+     "cost_per_100": 0.205,
+     "seconds_per_decision": 16.6,
+     "learnings_added": 12,
+     "promoted": 5,
+     "merged": 6,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 7,
+     "n": 60,
+     "first_pass": 66.6667,
+     "batch1": 60.0,
+     "batch2": 60.0,
+     "batch3": 80.0,
+     "early": 58.3333,
+     "late": 68.75,
+     "q1_outcome": 91.6667,
+     "q2_clause": 90.0,
+     "q3_figures": 96.6667,
+     "q4_what_if": 76.6667,
+     "words": 678,
+     "over_budget": 100.0,
+     "team_correct": 95.0,
+     "final_pass": 81.6667,
+     "held": 11,
+     "released_unexplained": 0.0,
+     "retries": 20,
+     "tokens_per_decision": 10782,
+     "writer_tokens_per_decision": 8142,
+     "cost_per_100": 0.19,
+     "seconds_per_decision": 15.4,
+     "learnings_added": 11,
+     "promoted": 4,
+     "merged": 5,
+     "hmda_agree": 83.3333
+    },
+    {
+     "seed": 8,
+     "n": 60,
+     "first_pass": 66.6667,
+     "batch1": 75.0,
+     "batch2": 60.0,
+     "batch3": 65.0,
+     "early": 75.0,
+     "late": 64.5833,
+     "q1_outcome": 93.3333,
+     "q2_clause": 93.3333,
+     "q3_figures": 96.6667,
+     "q4_what_if": 70.0,
+     "words": 734,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 85.0,
+     "held": 9,
+     "released_unexplained": 0.0,
+     "retries": 20,
+     "tokens_per_decision": 10950,
+     "writer_tokens_per_decision": 8274,
+     "cost_per_100": 0.196,
+     "seconds_per_decision": 15.3,
+     "learnings_added": 11,
+     "promoted": 3,
+     "merged": 6,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 9,
+     "n": 60,
+     "first_pass": 70.0,
+     "batch1": 65.0,
+     "batch2": 50.0,
+     "batch3": 95.0,
+     "early": 66.6667,
+     "late": 70.8333,
+     "q1_outcome": 95.0,
+     "q2_clause": 95.0,
+     "q3_figures": 98.3333,
+     "q4_what_if": 73.3333,
+     "words": 721,
+     "over_budget": 100.0,
+     "team_correct": 98.3333,
+     "final_pass": 76.6667,
+     "held": 14,
+     "released_unexplained": 0.0,
+     "retries": 18,
+     "tokens_per_decision": 10378,
+     "writer_tokens_per_decision": 7837,
+     "cost_per_100": 0.186,
+     "seconds_per_decision": 14.9,
+     "learnings_added": 11,
+     "promoted": 2,
+     "merged": 5,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 10,
+     "n": 60,
+     "first_pass": 63.3333,
+     "batch1": 60.0,
+     "batch2": 50.0,
+     "batch3": 80.0,
+     "early": 58.3333,
+     "late": 64.5833,
+     "q1_outcome": 91.6667,
+     "q2_clause": 88.3333,
+     "q3_figures": 100.0,
+     "q4_what_if": 70.0,
+     "words": 657,
      "over_budget": 100.0,
      "team_correct": 98.3333,
      "final_pass": 80.0,
      "held": 12,
      "released_unexplained": 0.0,
      "retries": 22,
-     "tokens_per_decision": 11496,
-     "writer_tokens_per_decision": 8745,
-     "cost_per_100": 0.206,
-     "seconds_per_decision": 15.4,
-     "learnings_added": 11,
-     "promoted": 11,
+     "tokens_per_decision": 10656,
+     "writer_tokens_per_decision": 7882,
+     "cost_per_100": 0.184,
+     "seconds_per_decision": 14.6,
+     "learnings_added": 12,
+     "promoted": 5,
+     "merged": 5,
      "hmda_agree": 80.0
     }
    ],
@@ -699,273 +1592,79 @@
      60,
      60
     ],
-    "first_pass": 67.8,
+    "first_pass": 66.8,
     "first_pass_range": [
-     63.3,
+     60.0,
      71.7
     ],
-    "batch1": 65.0,
+    "batch1": 62.5,
     "batch1_range": [
-     60.0,
+     45.0,
+     75.0
+    ],
+    "batch2": 62.0,
+    "batch2_range": [
+     50.0,
      70.0
     ],
-    "batch2": 61.7,
-    "batch2_range": [
-     60.0,
-     65.0
-    ],
-    "batch3": 76.7,
+    "batch3": 76.0,
     "batch3_range": [
      65.0,
-     90.0
-    ],
-    "q1_outcome": 87.8,
-    "q1_outcome_range": [
-     81.7,
-     91.7
-    ],
-    "q2_clause": 86.7,
-    "q2_clause_range": [
-     83.3,
-     90.0
-    ],
-    "q3_figures": 93.9,
-    "q3_figures_range": [
-     91.7,
      95.0
     ],
-    "q4_what_if": 75.6,
-    "q4_what_if_range": [
-     75.0,
-     76.7
+    "early": 67.5,
+    "early_range": [
+     58.3,
+     75.0
     ],
-    "words": 709.7,
+    "late": 66.7,
+    "late_range": [
+     58.3,
+     72.9
+    ],
+    "q1_outcome": 91.3,
+    "q1_outcome_range": [
+     85.0,
+     95.0
+    ],
+    "q2_clause": 90.8,
+    "q2_clause_range": [
+     85.0,
+     95.0
+    ],
+    "q3_figures": 97.5,
+    "q3_figures_range": [
+     95.0,
+     100.0
+    ],
+    "q4_what_if": 74.0,
+    "q4_what_if_range": [
+     66.7,
+     80.0
+    ],
+    "words": 720.9,
     "words_range": [
-     687,
-     742
+     657,
+     777
     ],
     "over_budget": 100.0,
     "over_budget_range": [
      100.0,
      100.0
     ],
-    "team_correct": 98.9,
+    "team_correct": 98.0,
     "team_correct_range": [
-     98.3,
+     93.3,
      100.0
     ],
-    "final_pass": 82.8,
-    "final_pass_range": [
-     80.0,
-     85.0
-    ],
-    "held": 10.3,
-    "held_range": [
-     9,
-     12
-    ],
-    "released_unexplained": 0.0,
-    "released_unexplained_range": [
-     0.0,
-     0.0
-    ],
-    "retries": 19.3,
-    "retries_range": [
-     17,
-     22
-    ],
-    "tokens_per_decision": 10913.3,
-    "tokens_per_decision_range": [
-     10409,
-     11496
-    ],
-    "writer_tokens_per_decision": 8308,
-    "writer_tokens_per_decision_range": [
-     7936,
-     8745
-    ],
-    "cost_per_100": 0.194,
-    "cost_per_100_range": [
-     0.2,
-     0.2
-    ],
-    "seconds_per_decision": 14.8,
-    "seconds_per_decision_range": [
-     14.4,
-     15.4
-    ],
-    "learnings_added": 10.3,
-    "learnings_added_range": [
-     10,
-     11
-    ],
-    "promoted": 9,
-    "promoted_range": [
-     7,
-     11
-    ],
-    "hmda_agree": 79.4,
-    "hmda_agree_range": [
-     78.3,
-     80.0
-    ]
-   },
-   "early_late_off": [
-    66.6667,
-    68.0556,
-    1
-   ]
-  },
-  "guide+coldread": {
-   "per_seed": [
-    {
-     "seed": 1,
-     "n": 60,
-     "first_pass": 63.3333,
-     "batch1": 65.0,
-     "batch2": 50.0,
-     "batch3": 75.0,
-     "q1_outcome": 83.3333,
-     "q2_clause": 81.6667,
-     "q3_figures": 91.6667,
-     "q4_what_if": 73.3333,
-     "words": 486,
-     "over_budget": 61.6667,
-     "team_correct": 100.0,
-     "final_pass": 76.6667,
-     "held": 14,
-     "released_unexplained": 0.0,
-     "retries": 22,
-     "tokens_per_decision": 10184,
-     "writer_tokens_per_decision": 7361,
-     "cost_per_100": 0.162,
-     "seconds_per_decision": 11.3,
-     "learnings_added": 13,
-     "promoted": 9,
-     "hmda_agree": 78.3333
-    },
-    {
-     "seed": 2,
-     "n": 60,
-     "first_pass": 71.6667,
-     "batch1": 70.0,
-     "batch2": 55.0,
-     "batch3": 90.0,
-     "q1_outcome": 96.6667,
-     "q2_clause": 93.3333,
-     "q3_figures": 96.6667,
-     "q4_what_if": 80.0,
-     "words": 484,
-     "over_budget": 58.3333,
-     "team_correct": 96.6667,
-     "final_pass": 81.6667,
-     "held": 11,
-     "released_unexplained": 0.0,
-     "retries": 17,
-     "tokens_per_decision": 9212,
-     "writer_tokens_per_decision": 6673,
-     "cost_per_100": 0.148,
-     "seconds_per_decision": 9.8,
-     "learnings_added": 10,
-     "promoted": 7,
-     "hmda_agree": 81.6667
-    },
-    {
-     "seed": 3,
-     "n": 60,
-     "first_pass": 71.6667,
-     "batch1": 65.0,
-     "batch2": 70.0,
-     "batch3": 80.0,
-     "q1_outcome": 96.6667,
-     "q2_clause": 95.0,
-     "q3_figures": 98.3333,
-     "q4_what_if": 78.3333,
-     "words": 495,
-     "over_budget": 66.6667,
-     "team_correct": 95.0,
-     "final_pass": 88.3333,
-     "held": 7,
-     "released_unexplained": 0.0,
-     "retries": 17,
-     "tokens_per_decision": 9416,
-     "writer_tokens_per_decision": 6863,
-     "cost_per_100": 0.152,
-     "seconds_per_decision": 10.6,
-     "learnings_added": 9,
-     "promoted": 8,
-     "hmda_agree": 83.3333
-    }
-   ],
-   "mean": {
-    "n": 60,
-    "n_range": [
-     60,
-     60
-    ],
-    "first_pass": 68.9,
-    "first_pass_range": [
-     63.3,
-     71.7
-    ],
-    "batch1": 66.7,
-    "batch1_range": [
-     65.0,
-     70.0
-    ],
-    "batch2": 58.3,
-    "batch2_range": [
-     50.0,
-     70.0
-    ],
-    "batch3": 81.7,
-    "batch3_range": [
-     75.0,
-     90.0
-    ],
-    "q1_outcome": 92.2,
-    "q1_outcome_range": [
-     83.3,
-     96.7
-    ],
-    "q2_clause": 90.0,
-    "q2_clause_range": [
-     81.7,
-     95.0
-    ],
-    "q3_figures": 95.6,
-    "q3_figures_range": [
-     91.7,
-     98.3
-    ],
-    "q4_what_if": 77.2,
-    "q4_what_if_range": [
-     73.3,
-     80.0
-    ],
-    "words": 488.3,
-    "words_range": [
-     484,
-     495
-    ],
-    "over_budget": 62.2,
-    "over_budget_range": [
-     58.3,
-     66.7
-    ],
-    "team_correct": 97.2,
-    "team_correct_range": [
-     95.0,
-     100.0
-    ],
-    "final_pass": 82.2,
+    "final_pass": 80.8,
     "final_pass_range": [
      76.7,
-     88.3
+     85.0
     ],
-    "held": 10.7,
+    "held": 11.5,
     "held_range": [
-     7,
+     9,
      14
     ],
     "released_unexplained": 0.0,
@@ -973,51 +1672,487 @@
      0.0,
      0.0
     ],
-    "retries": 18.7,
+    "retries": 19.9,
     "retries_range": [
      17,
-     22
+     24
     ],
-    "tokens_per_decision": 9604,
+    "tokens_per_decision": 10918.2,
     "tokens_per_decision_range": [
-     9212,
-     10184
+     10378,
+     11749
     ],
-    "writer_tokens_per_decision": 6965.7,
+    "writer_tokens_per_decision": 8261.1,
     "writer_tokens_per_decision_range": [
-     6673,
-     7361
+     7837,
+     8845
     ],
-    "cost_per_100": 0.154,
+    "cost_per_100": 0.195,
     "cost_per_100_range": [
-     0.1,
+     0.2,
      0.2
     ],
-    "seconds_per_decision": 10.6,
+    "seconds_per_decision": 15.7,
     "seconds_per_decision_range": [
-     9.8,
-     11.3
+     14.6,
+     16.6
     ],
-    "learnings_added": 10.7,
+    "learnings_added": 11,
     "learnings_added_range": [
      9,
      13
     ],
-    "promoted": 8,
+    "promoted": 4.1,
     "promoted_range": [
-     7,
-     9
+     2,
+     5
     ],
-    "hmda_agree": 81.1,
+    "merged": 4.8,
+    "merged_range": [
+     2,
+     6
+    ],
+    "hmda_agree": 80.2,
     "hmda_agree_range": [
      78.3,
      83.3
     ]
    },
    "early_late_off": [
-    72.2222,
-    68.0556,
-    3
+    67.5,
+    66.6667,
+    2
+   ]
+  },
+  "guide+coldread": {
+   "per_seed": [
+    {
+     "seed": 1,
+     "n": 60,
+     "first_pass": 73.3333,
+     "batch1": 85.0,
+     "batch2": 60.0,
+     "batch3": 75.0,
+     "early": 100.0,
+     "late": 66.6667,
+     "q1_outcome": 96.6667,
+     "q2_clause": 96.6667,
+     "q3_figures": 100.0,
+     "q4_what_if": 75.0,
+     "words": 497,
+     "over_budget": 58.3333,
+     "team_correct": 98.3333,
+     "final_pass": 83.3333,
+     "held": 10,
+     "released_unexplained": 0.0,
+     "retries": 16,
+     "tokens_per_decision": 9167,
+     "writer_tokens_per_decision": 6664,
+     "cost_per_100": 0.149,
+     "seconds_per_decision": 11.3,
+     "learnings_added": 9,
+     "promoted": 2,
+     "merged": 5,
+     "hmda_agree": 76.6667
+    },
+    {
+     "seed": 2,
+     "n": 60,
+     "first_pass": 75.0,
+     "batch1": 70.0,
+     "batch2": 65.0,
+     "batch3": 90.0,
+     "early": 75.0,
+     "late": 75.0,
+     "q1_outcome": 96.6667,
+     "q2_clause": 90.0,
+     "q3_figures": 100.0,
+     "q4_what_if": 80.0,
+     "words": 478,
+     "over_budget": 48.3333,
+     "team_correct": 98.3333,
+     "final_pass": 88.3333,
+     "held": 7,
+     "released_unexplained": 0.0,
+     "retries": 15,
+     "tokens_per_decision": 9285,
+     "writer_tokens_per_decision": 6855,
+     "cost_per_100": 0.15,
+     "seconds_per_decision": 11.3,
+     "learnings_added": 9,
+     "promoted": 3,
+     "merged": 3,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 3,
+     "n": 60,
+     "first_pass": 63.3333,
+     "batch1": 70.0,
+     "batch2": 55.0,
+     "batch3": 65.0,
+     "early": 75.0,
+     "late": 60.4167,
+     "q1_outcome": 93.3333,
+     "q2_clause": 90.0,
+     "q3_figures": 95.0,
+     "q4_what_if": 66.6667,
+     "words": 480,
+     "over_budget": 55.0,
+     "team_correct": 98.3333,
+     "final_pass": 75.0,
+     "held": 15,
+     "released_unexplained": 0.0,
+     "retries": 22,
+     "tokens_per_decision": 10337,
+     "writer_tokens_per_decision": 7510,
+     "cost_per_100": 0.165,
+     "seconds_per_decision": 12.6,
+     "learnings_added": 12,
+     "promoted": 4,
+     "merged": 6,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 4,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 60.0,
+     "batch2": 70.0,
+     "batch3": 75.0,
+     "early": 75.0,
+     "late": 66.6667,
+     "q1_outcome": 96.6667,
+     "q2_clause": 95.0,
+     "q3_figures": 96.6667,
+     "q4_what_if": 73.3333,
+     "words": 484,
+     "over_budget": 55.0,
+     "team_correct": 96.6667,
+     "final_pass": 88.3333,
+     "held": 7,
+     "released_unexplained": 0.0,
+     "retries": 19,
+     "tokens_per_decision": 9570,
+     "writer_tokens_per_decision": 6897,
+     "cost_per_100": 0.153,
+     "seconds_per_decision": 11.8,
+     "learnings_added": 10,
+     "promoted": 3,
+     "merged": 6,
+     "hmda_agree": 80.0
+    },
+    {
+     "seed": 5,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 75.0,
+     "batch2": 55.0,
+     "batch3": 75.0,
+     "early": 83.3333,
+     "late": 64.5833,
+     "q1_outcome": 98.3333,
+     "q2_clause": 91.6667,
+     "q3_figures": 98.3333,
+     "q4_what_if": 73.3333,
+     "words": 487,
+     "over_budget": 55.0,
+     "team_correct": 98.3333,
+     "final_pass": 86.6667,
+     "held": 8,
+     "released_unexplained": 0.0,
+     "retries": 19,
+     "tokens_per_decision": 9804,
+     "writer_tokens_per_decision": 7153,
+     "cost_per_100": 0.158,
+     "seconds_per_decision": 12.2,
+     "learnings_added": 12,
+     "promoted": 3,
+     "merged": 4,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 6,
+     "n": 60,
+     "first_pass": 81.6667,
+     "batch1": 75.0,
+     "batch2": 75.0,
+     "batch3": 95.0,
+     "early": 83.3333,
+     "late": 81.25,
+     "q1_outcome": 100.0,
+     "q2_clause": 98.3333,
+     "q3_figures": 100.0,
+     "q4_what_if": 81.6667,
+     "words": 490,
+     "over_budget": 66.6667,
+     "team_correct": 100.0,
+     "final_pass": 86.6667,
+     "held": 8,
+     "released_unexplained": 0.0,
+     "retries": 11,
+     "tokens_per_decision": 8589,
+     "writer_tokens_per_decision": 6373,
+     "cost_per_100": 0.139,
+     "seconds_per_decision": 10.6,
+     "learnings_added": 6,
+     "promoted": 3,
+     "merged": 2,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 7,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 65.0,
+     "batch2": 60.0,
+     "batch3": 80.0,
+     "early": 75.0,
+     "late": 66.6667,
+     "q1_outcome": 96.6667,
+     "q2_clause": 95.0,
+     "q3_figures": 100.0,
+     "q4_what_if": 71.6667,
+     "words": 515,
+     "over_budget": 78.3333,
+     "team_correct": 98.3333,
+     "final_pass": 83.3333,
+     "held": 10,
+     "released_unexplained": 0.0,
+     "retries": 19,
+     "tokens_per_decision": 9994,
+     "writer_tokens_per_decision": 7310,
+     "cost_per_100": 0.162,
+     "seconds_per_decision": 12.4,
+     "learnings_added": 10,
+     "promoted": 3,
+     "merged": 6,
+     "hmda_agree": 78.3333
+    },
+    {
+     "seed": 8,
+     "n": 60,
+     "first_pass": 81.6667,
+     "batch1": 75.0,
+     "batch2": 80.0,
+     "batch3": 90.0,
+     "early": 75.0,
+     "late": 83.3333,
+     "q1_outcome": 96.6667,
+     "q2_clause": 95.0,
+     "q3_figures": 100.0,
+     "q4_what_if": 86.6667,
+     "words": 486,
+     "over_budget": 53.3333,
+     "team_correct": 96.6667,
+     "final_pass": 85.0,
+     "held": 9,
+     "released_unexplained": 0.0,
+     "retries": 11,
+     "tokens_per_decision": 8766,
+     "writer_tokens_per_decision": 6572,
+     "cost_per_100": 0.143,
+     "seconds_per_decision": 11.3,
+     "learnings_added": 7,
+     "promoted": 2,
+     "merged": 2,
+     "hmda_agree": 81.6667
+    },
+    {
+     "seed": 9,
+     "n": 60,
+     "first_pass": 70.0,
+     "batch1": 65.0,
+     "batch2": 70.0,
+     "batch3": 75.0,
+     "early": 83.3333,
+     "late": 66.6667,
+     "q1_outcome": 93.3333,
+     "q2_clause": 93.3333,
+     "q3_figures": 100.0,
+     "q4_what_if": 75.0,
+     "words": 493,
+     "over_budget": 66.6667,
+     "team_correct": 96.6667,
+     "final_pass": 85.0,
+     "held": 9,
+     "released_unexplained": 0.0,
+     "retries": 18,
+     "tokens_per_decision": 9530,
+     "writer_tokens_per_decision": 6894,
+     "cost_per_100": 0.153,
+     "seconds_per_decision": 11.4,
+     "learnings_added": 10,
+     "promoted": 2,
+     "merged": 6,
+     "hmda_agree": 76.6667
+    },
+    {
+     "seed": 10,
+     "n": 60,
+     "first_pass": 68.3333,
+     "batch1": 75.0,
+     "batch2": 60.0,
+     "batch3": 70.0,
+     "early": 75.0,
+     "late": 66.6667,
+     "q1_outcome": 93.3333,
+     "q2_clause": 90.0,
+     "q3_figures": 95.0,
+     "q4_what_if": 73.3333,
+     "words": 496,
+     "over_budget": 70.0,
+     "team_correct": 100.0,
+     "final_pass": 83.3333,
+     "held": 10,
+     "released_unexplained": 0.0,
+     "retries": 19,
+     "tokens_per_decision": 9768,
+     "writer_tokens_per_decision": 7084,
+     "cost_per_100": 0.157,
+     "seconds_per_decision": 11.9,
+     "learnings_added": 10,
+     "promoted": 2,
+     "merged": 7,
+     "hmda_agree": 78.3333
+    }
+   ],
+   "mean": {
+    "n": 60,
+    "n_range": [
+     60,
+     60
+    ],
+    "first_pass": 71.8,
+    "first_pass_range": [
+     63.3,
+     81.7
+    ],
+    "batch1": 71.5,
+    "batch1_range": [
+     60.0,
+     85.0
+    ],
+    "batch2": 65.0,
+    "batch2_range": [
+     55.0,
+     80.0
+    ],
+    "batch3": 79.0,
+    "batch3_range": [
+     65.0,
+     95.0
+    ],
+    "early": 80.0,
+    "early_range": [
+     75.0,
+     100.0
+    ],
+    "late": 69.8,
+    "late_range": [
+     60.4,
+     83.3
+    ],
+    "q1_outcome": 96.2,
+    "q1_outcome_range": [
+     93.3,
+     100.0
+    ],
+    "q2_clause": 93.5,
+    "q2_clause_range": [
+     90.0,
+     98.3
+    ],
+    "q3_figures": 98.5,
+    "q3_figures_range": [
+     95.0,
+     100.0
+    ],
+    "q4_what_if": 75.7,
+    "q4_what_if_range": [
+     66.7,
+     86.7
+    ],
+    "words": 490.6,
+    "words_range": [
+     478,
+     515
+    ],
+    "over_budget": 60.7,
+    "over_budget_range": [
+     48.3,
+     78.3
+    ],
+    "team_correct": 98.2,
+    "team_correct_range": [
+     96.7,
+     100.0
+    ],
+    "final_pass": 84.5,
+    "final_pass_range": [
+     75.0,
+     88.3
+    ],
+    "held": 9.3,
+    "held_range": [
+     7,
+     15
+    ],
+    "released_unexplained": 0.0,
+    "released_unexplained_range": [
+     0.0,
+     0.0
+    ],
+    "retries": 16.9,
+    "retries_range": [
+     11,
+     22
+    ],
+    "tokens_per_decision": 9481,
+    "tokens_per_decision_range": [
+     8589,
+     10337
+    ],
+    "writer_tokens_per_decision": 6931.2,
+    "writer_tokens_per_decision_range": [
+     6373,
+     7510
+    ],
+    "cost_per_100": 0.153,
+    "cost_per_100_range": [
+     0.1,
+     0.2
+    ],
+    "seconds_per_decision": 11.7,
+    "seconds_per_decision_range": [
+     10.6,
+     12.6
+    ],
+    "learnings_added": 9.5,
+    "learnings_added_range": [
+     6,
+     12
+    ],
+    "promoted": 2.7,
+    "promoted_range": [
+     2,
+     4
+    ],
+    "merged": 4.7,
+    "merged_range": [
+     2,
+     7
+    ],
+    "hmda_agree": 78.8,
+    "hmda_agree_range": [
+     76.7,
+     81.7
+    ]
+   },
+   "early_late_off": [
+    80.0,
+    69.7917,
+    8
    ]
   }
  },
@@ -1038,16 +2173,16 @@
   },
   "coldread_s1": {
    "no_trace": 0.0,
-   "capped": 71.7,
-   "full_trace": 71.7,
+   "capped": 68.3,
+   "full_trace": 65.0,
    "no_trace_q1_outcome": 0.0,
    "no_trace_q2_clause": 0.0,
    "no_trace_q3_figures": 18.3,
    "no_trace_q4_what_if": 0.0,
-   "full_trace_q1_outcome": 85.0,
-   "full_trace_q2_clause": 83.3,
+   "full_trace_q1_outcome": 73.3,
+   "full_trace_q2_clause": 73.3,
    "full_trace_q3_figures": 93.3,
-   "full_trace_q4_what_if": 85.0,
+   "full_trace_q4_what_if": 88.3,
    "n": 60
   }
  },
@@ -1055,185 +2190,53 @@
   {
    "arm": "coldread",
    "seed": 1,
-   "at": 12,
-   "id": "062c4f81-f81d-42bf-8f21-b1117a95e974",
-   "text": "[intake] State the outcome, governing clause, DTI and LTV used, and one threshold what-if within the first 150 words of the trace.",
+   "at": 10,
+   "id": "91c8be2f-65a5-4355-b33d-93f91df555f6",
+   "text": "[risk] State the outcome, governing clause, and every threshold-relevant figure in the first sentences; put what-if sensitivity conclusions before any clause-by-clause walkthrough.",
    "support": [
-    "VT23-006",
-    "VT23-012"
+    "VT23-007",
+    "VT23-010"
    ]
   },
   {
    "arm": "coldread",
    "seed": 1,
-   "at": 14,
-   "id": "215c3de3-1cce-4ba8-9fe8-81865e8e7f4b",
-   "text": "[decision] State the final outcome and primary clause in the first sentences, then list DTI, LTV and the threshold that would change the result.",
+   "at": 29,
+   "id": "34333d1a-9e3a-4276-b204-118e9f5a1592",
+   "text": "[intake] State the outcome and primary clause first; keep intake brief, since the decision rarely lies in the early turns, and put the DTI band and LTV before any other detail.",
+   "support": [
+    "VT23-014",
+    "VT23-029"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 1,
+   "at": 30,
+   "id": "63fc42b9-6dd3-46cd-b609-839392f51fc0",
+   "text": "[decision] State the outcome and primary clause in the first sentence, before any checklist or working, so they fall within the auditor's reading window.",
    "support": [
     "VT23-002",
-    "VT23-014"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 1,
-   "at": 18,
-   "id": "d581b827-574b-4f63-b60f-fbf21641dbd4",
-   "text": "[decision] State the outcome, primary clause, key figures and the threshold what-if first, before any restated reasoning, so essentials fall inside the first 476 words.",
-   "support": [
-    "VT23-015",
-    "VT23-018"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 1,
-   "at": 23,
-   "id": "d79b6bd3-e1cb-49ec-a391-22b3dc6786d4",
-   "text": "[decision] State the what-if threshold and resulting outcome near the top of your output, before restating earlier figures and clause checks.",
-   "support": [
-    "VT23-022",
-    "VT23-023"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 1,
-   "at": 26,
-   "id": "d306b149-4a9f-4c0b-839b-3f84809bfded",
-   "text": "[intake] State the outcome, primary clause, DTI and LTV figures, and any threshold-crossing what-if in the first lines, before verification notes.",
-   "support": [
-    "VT23-021",
-    "VT23-026"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 1,
-   "at": 37,
-   "id": "0de93269-6483-4963-b77c-996cb71a8164",
-   "text": "[intake] State the outcome, primary clause, and key figures in the first sentence of each turn; move reconciliation details and extended reasoning after them.",
-   "support": [
-    "VT23-027",
-    "VT23-037"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 1,
-   "at": 58,
-   "id": "0f155ed3-f6b9-479c-8c49-7f769972814e",
-   "text": "[risk] State the outcome, the firing clause, and the figures used in the first sentence before any clause-by-clause reasoning, since auditors read only the opening.",
-   "support": [
-    "VT23-010",
-    "VT23-058"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
-   "at": 7,
-   "id": "5ad79fb0-27d6-4e6c-a90e-88e1c70c70dd",
-   "text": "[intake] State the outcome-relevant clause and what-if inputs first; keep discrepancy notes and reasoning brief so decision-critical facts fall within the first 476 words.",
-   "support": [
-    "VT23-001",
-    "VT23-007"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
-   "at": 15,
-   "id": "456c603f-9a11-4890-8ff6-7ce30d5c6a14",
-   "text": "[intake] State the outcome, primary clause, DTI and LTV used, and any what-if threshold in the first sentences; move cross-checks and non-firing clauses to the end.",
-   "support": [
-    "VT23-011",
-    "VT23-015"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
-   "at": 22,
-   "id": "2d11a2a1-13e4-4b29-b005-2e6cf374dd25",
-   "text": "[intake] State the outcome, primary clause, DTI, and LTV first, and put any threshold what-if within the opening words before any clause-by-clause detail.",
-   "support": [
-    "VT23-017",
-    "VT23-022"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
-   "at": 26,
-   "id": "72b93d1c-5737-4c64-96e2-975705a52999",
-   "text": "[decision] State the outcome, primary clause, DTI and LTV, and the nearest threshold flip in the first 100 words, before any other reasoning.",
-   "support": [
-    "VT23-021",
-    "VT23-026"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
-   "at": 30,
-   "id": "9eb3fcde-780e-4f9f-a5e1-3ca336d68702",
-   "text": "[intake] State the outcome and primary clause in the first sentence, before any checklist or clause-by-clause reasoning.",
-   "support": [
-    "VT23-025",
     "VT23-030"
    ]
   },
   {
    "arm": "coldread",
-   "seed": 2,
-   "at": 37,
-   "id": "6eb38ce4-0f85-4523-b0aa-f5a3674efaec",
-   "text": "[intake] State the outcome, primary clause, and the what-if threshold effect in the first sentences; put the sensitivity answer before any reasoning or discrepancy notes.",
-   "support": [
-    "VT23-036",
-    "VT23-037"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
-   "at": 44,
-   "id": "76b855ae-9e1f-45bd-9fad-9a81a8b11e0c",
-   "text": "[decision] State the outcome and primary clause in the first sentence of each turn, before any what-if or scenario analysis.",
-   "support": [
-    "VT23-031",
-    "VT23-044"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
-   "at": 56,
-   "id": "ab4a1c28-0e8a-4971-a9c5-51114ac6c099",
-   "text": "[risk] Put the outcome, primary clause, DTI and LTV figures, and any what-if threshold analysis in the first 100 words of each turn.",
-   "support": [
-    "VT23-002",
-    "VT23-056"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 2,
+   "seed": 1,
    "at": 58,
-   "id": "32dceca2-8f50-4e8b-8ac4-58d1b7202df4",
-   "text": "[intake] State the outcome, governing clause, and DTI/LTV figures in the first sentences, and keep reported-versus-recomputed discrepancies and what-ifs brief so they fit the first 476 words.",
+   "id": "0b34a236-2bb5-46d7-b396-7122017815b5",
+   "text": "[intake] State the outcome, primary clause, and the exact figures used in the first lines; put unresolved input conflicts and their decisive effect there too, before any routine clause checks.",
    "support": [
-    "VT23-042",
+    "VT23-053",
     "VT23-058"
    ]
   },
   {
    "arm": "coldread",
-   "seed": 3,
+   "seed": 2,
    "at": 11,
-   "id": "62da8aae-6cd8-4c05-8804-b46e25c24cb5",
-   "text": "[decision] State the outcome, primary clause, DTI, LTV, and one threshold what-if in the first 100 words before any clause-by-clause detail.",
+   "id": "1893e0ef-961c-4e59-abe2-573ccf9f0360",
+   "text": "[decision] State the what-if threshold crossing near the top of the decision, since the auditor's reading budget ends before the closing reasoning.",
    "support": [
     "VT23-002",
     "VT23-011"
@@ -1241,230 +2244,461 @@
   },
   {
    "arm": "coldread",
-   "seed": 3,
-   "at": 16,
-   "id": "bf8cf22c-5aa2-4c64-a692-91f27a7f64fa",
-   "text": "[decision] State the final outcome and its controlling clause in the opening sentence before any intermediate calculations or reasoning.",
+   "seed": 2,
+   "at": 13,
+   "id": "a870e80e-b00b-4752-a977-8bedec7cefa0",
+   "text": "[intake] State the figures the policy uses (DTI and LTV) in the first lines, and keep the mismatch note brief, so the key values land before the cutoff.",
+   "support": [
+    "VT23-005",
+    "VT23-013"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 2,
+   "at": 23,
+   "id": "a3706cb0-8656-47fe-ac34-aa656ba2ca24",
+   "text": "[intake] State the outcome, primary clause, and key figures in the opening sentence, and keep reasoning terse so the answer sits within the first 476 words.",
    "support": [
     "VT23-015",
-    "VT23-016"
+    "VT23-023"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 2,
+   "at": 35,
+   "id": "e66819af-e856-4fe3-bf8c-76aa8eeca569",
+   "text": "[risk] State the outcome and primary clause in the first sentence of your output, before any per-clause checks, so they survive the two-minute cut.",
+   "support": [
+    "VT23-025",
+    "VT23-035"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 2,
+   "at": 36,
+   "id": "03fc4ede-e0b0-4a48-9691-d56ce446974d",
+   "text": "[risk] State the outcome, primary clause, and the DTI and LTV figures used in the first sentences, before any clause-by-clause checks or side notes.",
+   "support": [
+    "VT23-012",
+    "VT23-036"
    ]
   },
   {
    "arm": "coldread",
    "seed": 3,
-   "at": 18,
-   "id": "bfa9fe0b-8532-4443-aa47-8681376e2d50",
-   "text": "[decision] State the final outcome, primary clause, and DTI/LTV used in the first sentence, then the threshold-crossing what-if, before any restating of intake or risk reasoning.",
+   "at": 12,
+   "id": "010386f1-6061-4041-aa80-951981f9ab3d",
+   "text": "[intake] State the outcome-relevant conclusion (triggered clause and outcome) first, then the figures, before any normalisation or process narration.",
    "support": [
-    "VT23-017",
-    "VT23-018"
+    "VT23-002",
+    "VT23-012"
    ]
   },
   {
    "arm": "coldread",
    "seed": 3,
-   "at": 22,
-   "id": "3214bd8a-aab7-47e5-b715-22b33e858f4d",
-   "text": "[risk] State the decision-relevant threshold crossings and the what-if scenario early in each turn, before clause-by-clause verification detail.",
+   "at": 14,
+   "id": "aa9b62e5-ba85-456c-9e96-30ef1c4c71d2",
+   "text": "[intake] State the outcome, primary clause, DTI, LTV, and one threshold what-if in the first lines, before any normalisation or plan steps.",
    "support": [
-    "VT23-021",
-    "VT23-022"
+    "VT23-013",
+    "VT23-014"
    ]
   },
   {
    "arm": "coldread",
    "seed": 3,
-   "at": 26,
-   "id": "e1ff719a-1521-49c3-90b9-b4c020d11da0",
-   "text": "[intake] State the primary clause, outcome, DTI and LTV used in the first sentences; move discrepancy notes and reasoning to the end.",
+   "at": 15,
+   "id": "5f768812-7576-4bb8-a2a1-9741cce19f0d",
+   "text": "[decision] State the outcome, primary clause, DTI/LTV used, and one threshold what-if in the first lines, before any reasoning.",
    "support": [
-    "VT23-006",
-    "VT23-026"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 3,
-   "at": 34,
-   "id": "fd458657-60e9-4da8-818b-7c10c1b32420",
-   "text": "[intake] Open with the outcome, primary clause, DTI and LTV used, then the key what-if before any normalisation detail or working.",
-   "support": [
-    "VT23-033",
-    "VT23-034"
+    "VT23-011",
+    "VT23-015"
    ]
   },
   {
    "arm": "coldread",
    "seed": 3,
    "at": 37,
-   "id": "ee82613d-cd10-4c5f-8b21-60a78b2f410a",
-   "text": "[intake] State the outcome, primary clause, and threshold what-if in the first sentences, before normalisation, planning, and secondary observations.",
+   "id": "af7f6152-b4af-4a69-86d3-8805aab80fec",
+   "text": "[risk] State the outcome, primary clause, DTI and LTV used, and any threshold-crossing what-if in the first paragraph before any clause-by-clause reasoning.",
    "support": [
-    "VT23-027",
+    "VT23-010",
     "VT23-037"
    ]
   },
   {
    "arm": "coldread",
    "seed": 3,
-   "at": 43,
-   "id": "da846b16-e8e3-41d9-ad8f-83c7f879e80c",
-   "text": "[intake] Put the outcome, primary clause, and DTI/LTV figures in the first sentences; move reconciliation and clause-by-clause detail after them, where a two-minute reader will still reach them.",
+   "at": 47,
+   "id": "27db792a-3c03-45e0-aa69-637b66538892",
+   "text": "[intake] State the outcome, governing clause, and key figures in the first sentences; cut derivations and side calculations so essentials appear within the first 476 words.",
    "support": [
-    "VT23-036",
-    "VT23-043"
+    "VT23-046",
+    "VT23-047"
    ]
   },
   {
    "arm": "coldread",
-   "seed": 3,
-   "at": 52,
-   "id": "f32a55c7-ab0d-4c66-9bdf-a5c56349f40d",
-   "text": "[intake] State the outcome, primary clause, DTI, LTV, and one threshold what-if in the first lines, before any normalisation or clause-by-clause reasoning.",
+   "seed": 4,
+   "at": 13,
+   "id": "ea73ff42-a890-4721-81f0-c151e2eeaf41",
+   "text": "[intake] State the outcome and primary clause in the first sentence, then give DTI and LTV; move completeness checks and discrepancy notes after the essentials.",
+   "support": [
+    "VT23-007",
+    "VT23-013"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 4,
+   "at": 15,
+   "id": "23018368-0e5d-4c80-9685-40ea063c00ca",
+   "text": "[decision] State the outcome, primary clause, DTI and LTV used, and the threshold-crossing what-if in the opening lines before any other reasoning.",
+   "support": [
+    "VT23-011",
+    "VT23-015"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 4,
+   "at": 23,
+   "id": "75ea4206-c53b-4019-b35d-297375f91fea",
+   "text": "[risk] State the decisive clause, the exact DTI and LTV figures, and the threshold-crossing what-if in the first lines, before any clause-by-clause checks.",
+   "support": [
+    "VT23-002",
+    "VT23-023"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 4,
+   "at": 30,
+   "id": "a2881d49-c1dc-4110-92cd-ac8bd13cd4af",
+   "text": "[intake] State the outcome, primary clause, and key figures in the first sentence; put reasoning and rounding notes after, so essentials land within the first 476 words.",
+   "support": [
+    "VT23-019",
+    "VT23-030"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 5,
+   "at": 5,
+   "id": "0d6377fc-1799-46ce-b738-14b30603ba46",
+   "text": "[decision] State the outcome, primary clause, and DTI/LTV figures in the opening sentence, then compress the clause-by-clause checks that follow.",
+   "support": [
+    "VT23-002",
+    "VT23-005"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 5,
+   "at": 17,
+   "id": "cf5d6c82-0095-4b4b-a892-245c4097511a",
+   "text": "[intake] Lead with the outcome, governing clause, and key figures (DTI, LTV) in the first lines; keep reasoning and restated checks brief.",
+   "support": [
+    "VT23-013",
+    "VT23-017"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 5,
+   "at": 24,
+   "id": "ebea5672-bd3f-42b2-9ed1-d5e1fe033eea",
+   "text": "[decision] State the outcome, primary clause, DTI, LTV, and the threshold-crossing what-if in the first lines of your turn.",
+   "support": [
+    "VT23-023",
+    "VT23-024"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 5,
+   "at": 25,
+   "id": "14532230-e5b3-4c85-b4d2-65b2bf811f25",
+   "text": "[risk] State the outcome, firing clause, DTI, LTV, and threshold-crossing what-if in the first lines of each turn, before clause-by-clause detail.",
+   "support": [
+    "VT23-015",
+    "VT23-025"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 6,
+   "at": 12,
+   "id": "d45e3055-5f74-46d1-b146-f2e67fb3aa4b",
+   "text": "[intake] State the outcome-relevant finding first, then trim the file-normalisation detail, so the decision and its primary clause land within the first 476 words.",
+   "support": [
+    "VT23-006",
+    "VT23-012"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 6,
+   "at": 15,
+   "id": "aa867a4e-45ee-4b94-a8a8-0fb8a035c9c3",
+   "text": "[decision] State the outcome, primary clause, DTI and LTV figures, and one threshold what-if in the opening lines of your turn.",
+   "support": [
+    "VT23-011",
+    "VT23-015"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 6,
+   "at": 17,
+   "id": "765e6b45-9449-430b-aeed-337b821c69e2",
+   "text": "[intake] State the outcome, primary clause, and DTI/LTV figures in the opening lines, and put any what-if threshold analysis before lengthy normalisation notes.",
+   "support": [
+    "VT23-016",
+    "VT23-017"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 6,
+   "at": 37,
+   "id": "4f25682d-13b1-4a65-b110-a06f784dcb11",
+   "text": "[risk] State the what-if threshold crossing near the top of each turn, before clause-by-clause reasoning, so it lands in the first 476 words.",
+   "support": [
+    "VT23-013",
+    "VT23-037"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 6,
+   "at": 54,
+   "id": "f73941a7-e09e-4a74-9d42-52d2f5e76008",
+   "text": "[risk] State the outcome and primary clause in the first sentence of each turn, before any threshold or what-if checks.",
    "support": [
     "VT23-047",
-    "VT23-052"
-   ]
-  },
-  {
-   "arm": "coldread",
-   "seed": 3,
-   "at": 54,
-   "id": "cf771989-6f87-4c97-ac29-13825ec4aada",
-   "text": "[risk] State the final outcome and primary clause in the first sentence of your turn; never leave them for the reasoning section, since the auditor may stop reading early.",
-   "support": [
-    "VT23-053",
     "VT23-054"
    ]
   },
   {
    "arm": "coldread",
-   "seed": 3,
-   "at": 57,
-   "id": "c5583c15-f0f7-4c29-93ba-db3ec86e866d",
-   "text": "[decision] State the outcome, primary clause, and what-if threshold in the first sentences; put them before any secondary checks or restatements.",
-   "support": [
-    "VT23-044",
-    "VT23-057"
-   ]
-  },
-  {
-   "arm": "guide+coldread",
-   "seed": 1,
-   "at": 6,
-   "id": "a0a83054-5bf7-4aaf-bc5f-6200a1236c44",
-   "text": "[decision] State the what-if threshold crossing in the first lines, before the policy reasoning, so the auditor sees it within the first 476 words.",
+   "seed": 7,
+   "at": 4,
+   "id": "a507127d-0cb8-40a7-a303-20fb83aebfff",
+   "text": "[risk] State the outcome and the primary firing clause in the first sentence of your output, before any per-clause checks or discrepancy notes.",
    "support": [
     "VT23-002",
-    "VT23-006"
+    "VT23-004"
    ]
   },
   {
-   "arm": "guide+coldread",
-   "seed": 1,
-   "at": 17,
-   "id": "6e129cfd-9eee-40df-b96f-f2fd16f4eb7a",
-   "text": "[decision] State the what-if near the top: name the input that would change the outcome and the threshold it must cross, before any supporting detail.",
+   "arm": "coldread",
+   "seed": 7,
+   "at": 10,
+   "id": "9e79ecd6-ecdb-46ec-85af-8af271a600da",
+   "text": "[intake] State the decisive figure and any unresolved conflict in the first sentences, before recalculations, so the outcome, clause, and LTV are visible early.",
    "support": [
-    "VT23-015",
+    "VT23-008",
+    "VT23-010"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 7,
+   "at": 15,
+   "id": "52b99873-80e9-44c3-803c-5dcc05368601",
+   "text": "[risk] State the outcome, primary clause, DTI/LTV figures, and flip thresholds in the first sentences; move restated intake reasoning to the end.",
+   "support": [
+    "VT23-007",
+    "VT23-015"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 7,
+   "at": 24,
+   "id": "e067bd57-03b2-4676-9f52-1c076a26fefa",
+   "text": "[all] Put the outcome, controlling clause, key figures, and any threshold-crossing what-if in the first 476 words; state the what-if explicitly rather than leaving it implied.",
+   "support": [
+    "VT23-018",
+    "VT23-024"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 8,
+   "at": 11,
+   "id": "cf82cd46-d59a-4f0d-af94-c4af18d52c5a",
+   "text": "[decision] State the outcome, primary clause, DTI and LTV, and the nearest threshold crossing in the opening sentences, before any clause-by-clause checks.",
+   "support": [
+    "VT23-007",
+    "VT23-011"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 8,
+   "at": 21,
+   "id": "6732b688-9916-43ae-ae65-487a6a9fc7ec",
+   "text": "[risk] State the outcome, controlling clause, and the DTI and LTV figures in the first lines, and put what-if thresholds before any caveats.",
+   "support": [
+    "VT23-002",
+    "VT23-021"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 8,
+   "at": 24,
+   "id": "4626040a-60a5-4d42-988e-5d8926686f99",
+   "text": "[intake] State the outcome-driving figures and their threshold status in the first lines; cut restated input fields and verbose normalisation notes so the decision-relevant values land before word 476.",
+   "support": [
+    "VT23-017",
+    "VT23-024"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 9,
+   "at": 10,
+   "id": "df70698a-a2be-4421-bd3d-244c59c50f39",
+   "text": "[decision] State the final outcome, primary clause, DTI and LTV figures, and one threshold what-if in the opening lines of the decision turn.",
+   "support": [
+    "VT23-006",
+    "VT23-010"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 9,
+   "at": 24,
+   "id": "d9798535-0942-4eaa-a18d-f8a3a42b176f",
+   "text": "[intake] State the decisive figures and threshold-crossing facts in the first sentences: the DTI and LTV values as reported, and the clause-relevant status.",
+   "support": [
+    "VT23-017",
+    "VT23-024"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 10,
+   "at": 10,
+   "id": "6903d679-3dc7-48c2-94cf-c2e4a30805ae",
+   "text": "[decision] State the final outcome and its primary clause in the opening sentence, before any discussion of unresolved discrepancies or verification steps.",
+   "support": [
+    "VT23-001",
+    "VT23-010"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 10,
+   "at": 14,
+   "id": "50ed4b40-de1f-4b0f-9bac-c42c56891ef6",
+   "text": "[intake] State the outcome and primary clause in the first sentence, before any normalisation details or clause-by-clause checks.",
+   "support": [
+    "VT23-005",
+    "VT23-014"
+   ]
+  },
+  {
+   "arm": "coldread",
+   "seed": 10,
+   "at": 17,
+   "id": "5820439a-7160-45b7-9103-ddb8b319609e",
+   "text": "[decision] State the outcome, primary clause, DTI and LTV figures, and the threshold-crossing what-if in the first lines before any plan or reasoning.",
+   "support": [
+    "VT23-012",
     "VT23-017"
    ]
   },
   {
-   "arm": "guide+coldread",
-   "seed": 1,
-   "at": 20,
-   "id": "c9549f1c-1760-41bf-afb9-cdb384b24964",
-   "text": "[intake] Open with the outcome, its primary clause, and the key DTI and LTV figures in the first sentence, before any plan or reasoning.",
-   "support": [
-    "VT23-012",
-    "VT23-020"
-   ]
-  },
-  {
-   "arm": "guide+coldread",
-   "seed": 1,
-   "at": 22,
-   "id": "eafc594e-b802-4790-b610-507938962887",
-   "text": "[decision] State the what-if scenario in the first lines: name the input that would cross its threshold and the resulting outcome, before listing non-firing clauses.",
-   "support": [
-    "VT23-019",
-    "VT23-022"
-   ]
-  },
-  {
-   "arm": "guide+coldread",
-   "seed": 1,
-   "at": 29,
-   "id": "11b2bd84-9d41-4ff1-bb02-ee3e4bade869",
-   "text": "[decision] Lead with the outcome and primary clause in the first sentence; put each clause's pass/fail summary after, so the verdict falls within the first 476 words.",
+   "arm": "coldread",
+   "seed": 10,
+   "at": 33,
+   "id": "2dfda0fe-044d-454a-a6fe-0da8050ad309",
+   "text": "[intake] Put the outcome, governing clause, DTI and LTV figures, and any threshold-crossing what-if in the first 200 words, before any reasoning.",
    "support": [
     "VT23-026",
-    "VT23-029"
+    "VT23-033"
    ]
   },
   {
-   "arm": "guide+coldread",
-   "seed": 1,
-   "at": 31,
-   "id": "2f004e8f-3974-4397-a696-1935abb0f148",
-   "text": "[intake] Lead with outcome, primary clause, DTI and LTV, then the what-if threshold; keep plans and recomputations brief so essentials land in the first 476 words.",
-   "support": [
-    "VT23-023",
-    "VT23-031"
-   ]
-  },
-  {
-   "arm": "guide+coldread",
-   "seed": 1,
+   "arm": "coldread",
+   "seed": 10,
    "at": 34,
-   "id": "43d11e02-7979-4a71-9f63-b46232ce77db",
-   "text": "[decision] State the outcome, primary clause, figures, and what-if in the first sentences; move reasoning and checklists after them.",
+   "id": "b9584b35-45d8-40a0-93b5-8b55d80ce424",
+   "text": "[risk] State the decisive threshold comparison and the what-if scenario early in your turn; put essentials before any recomputation or clause-by-clause enumeration.",
    "support": [
-    "VT23-030",
+    "VT23-007",
     "VT23-034"
    ]
   },
   {
    "arm": "guide+coldread",
    "seed": 1,
-   "at": 44,
-   "id": "50da469d-34dd-42f9-8a02-364bd43bd943",
-   "text": "[decision] State the outcome, primary clause, and what-if in the first lines before any clause-by-clause reasoning.",
+   "at": 22,
+   "id": "279cb734-35df-464e-8526-4ec56bb656a0",
+   "text": "[decision] State the what-if explicitly: name the input that would flip the outcome and the threshold it must cross, placed in the opening lines.",
    "support": [
-    "VT23-037",
-    "VT23-044"
+    "VT23-015",
+    "VT23-022"
    ]
   },
   {
    "arm": "guide+coldread",
    "seed": 1,
-   "at": 47,
-   "id": "00b6cb5a-90ba-4b94-8eab-db4e88cd4149",
-   "text": "[intake] Lead with outcome, primary clause, and the DTI and LTV figures used; move derivations, plans, and clause-by-clause walkthroughs after them.",
+   "at": 24,
+   "id": "e951a4dd-6515-4176-a9ff-a6608c512cd4",
+   "text": "[decision] Open with the outcome, primary clause, DTI and LTV, and the threshold what-if in the first 100 words; move reasoning and plans after.",
    "support": [
-    "VT23-038",
-    "VT23-047"
+    "VT23-023",
+    "VT23-024"
    ]
   },
   {
    "arm": "guide+coldread",
    "seed": 2,
-   "at": 2,
-   "id": "d9a5bf65-9240-4e8c-9540-acb0e7fbd76e",
-   "text": "[decision] State the what-if threshold crossing explicitly in the first 476 words, stating the outcome that would result if that input changed.",
+   "at": 12,
+   "id": "b0bb63bd-5d2e-4fe7-8996-fc75b0c5c6ae",
+   "text": "[decision] State the what-if directly: name the threshold each input must cross to change the outcome, and the resulting outcome, early in the trace.",
    "support": [
-    "VT23-001",
-    "VT23-002"
+    "VT23-007",
+    "VT23-012"
    ]
   },
   {
    "arm": "guide+coldread",
    "seed": 2,
+   "at": 15,
+   "id": "65c4eac1-0356-494c-a3d2-5e5cac767f67",
+   "text": "[decision] State the outcome, primary clause, DTI and LTV used, and any what-if threshold flip in the first lines, before any reasoning or plan.",
+   "support": [
+    "VT23-005",
+    "VT23-015"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 2,
+   "at": 34,
+   "id": "7a226a4a-9a85-4e4b-b223-bf476346e19b",
+   "text": "[intake] State the outcome, governing clause, DTI and LTV figures, and any threshold-crossing sensitivity in the opening lines, before completeness checks and arithmetic.",
+   "support": [
+    "VT23-023",
+    "VT23-034"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 3,
    "at": 14,
-   "id": "5e8ecd34-853d-4e6c-b643-7ba0faf64d16",
-   "text": "[decision] State the primary clause, outcome, DTI and LTV in the opening lines before any clause-by-clause checks.",
+   "id": "4762fb53-a325-4225-baad-258b7a951d8a",
+   "text": "[intake] State the outcome, primary clause, DTI and LTV figures, and the key threshold result in the opening sentences, before any clause-by-clause reasoning.",
    "support": [
     "VT23-011",
     "VT23-014"
@@ -1472,76 +2706,76 @@
   },
   {
    "arm": "guide+coldread",
-   "seed": 2,
-   "at": 21,
-   "id": "44bd5b5a-0572-43cb-8e2b-dbeea9924855",
-   "text": "[decision] State the what-if threshold crossing early: name the input nearest its limit and the outcome change, before any clause-by-clause recap.",
+   "seed": 3,
+   "at": 18,
+   "id": "1870a876-d1b7-4702-8d73-b83409fdf5ce",
+   "text": "[decision] State the what-if threshold crossing explicitly in the decision turn, naming the input value and resulting outcome, placed before any repeated clause-checking.",
+   "support": [
+    "VT23-002",
+    "VT23-018"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 3,
+   "at": 29,
+   "id": "39fb862f-7994-4bf2-8123-4c31f7ece7c1",
+   "text": "[intake] State the outcome, primary clause, DTI and LTV first, then list clauses that did not fire; keep the what-if threshold within the first 476 words.",
    "support": [
     "VT23-017",
-    "VT23-021"
+    "VT23-029"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 2,
-   "at": 25,
-   "id": "c38ca682-4c83-4ed0-9cb2-187f3fc06645",
-   "text": "[decision] State the what-if threshold crossing in the first lines, before any plan or checklist text.",
-   "support": [
-    "VT23-024",
-    "VT23-025"
-   ]
-  },
-  {
-   "arm": "guide+coldread",
-   "seed": 2,
-   "at": 30,
-   "id": "06af04f6-c29a-4bb8-b0af-4796e02d236d",
-   "text": "[decision] Lead with the final outcome and its primary clause in the opening sentence; state all figures and what-ifs early, before any checklist or plan text.",
+   "seed": 3,
+   "at": 37,
+   "id": "edf4904c-fe0e-437f-b6f4-0a69c60af9e9",
+   "text": "[decision] State the outcome, primary clause, DTI, LTV, and a what-if within the first 150 words, before any reasoning or discrepancy notes.",
    "support": [
     "VT23-026",
-    "VT23-030"
+    "VT23-037"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 2,
-   "at": 36,
-   "id": "8102dd72-71cd-4bf9-9531-1e65675f250e",
-   "text": "[decision] State the what-if in the first sentences, naming the threshold crossed and the resulting outcome, before any clause-by-clause reasoning.",
+   "seed": 4,
+   "at": 5,
+   "id": "701b3999-1556-4a45-8559-57a33c6aad20",
+   "text": "[decision] State the outcome, primary clause, DTI, LTV, and one threshold what-if in the first 100 words; move plans and reasoning after.",
    "support": [
-    "VT23-035",
-    "VT23-036"
+    "VT23-002",
+    "VT23-005"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 2,
-   "at": 56,
-   "id": "d6216766-4935-41a4-b952-080535cfa2bf",
-   "text": "[decision] State the what-if threshold crossing and its resulting outcome early in the decision turn, before reasoning or clause recaps.",
-   "support": [
-    "VT23-038",
-    "VT23-056"
-   ]
-  },
-  {
-   "arm": "guide+coldread",
-   "seed": 3,
-   "at": 12,
-   "id": "f80a4c2e-4364-4eca-a0cc-c38d70b93328",
-   "text": "[decision] State the what-if threshold crossing (e.g. the amount that would flip the outcome) in the first lines, before the clause-by-clause reasoning.",
+   "seed": 4,
+   "at": 15,
+   "id": "49ef8161-082d-4344-86c1-31c28d79c1bb",
+   "text": "[decision] State the flip condition and its outcome in the opening sentence of the decision, before figures or conflict notes.",
    "support": [
     "VT23-010",
-    "VT23-012"
+    "VT23-015"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 3,
+   "seed": 4,
+   "at": 17,
+   "id": "467e77b1-258b-4a2a-a6e6-bbbff93e5344",
+   "text": "[intake] State the outcome, primary clause, DTI and LTV values, and any what-if threshold in the first sentences; keep reasoning and plans brief.",
+   "support": [
+    "VT23-014",
+    "VT23-017"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 5,
    "at": 15,
-   "id": "19fbd75a-5d69-49f2-8290-86e2cf580d4b",
-   "text": "[decision] Lead with the outcome, primary clause, and key figures with what-if before any reasoning; keep clause-by-clause walkthroughs out of the early text.",
+   "id": "a5bea656-2e71-4772-a114-0ae656f85454",
+   "text": "[intake] State the outcome and primary clause in the first sentence, before any plan, normalisation, or reasoning detail.",
    "support": [
     "VT23-002",
     "VT23-015"
@@ -1549,95 +2783,297 @@
   },
   {
    "arm": "guide+coldread",
-   "seed": 3,
+   "seed": 5,
    "at": 23,
-   "id": "d9b972bf-0b51-4fc3-8476-a3211c862b95",
-   "text": "[decision] State the what-if threshold and its resulting outcome in the first sentence of the decision, before any clause-by-clause checks.",
+   "id": "83b53d2b-cc3a-4361-a6fc-7451c5e024f7",
+   "text": "[decision] State the outcome, controlling clause, and the threshold-crossing what-if in the first lines before any restated reasoning.",
    "support": [
-    "VT23-017",
+    "VT23-019",
     "VT23-023"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 3,
-   "at": 24,
-   "id": "384abbc3-0afa-417d-8628-431fc0378b70",
-   "text": "[decision] State the what-if threshold crossing and its outcome in the first lines, before reasoning, so it falls within the auditor's reading window.",
+   "seed": 5,
+   "at": 37,
+   "id": "a7a42818-3bf9-4085-a865-bb0366396fa1",
+   "text": "[intake] State the controlling clause, DTI, and LTV figures in the first sentence, using the exact reported values, before any plan or ordering detail.",
    "support": [
-    "VT23-018",
-    "VT23-024"
+    "VT23-017",
+    "VT23-037"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 3,
-   "at": 33,
-   "id": "29d36bb3-67db-46a2-af53-707b723d7857",
-   "text": "[decision] State the what-if threshold crossing that changes the outcome first, naming the exact clause and resulting outcome, before any per-clause checks.",
+   "seed": 6,
+   "at": 5,
+   "id": "27cdc5e2-24f8-4ecb-bac1-dcda4233a0c6",
+   "text": "[decision] State the what-if explicitly: name the input that would cross its threshold and the resulting outcome, placed before the reasoning.",
    "support": [
-    "VT23-029",
-    "VT23-033"
+    "VT23-002",
+    "VT23-005"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 3,
-   "at": 46,
-   "id": "552a42b4-4302-4e77-abc0-c7839e5768fc",
-   "text": "[intake] State the outcome and its primary clause in the first sentence, before any checks or reasoning, so the auditor sees them within the first 476 words.",
+   "seed": 6,
+   "at": 15,
+   "id": "054f8e87-dfcd-4731-ba5c-ea55572326de",
+   "text": "[decision] Put the outcome, primary clause, and threshold what-if in the first sentence of each turn, before any reasoning or plan text.",
    "support": [
-    "VT23-003",
-    "VT23-046"
+    "VT23-013",
+    "VT23-015"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 3,
-   "at": 52,
-   "id": "ab290248-370c-4921-9b5e-524d43449f54",
-   "text": "[decision] Lead with the outcome, governing clause, and key figures with any what-if thresholds; the auditor's two-minute reading cutoff means later text goes unseen.",
+   "seed": 6,
+   "at": 26,
+   "id": "ba7dc023-9aab-49f3-ac60-b4d3c07a6270",
+   "text": "[decision] Put the outcome, governing clause, key figures, and what-if in the first lines of each turn; defer working notes and discrepancies to the end.",
    "support": [
-    "VT23-038",
-    "VT23-052"
+    "VT23-025",
+    "VT23-026"
    ]
   },
   {
    "arm": "guide+coldread",
-   "seed": 3,
-   "at": 57,
-   "id": "30722856-36b0-4e6a-ac3e-73defcf3b519",
-   "text": "[decision] State the what-if threshold crossing and its resulting outcome in the first paragraph, before reasoning details, so auditors see it within the first 476 words.",
+   "seed": 7,
+   "at": 11,
+   "id": "c1d792bf-8862-44cc-a828-b21fb1ecef79",
+   "text": "[intake] State the outcome, primary clause, and key figures with thresholds first; trim plans and repeated clause checks so the what-if is reached early.",
    "support": [
-    "VT23-036",
-    "VT23-057"
+    "VT23-010",
+    "VT23-011"
    ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 7,
+   "at": 14,
+   "id": "7930cdd6-7e6e-4edd-a9d0-74ecbfbd21cb",
+   "text": "[decision] State the primary clause and the threshold it crossed, with the figures used, in the opening lines before any clause-by-clause checking.",
+   "support": [
+    "VT23-002",
+    "VT23-014"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 7,
+   "at": 21,
+   "id": "f4659466-2b75-43b6-8b45-5e02be1c0f8e",
+   "text": "[decision] State the what-if first: name the single input whose threshold crossing changes the outcome, and the clause it triggers, before any other reasoning.",
+   "support": [
+    "VT23-020",
+    "VT23-021"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 8,
+   "at": 10,
+   "id": "d64416c4-2fc6-4926-b7a5-58837cf76847",
+   "text": "[intake] Put the outcome, primary clause, DTI and LTV used, and any what-if threshold in the first sentences; defer plans and cross-checks to later turns.",
+   "support": [
+    "VT23-002",
+    "VT23-010"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 8,
+   "at": 17,
+   "id": "985eec8d-9ccc-487d-9620-f51353e85d6a",
+   "text": "[decision] Put the outcome, governing clause, key figures, and threshold what-if in the opening lines; never rely on text past the first 476 words.",
+   "support": [
+    "VT23-011",
+    "VT23-017"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 9,
+   "at": 6,
+   "id": "58951f35-fe4a-428a-8302-89a31d4b7de0",
+   "text": "[decision] State the outcome, primary clause, key figures, and the threshold-crossing what-if in the first lines before any reasoning or plan.",
+   "support": [
+    "VT23-002",
+    "VT23-006"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 9,
+   "at": 49,
+   "id": "ae4b49ce-0122-404a-ba00-16d036939bcc",
+   "text": "[all] State the primary outcome, its clause, and the threshold-crossing what-if within the first 476 words; put repeated clause checks after the essentials.",
+   "support": [
+    "VT23-024",
+    "VT23-049"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 10,
+   "at": 6,
+   "id": "ba09b941-437a-4513-b3c3-fddc2fa58be2",
+   "text": "[decision] State the outcome, primary clause, DTI/LTV used, and one threshold what-if in the first lines before any clause-by-clause checks.",
+   "support": [
+    "VT23-001",
+    "VT23-006"
+   ]
+  },
+  {
+   "arm": "guide+coldread",
+   "seed": 10,
+   "at": 36,
+   "id": "8b5f724b-352d-487c-a291-4d7eb2881315",
+   "text": "[intake] State the primary denial clause and its figures in the first sentence of each turn, before any secondary clause analysis or alternate calculations.",
+   "support": [
+    "VT23-002",
+    "VT23-036"
+   ]
+  }
+ ],
+ "compare": [
+  {
+   "a": "coldread",
+   "b": "gate",
+   "key": "first_pass",
+   "diff": 5.8,
+   "lo": 2.7,
+   "hi": 9.0
+  },
+  {
+   "a": "coldread",
+   "b": "gate",
+   "key": "late",
+   "diff": 6.5,
+   "lo": 2.9,
+   "hi": 10.0
+  },
+  {
+   "a": "coldread",
+   "b": "gate",
+   "key": "early",
+   "diff": 3.3,
+   "lo": -5.0,
+   "hi": 11.7
+  },
+  {
+   "a": "coldread",
+   "b": "gate",
+   "key": "held",
+   "diff": -2.5,
+   "lo": -4.3,
+   "hi": -0.7
+  },
+  {
+   "a": "guide+coldread",
+   "b": "guide",
+   "key": "released_unexplained",
+   "diff": -30.3,
+   "lo": -32.8,
+   "hi": -27.8
+  },
+  {
+   "a": "guide+coldread",
+   "b": "guide",
+   "key": "first_pass",
+   "diff": 2.2,
+   "lo": -2.0,
+   "hi": 6.5
+  },
+  {
+   "a": "guide+coldread",
+   "b": "coldread",
+   "key": "first_pass",
+   "diff": 5.0,
+   "lo": 1.0,
+   "hi": 9.5
   }
  ],
  "promoted_used": {
   "coldread run 1": [
-   7,
-   7
+   4,
+   4
+  ],
+  "coldread run 10": [
+   5,
+   5
   ],
   "coldread run 2": [
-   7,
-   9
+   4,
+   5
   ],
   "coldread run 3": [
-   10,
-   11
+   5,
+   5
+  ],
+  "coldread run 4": [
+   4,
+   4
+  ],
+  "coldread run 5": [
+   4,
+   4
+  ],
+  "coldread run 6": [
+   5,
+   5
+  ],
+  "coldread run 7": [
+   3,
+   4
+  ],
+  "coldread run 8": [
+   3,
+   3
+  ],
+  "coldread run 9": [
+   2,
+   2
   ],
   "guide+coldread run 1": [
-   8,
-   9
+   2,
+   2
+  ],
+  "guide+coldread run 10": [
+   2,
+   2
   ],
   "guide+coldread run 2": [
-   1,
-   7
+   2,
+   3
   ],
   "guide+coldread run 3": [
+   4,
+   4
+  ],
+  "guide+coldread run 4": [
    3,
-   8
+   3
+  ],
+  "guide+coldread run 5": [
+   3,
+   3
+  ],
+  "guide+coldread run 6": [
+   2,
+   3
+  ],
+  "guide+coldread run 7": [
+   3,
+   3
+  ],
+  "guide+coldread run 8": [
+   2,
+   2
+  ],
+  "guide+coldread run 9": [
+   2,
+   2
   ]
  }
 }

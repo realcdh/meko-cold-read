@@ -1,16 +1,12 @@
 # Explain this decision: VT23-059
 
-**Outcome:** Your application (VT23-059) has been approved at pre-screen and passed on to underwriting for further review.
+**Outcome:** Approved for underwriting review (policy default, clause PS-0). This is a policy check, not a credit judgment.
 
-**Why:** No policy rule that would cause a refusal or a referral was triggered. The checks were:
-- File completeness: debt-to-income (DTI, the share of income going to debt payments) and income were both reported.
-- DTI: reported as 30% to under 36%. Refusal applies at 50% or more and referral at 45% or more, so this is well below both.
-- Loan-to-value (LTV, loan as a share of property value): 80%, which is under the 97% cap.
-- Loan amount: $465,000, under the $726,200 conforming limit (the maximum for standard loans of this type).
+**Why:** No rejection or referral rule was triggered. Debt-to-income (DTI, the share of income going to debt payments) is 30%–36%, below the 45% referral level and the 50% denial cap. Loan-to-value (LTV, the loan as a share of property value) is 80%, below the 97% cap. The loan of $465,000 is under the $726,200 conforming limit (the size above which a loan needs separate review). Income ($260,000) and DTI were both reported, so the file is complete.
 
-**What would change it:** A DTI of 45% or higher would lead to referral, and 50% or higher to refusal. An LTV above 97% or a loan above $726,200 would also change the outcome.
+**What would change it:** DTI reaching 45% would trigger referral; reaching 50% would trigger denial. LTV above 97% would trigger denial. A loan above $726,200 would trigger referral.
 
-**Which agent did what:** An intake agent checked the file and standardised the figures. A risk agent independently re-checked every rule and reached the same result. A decision agent confirmed the outcome and passed the file on.
+**Which agent did what:** The intake agent checked the file was complete and that no rule fired. The risk agent confirmed each rule and identified the thresholds that would change the result. The decision agent confirmed the approval and that it passes to underwriting.
 
 ---
-Built from the Meko trace (conversations 5f2b47001b54c193ecc834361fc6bbd1, 8ef10893458b78bf95c30bd3b39407ee, a7738f41bd361b1568477f858ba07fef) by the explainer agent.
+Built from the Meko trace (conversations a69beb1396ffbae9084984b62d4d8f3f, 97c1d461ab762046ffc23271f153151b, 6a411b51af0a859eeb9b1bd0d07af5ce) by the explainer agent.

@@ -204,6 +204,28 @@ def critique(ctx, visible, truncated, n_words, ans, truth, misses, msgs=None):
         return "all", text.strip()[:200]
 
 
+MERGE_SYS = (
+    "You keep the shared list of trace-writing rules for a team of agents. Given the rules already shared and a "
+    "candidate rule, decide whether the candidate asks writers to do anything the shared rules do not already ask. "
+    "A rewording of an instruction already on the list is not new. Reply with JSON only: "
+    '{"new": true or false, "same_as": index of the shared rule it repeats, or null}.')
+
+
+def is_new_rule(ctx, shared, candidate):
+    """Consolidation before promotion: is the candidate more than a rewording of a rule already shared?"""
+    if not shared:
+        return True, None
+    user = "Shared rules:\n" + "\n".join(f"{i}. {t}" for i, t in enumerate(shared)) + f"\n\nCandidate: {candidate}"
+    text, usage = llm.complete(MERGE_SYS, user, max_tokens=60)
+    ctx.usage["critic"].append(usage)
+    try:
+        r = llm.parse_json(text)
+        same = r.get("same_as")
+        return bool(r.get("new", True)), (same if isinstance(same, int) and 0 <= same < len(shared) else 0)
+    except Exception:
+        return True, None
+
+
 EXPLAIN_SYS = (
     "Write an 'explain this decision' note for a non-technical reader (a loan applicant or a compliance "
     "officer) from the decision trace below. 120 words at most, plain English, no jargon without a "

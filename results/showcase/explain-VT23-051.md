@@ -1,12 +1,12 @@
 # Explain this decision: VT23-051
 
-**Outcome:** Your application (VT23-051) has been referred to a human underwriter for review. No final decision has been made.
+**Outcome:** Your application (VT23-051) has been referred to a human underwriter for review. It has not been approved or denied.
 
-**Why:** Your debt-to-income ratio (DTI), the share of your income going to debt payments, is 47%. Our policy sends applications with a DTI from 45% up to 50% to manual review (clause PS-3). Applications at 50% or above can be denied outright, but yours is below that. Your loan of $465,000 is within the $726,200 conforming limit, and the loan-to-value ratio (LTV, the loan as a share of property value) is 92.728%, under the 97% cap. The LTV figure differs slightly from our calculation of 92.08%; both are under the cap, and the underwriter has been asked to check it.
+**Why:** The main reason is the debt-to-income (DTI) ratio, which is the share of your monthly income going to debt payments. Yours is 47%. Policy clause PS-3 sends applications with a DTI from 45% up to (not including) 50% to manual review. Your loan amount ($465,000), loan-to-value ratio (LTV, the loan as a share of the property's value, here 92.7%), and income ($122,000) did not trigger any other rule.
 
-**What would change it:** If your DTI fell below 45%, the file would move toward approval. If it reached 50% or more, it would be denied.
+**What would change it:** A DTI of 50% or higher would trigger an automatic denial under PS-2. A DTI below 45% would no longer trigger manual review, and the file would move toward approval under PS-0.
 
-**Who did what:** An intake agent checked the file and referred it. A risk agent confirmed each rule. A decision agent confirmed the referral and flagged the LTV difference for the underwriter.
+**Which agents did what:** An intake agent checked the file for completeness and applied the rules. A risk agent independently re-checked the same figures and rules and reached the same result. A decision agent confirmed the outcome and recorded PS-3 as the reason.
 
 ---
-Built from the Meko trace (conversations 53c6588c620e86e50f8dd968c64d47d5, 65cc1eb288025260bf617c94e765f46e, 760997727effedf8feddcbdf258b5971) by the explainer agent.
+Built from the Meko trace (conversations d4fc563d5eb04ddccfa82075319d81f5, 2188bdfb01dacd796fcf07f530bc85cb, e8adf9b7eb516a856249b06f7f286aa9) by the explainer agent.

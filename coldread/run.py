@@ -131,6 +131,7 @@ def run_arm(cond, seed, apps, out_path):
     ctx.policy_text = policy_text
     support = defaultdict(set)     # learning memory id -> decision ids whose audit produced it
     promoted = set()
+    shared = defaultdict(list)     # role -> [(memory id, text)] promoted to collective memory in this run
     rows = []
     for idx, app in enumerate(apps):
         ctx.app = app
@@ -176,10 +177,21 @@ def run_arm(cond, seed, apps, out_path):
                 support[mid].add(app["id"])
                 rec["learning"] = {"id": mid, "event": event, "support": sorted(support[mid])}
                 if len(support[mid]) >= 2 and mid not in promoted:
-                    meko.call("memory_promote", datapack_id=dp, agent_id="auditor", conversation_id=auditor_conv,
-                              memory_ids=[mid])
-                    promoted.add(mid)
-                    rec["learning"]["promoted"] = True
+                    # consolidate first: a rewording of a rule already in collective memory is folded into it
+                    pool = shared[role] + (shared["all"] if role != "all" else [])
+                    is_new, same_as = agents.is_new_rule(ctx, [t for _, t in pool], text)
+                    if is_new:
+                        meko.call("memory_promote", datapack_id=dp, agent_id="auditor", conversation_id=auditor_conv,
+                                  memory_ids=[mid])
+                        promoted.add(mid)
+                        shared[role].append((mid, text))
+                        rec["learning"]["promoted"] = True
+                    else:
+                        target = pool[same_as][0]
+                        meko.call("memory_delete_by_id", datapack_id=dp, agent_id="auditor",
+                                  conversation_id=auditor_conv, memory_id=mid)
+                        support[target] |= support.pop(mid)
+                        rec["learning"].update(event="merged", merged_into=target, support=sorted(support[target]))
         if cond in ("gate", "coldread", "guide+coldread") and not sc["pass"]:
             # resume from the trace: turns before the named agent are read back from Meko, the rest rerun
             start = note[0] if note and note[0] in agents.ROLES else "intake"

@@ -54,7 +54,8 @@ def main():
     # audit report, from trace data only
     L = [f"# Audit report: Cold Read run {a.seed}", "",
          f"Datapack `{dp}`. {len(rows)} pre-screen decisions by the intake, risk and decision agents; every turn, "
-         "retrieval, memory write and promotion below is read from Meko's conversations and call log.", ""]
+         "memory write and promotion below comes from the run log (results/runs), which records the Meko conversation, "
+         "memory and artifact ids; Meko call counts are read from Meko's REST API.", ""]
     released = sum(r["final_pass"] for r in rows)
     held = [r for r in rows if r["held"]]
     retried = [r for r in rows if r.get("retry")]
@@ -75,7 +76,7 @@ def main():
     L += [f"- {r['id']}: team {r['team_final'][0]} ({r['team_final'][1]}); reader still missed "
           f"{', '.join(k for k in ('q1_outcome','q2_clause','q3_figures','q4_what_if') if not r['retry']['score'][k])}; "
           f"auditor conversation `{r['auditor_conv']}`" for r in held] or ["- none"]
-    L += ["", "## Decision log", "", "| File | Outcome | Clause | Cold read 1st | Resumed from | Released | Rules applied | Meko calls (writer convs) |",
+    L += ["", "## Decision log", "", "| File | Outcome | Clause | Cold read 1st | Resumed from | Released | Rules applied (first attempt) | Meko calls (writer convs) |",
           "|---|---|---|---|---|---|---|---|"]
     for r in rows:
         convs = r["retry"]["convs"] if r.get("retry") else r["convs"]
@@ -83,7 +84,7 @@ def main():
         for role in agents.ROLES:
             c, _ = turn_calls(dp, convs[role])
             n += sum(c.values())
-        rules = sum(len(v) for v in (r["retry"] or {}).get("rules_used", r["rules_used"]).values()) if r.get("retry") else sum(len(v) for v in r["rules_used"].values())
+        rules = sum(len(v) for v in r["rules_used"].values())
         L.append(f"| {r['id']} | {r['team_final'][0]} | {r['team_final'][1]} | {'yes' if r['first']['pass'] else 'no'} | "
                  f"{r['retry']['from'] if r.get('retry') else '-'} | {'yes' if r['final_pass'] else 'held'} | {rules} | {n} |")
     L += ["", "## Explain-this-decision notes", ""] + [f"- {r['id']}: artifact `{aid}`" for r, aid in notes]
@@ -93,7 +94,7 @@ def main():
     meko.call("conversation_add_message", datapack_id=dp, agent_id="auditor", conversation_id=conv,
               input=f"{len(rows)} decision traces", output=f"audit report artifact {art['artifact_id']}; "
               f"{len(notes)} explain notes", plan="read traces -> explain notes -> audit report",
-              reasoning="report built from Meko conversations and call log only")
+              reasoning="report built from the run log (Meko ids) and Meko's call counts")
     print("audit report", art["artifact_id"], "cost", llm.cost(ctx.usage["explainer"]))
     walkthrough(a.seed, rows, apps, {r["id"]: (out / f"explain-{r['id']}.md").read_text() for r, _ in notes})
 

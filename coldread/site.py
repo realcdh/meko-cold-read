@@ -107,10 +107,10 @@ ol.flow li{{margin:6px 0}} code{{background:#f0eee8;padding:1px 5px;border-radiu
 </style></head><body><main>
 <p class="muted">ContextCon: Remember Everything - Challenge 07, Best auditability</p>
 <h1>Cold Read</h1>
-<p class="lead">A decision leaves only when someone who has never seen the system can explain it from its trace in two minutes. A reader agent gets the first {agents.BUDGET_WORDS} words of the cross-agent trace (238 words a minute, two minutes). What it misses becomes a writing rule in Meko's shared memory, and every agent reads those rules before its next turn.</p>
+<p class="lead">A decision leaves only when someone who has never seen the system can explain it from its trace in two minutes. A reader agent gets the first {agents.BUDGET_WORDS} words of the cross-agent trace (238 words a minute, two minutes). What it misses becomes a writing rule in Meko's learning memory; rules seen on two files are promoted, and each agent pulls the top promoted rules for its role before its next turn.</p>
 <div class="kpis">
-<div class="kpi"><b>{M['coldread']['released_unexplained']:.0f}% vs {M['baseline']['released_unexplained']:.0f}%</b>decisions that left the team although a first-time reader could not explain them in two minutes (Cold Read vs. no gate)</div>
-<div class="kpi"><b>+{M['coldread']['first_pass'] - M['gate']['first_pass']:.1f} pts</b>first-try pass from shared memory alone: same gate, rules kept ({M['coldread']['first_pass']}%) vs. thrown away ({M['gate']['first_pass']}%)</div>
+<div class="kpi"><b>{M['coldread']['released_unexplained']:.0f}% vs {M['baseline']['released_unexplained']:.0f}%</b>released decisions a first-time reader could not explain in two minutes (Cold Read vs. no gate). With the gate this is 0 by design; about {M['coldread']['held']:.0f} of 60 per run go to a human instead</div>
+<div class="kpi"><b>{M['coldread']['q4_what_if']:.1f}%</b>what-if questions answered from the first 476 words with Cold Read, against {M['baseline']['q4_what_if']:.1f}% with no gate and no memory</div>
 <div class="kpi"><b>${M['coldread']['cost_per_100']:.2f}</b>per 100 decisions with Claude Haiku 5.5, against ${M['baseline']['cost_per_100']:.2f} with no gate</div></div>
 <h2>How it works</h2><ol class="flow">
 <li>Intake, risk and decision agents pre-screen a real mortgage application (HMDA 2023, Vermont) against a policy held in Meko's knowledge base. Each agent writes its turn (input, output, plan, reasoning) in its own Meko conversation; a handoff id links them.</li>
@@ -118,6 +118,7 @@ ol.flow li{{margin:6px 0}} code{{background:#f0eee8;padding:1px 5px;border-radiu
 <li>Answers are scored against three independent sources: the team's recorded decision, the HMDA file, and the policy as code.</li>
 <li>A miss goes to a critic, who writes one general rule. It is stored with <code>memory_add</code> as a learning; when the same rule comes from a second file it is promoted with <code>memory_promote</code>, and every writer retrieves it from the knowledge base before writing.</li>
 <li>The failed file is resumed from its trace: earlier turns are read back from Meko, and the named agent and those after it write again. Still unreadable: held for a human.</li></ol>
+<p class="muted">Model calls are not seeded and there are three runs per arm, so differences of a few points are within run-to-run noise. The README spells out what the numbers do and do not show.</p>
 <h2>Results: 60 files x 3 runs x 5 arms</h2>{chart(summary)}
 <p class="muted">First-try cold-read pass rate per block of 20 files, mean of 3 runs.</p>
 <table><tr><th>Arm</th><th>Pass, first try (all 60)</th><th>Files 41-60</th><th>Trace words</th><th>Over budget</th><th>Released, explainable</th><th>Released, not explainable</th><th>Held (of 60)</th><th>$ / 100 decisions</th></tr>{''.join(rows)}</table>
@@ -131,7 +132,8 @@ ol.flow li{{margin:6px 0}} code{{background:#f0eee8;padding:1px 5px;border-radiu
 <li>Local Meko shares one token across clients, so agents are told apart by <code>agent_id</code>; Postgres inside the context (Meko Cloud) was not used.</li>
 <li>Learned rules reorder traces but do not shorten them: Cold Read traces average {M['coldread']['words']:.0f} words, still over the {agents.BUDGET_WORDS}-word budget. Only the hand-written guide cuts length.</li>
 <li>Some learned rules tell the intake agent to open with the outcome, so the intake turn starts to read like a decision. The decision agent still decides; the role line got blurrier.</li>
-<li>Three runs per arm. Ranges are in the table below; the hand-written guide alone still has the best first-try rate overall.</li></ul>
+<li>Three runs per arm. Part of the gap between Cold Read and the gate alone is already there before most rules exist (files 1-12), so the memory effect is a direction, not a measured size.</li>
+<li>The hand-written guide alone still has the best first-try rate overall.</li></ul>
 <h2>Full numbers</h2><pre class="trace">{esc(results_md)}</pre>
 </main></body></html>"""
     (ROOT / "docs" / "index.html").write_text(page)

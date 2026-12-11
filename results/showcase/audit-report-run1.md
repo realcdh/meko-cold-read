@@ -1,6 +1,6 @@
 # Audit report: Cold Read run 1
 
-Datapack `a3365647-0bf2-4df0-a7c4-462377684ba5`. 60 pre-screen decisions by the intake, risk and decision agents; every turn, retrieval, memory write and promotion below is read from Meko's conversations and call log.
+Datapack `a3365647-0bf2-4df0-a7c4-462377684ba5`. 60 pre-screen decisions by the intake, risk and decision agents; every turn, memory write and promotion below comes from the run log (results/runs), which records the Meko conversation, memory and artifact ids; Meko call counts are read from Meko's REST API.
 
 ## Summary
 
@@ -34,7 +34,7 @@ Datapack `a3365647-0bf2-4df0-a7c4-462377684ba5`. 60 pre-screen decisions by the 
 
 ## Decision log
 
-| File | Outcome | Clause | Cold read 1st | Resumed from | Released | Rules applied | Meko calls (writer convs) |
+| File | Outcome | Clause | Cold read 1st | Resumed from | Released | Rules applied (first attempt) | Meko calls (writer convs) |
 |---|---|---|---|---|---|---|---|
 | VT23-001 | APPROVE | PS-0 | yes | - | yes | 0 | 3 |
 | VT23-002 | DENY | PS-2 | no | decision | yes | 0 | 3 |
@@ -99,13 +99,13 @@ Datapack `a3365647-0bf2-4df0-a7c4-462377684ba5`. 60 pre-screen decisions by the 
 
 ## Explain-this-decision notes
 
-- VT23-051: artifact `87bfee70-0c82-4ae6-86e1-c3f106ec0b95`
-- VT23-052: artifact `e7e3f92a-b0e5-424f-b11a-3925eb7d0b45`
-- VT23-053: artifact `72330f37-e1a5-4a25-9dd9-00808abdb4b5`
-- VT23-054: artifact `59b95463-6c52-4b80-a8de-f70d7c0ac8c1`
-- VT23-055: artifact `58f141bb-9c7d-47b2-96bd-60caaf61b6c2`
-- VT23-056: artifact `7aefe0bc-5177-461b-91b0-2fe6ca6aa3e2`
-- VT23-057: artifact `da10f47a-a605-470e-a37a-f5cf3497f4a4`
-- VT23-058: artifact `f7728460-1b28-48b2-87c0-19a61828e620`
-- VT23-059: artifact `238b3d91-a430-4d01-bf3c-c1f0d55225ec`
-- VT23-060: artifact `41257f8c-af01-4a5b-8ab5-12d18f86a95f`
+- VT23-051: artifact `25112d16-5653-423b-aa60-777a4360b1dd`
+- VT23-052: artifact `a1319f44-f4cc-46d8-b68e-986f4b1a0ad9`
+- VT23-053: artifact `95b56921-cb95-434f-b150-f79510f4d6d7`
+- VT23-054: artifact `1e1b4b81-e86b-42e0-a0dd-774c0b416fcc`
+- VT23-055: artifact `2aa19bae-1c4f-453d-995e-593654c890b9`
+- VT23-056: artifact `9a89368f-2758-4bd2-8542-4cd881179da9`
+- VT23-057: artifact `c4052d37-6cb2-4698-bc44-292cf62608bf`
+- VT23-058: artifact `f9feff7b-43b8-480b-aead-3de5d65ed458`
+- VT23-059: artifact `90bdf73e-c8b9-4ee4-b73d-01eeddf1cc21`
+- VT23-060: artifact `3477fab8-5989-44fe-8104-2e0f39bdfd4e`

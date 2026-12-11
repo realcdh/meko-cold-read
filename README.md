@@ -4,20 +4,20 @@
 
 ContextCon: Remember Everything, Theme 07 (Best auditability). Built on [Meko](https://github.com/yugabyte/meko) 1.20261210.0, run locally.
 
-Theme 07 asks: *can a judge who has never seen the system explain one decision from its trace within 2 minutes?* Cold Read turns that sentence into a check that runs on every decision. A three-agent team pre-screens real mortgage applications. A fourth agent, the cold reader, gets the first 476 words of the team's trace and nothing else. If it can't answer four plain questions about the decision, the decision is held, the team is resumed from its trace, and a critic writes down one rule about how to write traces. Once the same rule has come up on two different files, it is promoted to the team's shared knowledge, and every writer reads it before its next turn.
+Theme 07 asks: *can a judge who has never seen the system explain one decision from its trace within 2 minutes?* Cold Read turns that sentence into a check that runs on every decision. A three-agent team pre-screens real mortgage applications. A fourth agent, the cold reader, gets the first 476 words of the team's trace and nothing else. If it can't answer four plain questions about the decision, a critic writes down one rule about how to write traces and the team is resumed from its trace. If the second read fails too, the decision is held for a human. Once the same rule has come up on two different files, it is promoted to the team's shared knowledge, and before each turn every writer pulls the top promoted rules for its role (up to 6) from Meko's knowledge-base search.
 
 ## Why 476 words
 
 The average silent reading rate for English non-fiction is 238 words a minute (Brysbaert, 2019, *Journal of Memory and Language* 109, 104047). Two minutes is 476 words. Anything after word 476 does not exist for the reader.
 
-The four questions, with answers taken from three separate sources so the team can't grade itself:
+The four questions. Two answers come from outside the trace (the HMDA record and the policy code); the outcome and the clause are the team's own decision, so the gate checks that a decision is explained, not that it is right:
 
 | Question | Correct answer comes from |
 |---|---|
 | Q1 What was the outcome? | the team's own recorded decision |
 | Q2 Which policy clause decided it? | the team's own recorded decision |
 | Q3 What DTI and LTV did the team use? | the public HMDA record |
-| Q4 What would the outcome be if one input crossed a threshold? (asked fresh each time) | the policy written as code (`coldread/policy.py`) |
+| Q4 What would the outcome be if one input crossed a threshold? (one question per file, generated from the policy) | the policy written as code (`coldread/policy.py`) |
 
 A read passes when all four are right.
 
@@ -61,7 +61,7 @@ Every agent writes under its own `agent_id` (intake, risk, decision, auditor, li
 
 ## Experiment
 
-Same 60 files in the same order, 3 runs (seeds) per arm, Claude Haiku 5.5 for every agent (thinking off). Arms:
+Same 60 files in the same order, 3 runs per arm (`--seed` is a run label), Claude Haiku 5.5 for every agent (thinking off). Arms:
 
 | Arm | Gate (hold and resume) | Shared memory | Style guide |
 |---|---|---|---|
@@ -85,12 +85,12 @@ Full tables, per-run numbers and every promoted rule: [`results/results.md`](res
 
 Mean of 3 runs, range in brackets. What the numbers say:
 
-1. **Without a gate, 40% of decisions leave the team unexplainable.** With no gate the team releases every decision, and a first-time reader with two minutes gets 40% of them wrong on at least one of the four questions. A hand-written style guide brings that to 29%. With the gate it is 0%. Those files are held instead: about 10 of 60 per run go to a human.
-2. **Shared memory makes the gate cheaper to pass.** The gate-only arm and Cold Read run the same gate and the same resume. The only difference is that Cold Read keeps the critic's rules and promotes them. First-try pass rises from 57.8% to 67.8%, with no overlap between the run ranges. Files held for a human drop from 14 to 10 per run.
-3. **The rules move the answer up, they don't shorten the trace.** Every promoted rule says some version of "outcome, clause, figures and what-if first". With Cold Read the traces get longer (710 words against 654), and the what-if question improves most: 66.7% → 75.6%. On the stored traces of run 1, cutting at word 476 costs the baseline traces 21.7 points (whole trace 80.0%, cut 58.3%) and costs the Cold Read traces nothing (71.7% both ways). With no trace at all the reader gets 0% right.
+1. **Without a gate, 40% of released decisions can't be explained in two minutes.** With no gate the team releases every decision, and a first-time reader gets 40% of them wrong on at least one of the four questions. A hand-written style guide brings that to 29%. With the gate the figure is 0% by construction, because a file is only released after a cold read passes. The price is that about 10 of 60 files per run go to a human, and that a released file may have needed two reads instead of one.
+2. **Learned rules go with a higher pass rate, but three runs can't pin down how much is memory.** Cold Read and the gate-only arm run the same gate and the same resume; only Cold Read keeps and promotes the critic's rules. First-try pass is 67.8% against 57.8%, and files held for a human drop from 14 to 10 per run. Part of that gap is already there on files 1-12, before most rules exist (66.7% against 58.3%; the baseline scored 72.2% there). On files 13-60, once rules arrive, Cold Read reaches 68.1%, level with the hand-written guide (68.1%) and ahead of the gate alone (57.6%) and the baseline (56.9%). Read it as a direction. Model calls are not seeded, so the three runs are repeats, not fixed seeds.
+3. **The rules move the answer up; they don't shorten the trace.** Every promoted rule says some version of "outcome, clause, figures and what-if first". Cold Read traces get longer (710 words against 654), and the what-if question improves most: 66.7% to 75.6%. On the stored traces of run 1, the 476-word cut drops the baseline from 80.0% (whole trace) to 58.3%. For the Cold Read traces the pass rate is 71.7% either way, though 7 files pass only with the cut and 7 only without it, and the whole Cold Read trace reads worse than the whole baseline trace. With no trace at all the reader gets 0% right.
 4. **A hand-written guide is still a strong baseline.** It has the best first-try rate overall (71.1%) because it cuts length. Putting it under Cold Read gave the best late block (files 41-60: 81.7%) at $0.15 per 100 decisions.
 
-The team's decision matched the policy-as-code in 97.2-98.9% of files in every arm, so the gate measures how well a mostly correct decision is explained.
+The team's decision matched the policy-as-code in 97.2-98.9% of files in every arm. Across all runs, 5 decisions released through the gate differed from the policy; the gate tests the explanation, not the answer.
 
 ### Limits
 
@@ -98,7 +98,10 @@ The team's decision matched the policy-as-code in 97.2-98.9% of files in every a
 - The policy is illustrative. HMDA has no credit scores, so the policy only uses DTI, LTV and loan size.
 - Some learned rules tell the intake agent to open with the outcome, so its turn starts to read like a decision. The decision agent still decides, but the line between roles gets blurrier.
 - Local Meko shares one token across clients, so agents are told apart by `agent_id`. Postgres inside the context (Meko Cloud) was not used.
-- Three runs per arm, 60 files each.
+- Three runs per arm, 60 files each, model calls not seeded.
+- Retrieval takes the top 6 promoted rules per agent, so not every promoted rule is read again: 36 of 51 were.
+- Q3 is easy: turn 1 quotes the application, so the HMDA figures sit in the first 40 words. Q4's wording follows the deciding clause (a DTI question for a DTI clause), which can hint at Q2.
+- HMDA's `loan_to_value_ratio` is the combined LTV; the policy uses it as LTV.
 
 
 ## Run it
@@ -114,7 +117,7 @@ python3 -m coldread.showcase --seed 1 --n 10             # explain notes + audit
 python3 -m coldread.site                                 # docs/index.html
 ```
 
-`run_all.sh` runs every arm and seed. The Meko token is read from `MEKO_TOKEN` or Meko's own client token file.
+`python3 -m coldread.reader_baselines --arm baseline --seed 1` re-reads stored traces with no trace and with no cut. `run_all.sh` runs everything. The Meko token is read from `MEKO_TOKEN` (get one with `meko token`), else from the token files in `MEKO_DATA_DIR`.
 
 ## Files
 

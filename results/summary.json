@@ -5,20 +5,20 @@
     {
      "seed": 1,
      "n": 60,
-     "first_pass": 58.3,
+     "first_pass": 58.3333,
      "batch1": 45.0,
      "batch2": 60.0,
      "batch3": 70.0,
      "q1_outcome": 80.0,
-     "q2_clause": 81.7,
-     "q3_figures": 96.7,
-     "q4_what_if": 66.7,
+     "q2_clause": 81.6667,
+     "q3_figures": 96.6667,
+     "q4_what_if": 66.6667,
      "words": 646,
      "over_budget": 100.0,
-     "team_correct": 98.3,
-     "final_pass": 58.3,
+     "team_correct": 98.3333,
+     "final_pass": 58.3333,
      "held": 0,
-     "released_unexplained": 41.7,
+     "released_unexplained": 41.6667,
      "retries": 0,
      "tokens_per_decision": 8363,
      "writer_tokens_per_decision": 6161,
@@ -31,20 +31,20 @@
     {
      "seed": 2,
      "n": 60,
-     "first_pass": 58.3,
+     "first_pass": 58.3333,
      "batch1": 70.0,
      "batch2": 45.0,
      "batch3": 60.0,
      "q1_outcome": 90.0,
-     "q2_clause": 91.7,
+     "q2_clause": 91.6667,
      "q3_figures": 100.0,
      "q4_what_if": 65.0,
      "words": 652,
      "over_budget": 100.0,
-     "team_correct": 98.3,
-     "final_pass": 58.3,
+     "team_correct": 98.3333,
+     "final_pass": 58.3333,
      "held": 0,
-     "released_unexplained": 41.7,
+     "released_unexplained": 41.6667,
      "retries": 0,
      "tokens_per_decision": 8388,
      "writer_tokens_per_decision": 6182,
@@ -57,20 +57,20 @@
     {
      "seed": 3,
      "n": 60,
-     "first_pass": 63.3,
+     "first_pass": 63.3333,
      "batch1": 65.0,
      "batch2": 55.0,
      "batch3": 70.0,
-     "q1_outcome": 86.7,
+     "q1_outcome": 86.6667,
      "q2_clause": 90.0,
-     "q3_figures": 96.7,
-     "q4_what_if": 68.3,
+     "q3_figures": 96.6667,
+     "q4_what_if": 68.3333,
      "words": 665,
      "over_budget": 100.0,
-     "team_correct": 98.3,
-     "final_pass": 63.3,
+     "team_correct": 98.3333,
+     "final_pass": 63.3333,
      "held": 0,
-     "released_unexplained": 36.7,
+     "released_unexplained": 36.6667,
      "retries": 0,
      "tokens_per_decision": 8351,
      "writer_tokens_per_decision": 6231,
@@ -174,8 +174,8 @@
     ],
     "cost_per_100": 0.147,
     "cost_per_100_range": [
-     0.146,
-     0.147
+     0.1,
+     0.1
     ],
     "seconds_per_decision": 12.4,
     "seconds_per_decision_range": [
@@ -197,7 +197,12 @@
      80.0,
      80.0
     ]
-   }
+   },
+   "early_late_off": [
+    72.2222,
+    56.9444,
+    3
+   ]
   },
   "guide": {
    "per_seed": [
@@ -209,7 +214,7 @@
      "batch2": 65.0,
      "batch3": 80.0,
      "q1_outcome": 100.0,
-     "q2_clause": 98.3,
+     "q2_clause": 98.3333,
      "q3_figures": 100.0,
      "q4_what_if": 75.0,
      "words": 482,
@@ -225,7 +230,7 @@
      "seconds_per_decision": 9.1,
      "learnings_added": 0,
      "promoted": 0,
-     "hmda_agree": 78.3
+     "hmda_agree": 78.3333
     },
     {
      "seed": 2,
@@ -234,10 +239,10 @@
      "batch1": 65.0,
      "batch2": 75.0,
      "batch3": 70.0,
-     "q1_outcome": 98.3,
-     "q2_clause": 93.3,
+     "q1_outcome": 98.3333,
+     "q2_clause": 93.3333,
      "q3_figures": 100.0,
-     "q4_what_if": 73.3,
+     "q4_what_if": 73.3333,
      "words": 476,
      "over_budget": 45.0,
      "team_correct": 95.0,
@@ -251,25 +256,25 @@
      "seconds_per_decision": 9.2,
      "learnings_added": 0,
      "promoted": 0,
-     "hmda_agree": 83.3
+     "hmda_agree": 83.3333
     },
     {
      "seed": 3,
      "n": 60,
-     "first_pass": 68.3,
+     "first_pass": 68.3333,
      "batch1": 65.0,
      "batch2": 65.0,
      "batch3": 75.0,
-     "q1_outcome": 98.3,
+     "q1_outcome": 98.3333,
      "q2_clause": 95.0,
      "q3_figures": 100.0,
      "q4_what_if": 70.0,
      "words": 479,
-     "over_budget": 48.3,
-     "team_correct": 96.7,
-     "final_pass": 68.3,
+     "over_budget": 48.3333,
+     "team_correct": 96.6667,
+     "final_pass": 68.3333,
      "held": 0,
-     "released_unexplained": 31.7,
+     "released_unexplained": 31.6667,
      "retries": 0,
      "tokens_per_decision": 7898,
      "writer_tokens_per_decision": 5815,
@@ -277,7 +282,7 @@
      "seconds_per_decision": 9.3,
      "learnings_added": 0,
      "promoted": 0,
-     "hmda_agree": 81.7
+     "hmda_agree": 81.6667
     }
    ],
    "mean": {
@@ -311,7 +316,7 @@
      98.3,
      100.0
     ],
-    "q2_clause": 95.5,
+    "q2_clause": 95.6,
     "q2_clause_range": [
      93.3,
      98.3
@@ -373,8 +378,8 @@
     ],
     "cost_per_100": 0.128,
     "cost_per_100_range": [
-     0.127,
-     0.129
+     0.1,
+     0.1
     ],
     "seconds_per_decision": 9.2,
     "seconds_per_decision_range": [
@@ -396,7 +401,12 @@
      78.3,
      83.3
     ]
-   }
+   },
+   "early_late_off": [
+    83.3333,
+    68.0556,
+    5
+   ]
   },
   "gate": {
    "per_seed": [
@@ -407,14 +417,14 @@
      "batch1": 40.0,
      "batch2": 45.0,
      "batch3": 80.0,
-     "q1_outcome": 83.3,
-     "q2_clause": 86.7,
-     "q3_figures": 98.3,
-     "q4_what_if": 61.7,
+     "q1_outcome": 83.3333,
+     "q2_clause": 86.6667,
+     "q3_figures": 98.3333,
+     "q4_what_if": 61.6667,
      "words": 662,
      "over_budget": 100.0,
      "team_correct": 100.0,
-     "final_pass": 76.7,
+     "final_pass": 76.6667,
      "held": 14,
      "released_unexplained": 0.0,
      "retries": 27,
@@ -424,23 +434,23 @@
      "seconds_per_decision": 15.3,
      "learnings_added": 0,
      "promoted": 0,
-     "hmda_agree": 78.3
+     "hmda_agree": 78.3333
     },
     {
      "seed": 2,
      "n": 60,
-     "first_pass": 61.7,
+     "first_pass": 61.6667,
      "batch1": 70.0,
      "batch2": 60.0,
      "batch3": 55.0,
      "q1_outcome": 90.0,
-     "q2_clause": 93.3,
-     "q3_figures": 98.3,
-     "q4_what_if": 66.7,
+     "q2_clause": 93.3333,
+     "q3_figures": 98.3333,
+     "q4_what_if": 66.6667,
      "words": 662,
-     "over_budget": 98.3,
+     "over_budget": 98.3333,
      "team_correct": 95.0,
-     "final_pass": 76.7,
+     "final_pass": 76.6667,
      "held": 14,
      "released_unexplained": 0.0,
      "retries": 23,
@@ -450,23 +460,23 @@
      "seconds_per_decision": 14.4,
      "learnings_added": 0,
      "promoted": 0,
-     "hmda_agree": 81.7
+     "hmda_agree": 81.6667
     },
     {
      "seed": 3,
      "n": 60,
-     "first_pass": 56.7,
+     "first_pass": 56.6667,
      "batch1": 60.0,
      "batch2": 50.0,
      "batch3": 60.0,
-     "q1_outcome": 88.3,
-     "q2_clause": 91.7,
-     "q3_figures": 98.3,
-     "q4_what_if": 61.7,
+     "q1_outcome": 88.3333,
+     "q2_clause": 91.6667,
+     "q3_figures": 98.3333,
+     "q4_what_if": 61.6667,
      "words": 667,
      "over_budget": 100.0,
      "team_correct": 100.0,
-     "final_pass": 76.7,
+     "final_pass": 76.6667,
      "held": 14,
      "released_unexplained": 0.0,
      "retries": 26,
@@ -476,7 +486,7 @@
      "seconds_per_decision": 15.1,
      "learnings_added": 0,
      "promoted": 0,
-     "hmda_agree": 78.3
+     "hmda_agree": 78.3333
     }
    ],
    "mean": {
@@ -520,7 +530,7 @@
      98.3,
      98.3
     ],
-    "q4_what_if": 63.4,
+    "q4_what_if": 63.3,
     "q4_what_if_range": [
      61.7,
      66.7
@@ -572,8 +582,8 @@
     ],
     "cost_per_100": 0.191,
     "cost_per_100_range": [
-     0.185,
-     0.196
+     0.2,
+     0.2
     ],
     "seconds_per_decision": 14.9,
     "seconds_per_decision_range": [
@@ -595,18 +605,23 @@
      78.3,
      81.7
     ]
-   }
+   },
+   "early_late_off": [
+    58.3333,
+    57.6389,
+    1
+   ]
   },
   "coldread": {
    "per_seed": [
     {
      "seed": 1,
      "n": 60,
-     "first_pass": 71.7,
+     "first_pass": 71.6667,
      "batch1": 60.0,
      "batch2": 65.0,
      "batch3": 90.0,
-     "q1_outcome": 91.7,
+     "q1_outcome": 91.6667,
      "q2_clause": 90.0,
      "q3_figures": 95.0,
      "q4_what_if": 75.0,
@@ -623,23 +638,23 @@
      "seconds_per_decision": 14.4,
      "learnings_added": 10,
      "promoted": 7,
-     "hmda_agree": 78.3
+     "hmda_agree": 78.3333
     },
     {
      "seed": 2,
      "n": 60,
-     "first_pass": 68.3,
+     "first_pass": 68.3333,
      "batch1": 70.0,
      "batch2": 60.0,
      "batch3": 75.0,
      "q1_outcome": 90.0,
-     "q2_clause": 86.7,
+     "q2_clause": 86.6667,
      "q3_figures": 95.0,
-     "q4_what_if": 76.7,
+     "q4_what_if": 76.6667,
      "words": 687,
      "over_budget": 100.0,
-     "team_correct": 98.3,
-     "final_pass": 83.3,
+     "team_correct": 98.3333,
+     "final_pass": 83.3333,
      "held": 10,
      "released_unexplained": 0.0,
      "retries": 19,
@@ -654,17 +669,17 @@
     {
      "seed": 3,
      "n": 60,
-     "first_pass": 63.3,
+     "first_pass": 63.3333,
      "batch1": 65.0,
      "batch2": 60.0,
      "batch3": 65.0,
-     "q1_outcome": 81.7,
-     "q2_clause": 83.3,
-     "q3_figures": 91.7,
+     "q1_outcome": 81.6667,
+     "q2_clause": 83.3333,
+     "q3_figures": 91.6667,
      "q4_what_if": 75.0,
      "words": 742,
      "over_budget": 100.0,
-     "team_correct": 98.3,
+     "team_correct": 98.3333,
      "final_pass": 80.0,
      "held": 12,
      "released_unexplained": 0.0,
@@ -771,8 +786,8 @@
     ],
     "cost_per_100": 0.194,
     "cost_per_100_range": [
-     0.184,
-     0.206
+     0.2,
+     0.2
     ],
     "seconds_per_decision": 14.8,
     "seconds_per_decision_range": [
@@ -794,25 +809,30 @@
      78.3,
      80.0
     ]
-   }
+   },
+   "early_late_off": [
+    66.6667,
+    68.0556,
+    1
+   ]
   },
   "guide+coldread": {
    "per_seed": [
     {
      "seed": 1,
      "n": 60,
-     "first_pass": 63.3,
+     "first_pass": 63.3333,
      "batch1": 65.0,
      "batch2": 50.0,
      "batch3": 75.0,
-     "q1_outcome": 83.3,
-     "q2_clause": 81.7,
-     "q3_figures": 91.7,
-     "q4_what_if": 73.3,
+     "q1_outcome": 83.3333,
+     "q2_clause": 81.6667,
+     "q3_figures": 91.6667,
+     "q4_what_if": 73.3333,
      "words": 486,
-     "over_budget": 61.7,
+     "over_budget": 61.6667,
      "team_correct": 100.0,
-     "final_pass": 76.7,
+     "final_pass": 76.6667,
      "held": 14,
      "released_unexplained": 0.0,
      "retries": 22,
@@ -822,23 +842,23 @@
      "seconds_per_decision": 11.3,
      "learnings_added": 13,
      "promoted": 9,
-     "hmda_agree": 78.3
+     "hmda_agree": 78.3333
     },
     {
      "seed": 2,
      "n": 60,
-     "first_pass": 71.7,
+     "first_pass": 71.6667,
      "batch1": 70.0,
      "batch2": 55.0,
      "batch3": 90.0,
-     "q1_outcome": 96.7,
-     "q2_clause": 93.3,
-     "q3_figures": 96.7,
+     "q1_outcome": 96.6667,
+     "q2_clause": 93.3333,
+     "q3_figures": 96.6667,
      "q4_what_if": 80.0,
      "words": 484,
-     "over_budget": 58.3,
-     "team_correct": 96.7,
-     "final_pass": 81.7,
+     "over_budget": 58.3333,
+     "team_correct": 96.6667,
+     "final_pass": 81.6667,
      "held": 11,
      "released_unexplained": 0.0,
      "retries": 17,
@@ -848,23 +868,23 @@
      "seconds_per_decision": 9.8,
      "learnings_added": 10,
      "promoted": 7,
-     "hmda_agree": 81.7
+     "hmda_agree": 81.6667
     },
     {
      "seed": 3,
      "n": 60,
-     "first_pass": 71.7,
+     "first_pass": 71.6667,
      "batch1": 65.0,
      "batch2": 70.0,
      "batch3": 80.0,
-     "q1_outcome": 96.7,
+     "q1_outcome": 96.6667,
      "q2_clause": 95.0,
-     "q3_figures": 98.3,
-     "q4_what_if": 78.3,
+     "q3_figures": 98.3333,
+     "q4_what_if": 78.3333,
      "words": 495,
-     "over_budget": 66.7,
+     "over_budget": 66.6667,
      "team_correct": 95.0,
-     "final_pass": 88.3,
+     "final_pass": 88.3333,
      "held": 7,
      "released_unexplained": 0.0,
      "retries": 17,
@@ -874,7 +894,7 @@
      "seconds_per_decision": 10.6,
      "learnings_added": 9,
      "promoted": 8,
-     "hmda_agree": 83.3
+     "hmda_agree": 83.3333
     }
    ],
    "mean": {
@@ -970,8 +990,8 @@
     ],
     "cost_per_100": 0.154,
     "cost_per_100_range": [
-     0.148,
-     0.162
+     0.1,
+     0.2
     ],
     "seconds_per_decision": 10.6,
     "seconds_per_decision_range": [
@@ -993,7 +1013,12 @@
      78.3,
      83.3
     ]
-   }
+   },
+   "early_late_off": [
+    72.2222,
+    68.0556,
+    3
+   ]
   }
  },
  "readers": {
@@ -1588,5 +1613,31 @@
     "VT23-057"
    ]
   }
- ]
+ ],
+ "promoted_used": {
+  "coldread run 1": [
+   7,
+   7
+  ],
+  "coldread run 2": [
+   7,
+   9
+  ],
+  "coldread run 3": [
+   10,
+   11
+  ],
+  "guide+coldread run 1": [
+   8,
+   9
+  ],
+  "guide+coldread run 2": [
+   1,
+   7
+  ],
+  "guide+coldread run 3": [
+   3,
+   8
+  ]
+ }
 }

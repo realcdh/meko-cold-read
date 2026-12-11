@@ -13,10 +13,20 @@
 | Arm | Q1 outcome | Q2 primary clause | Q3 figures used | Q4 what-if | Team matches policy |
 |---|---|---|---|---|---|
 | Baseline (no gate, no memory) | 85.6% | 87.8% | 97.8% | 66.7% | 98.3% |
-| Hand-written style guide | 98.9% | 95.5% | 100.0% | 72.8% | 97.2% |
-| Reader gate only (note not saved) | 87.2% | 90.6% | 98.3% | 63.4% | 98.3% |
+| Hand-written style guide | 98.9% | 95.6% | 100.0% | 72.8% | 97.2% |
+| Reader gate only (note not saved) | 87.2% | 90.6% | 98.3% | 63.3% | 98.3% |
 | Cold Read (gate + shared memory) | 87.8% | 86.7% | 93.9% | 75.6% | 98.9% |
 | Style guide + Cold Read | 92.2% | 90.0% | 95.6% | 77.2% | 97.2% |
+
+| Arm | First try, files 1-12 (first rules promoted after file 6-12) | First try, files 13-60 | Released decisions that differ from the policy |
+|---|---|---|---|
+| Baseline (no gate, no memory) | 72.2% | 56.9% | 3 of 180 |
+| Hand-written style guide | 83.3% | 68.1% | 5 of 180 |
+| Reader gate only (note not saved) | 58.3% | 57.6% | 1 of 180 |
+| Cold Read (gate + shared memory) | 66.7% | 68.1% | 1 of 180 |
+| Style guide + Cold Read | 72.2% | 68.1% | 3 of 180 |
+
+Promoted rules that a writer later retrieved (top-6 knowledge-base search per agent): 36 of 51.
 
 Reader baselines on the same stored traces (all 4 questions right):
 

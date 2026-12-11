@@ -13,7 +13,7 @@ QS = ["q1_outcome", "q2_clause", "q3_figures", "q4_what_if"]
 
 
 def pct(x):
-    return round(100 * x, 1)
+    return round(100 * x, 4)   # kept precise; rounded once for display
 
 
 def load():
@@ -58,7 +58,7 @@ def arm_stats(seeds):
     for k in keys:
         vals = [d[k] for d in per_seed if d[k] is not None]
         mean[k] = round(st.mean(vals), 3 if k == "cost_per_100" else 1) if vals else None
-        mean[k + "_range"] = [min(vals), max(vals)] if vals else None
+        mean[k + "_range"] = [round(min(vals), 1), round(max(vals), 1)] if vals else None
     return {"per_seed": per_seed, "mean": mean}
 
 
@@ -67,10 +67,10 @@ def readers():
     for f in sorted((ROOT / "results" / "runs").glob("readers_*.jsonl")):
         rows = [json.loads(l) for l in open(f)]
         k = Path(f).stem.replace("readers_", "")
-        out[k] = {m: pct(sum(r[m]["pass"] for r in rows) / len(rows)) for m in ("no_trace", "capped", "full_trace")}
+        out[k] = {m: round(pct(sum(r[m]["pass"] for r in rows) / len(rows)), 1) for m in ("no_trace", "capped", "full_trace")}
         for m in ("no_trace", "full_trace"):
             for q in QS:
-                out[k][f"{m}_{q}"] = pct(sum(r[m][q] for r in rows) / len(rows))
+                out[k][f"{m}_{q}"] = round(pct(sum(r[m][q] for r in rows) / len(rows)), 1)
         out[k]["n"] = len(rows)
     return out
 
@@ -86,7 +86,6 @@ def main():
                 rules.append({"arm": arm, "seed": seed, "at": r["i"], "id": r["learning"]["id"],
                               "text": f"[{r['note']['role']}] {r['note']['rule']}", "support": r["learning"]["support"]})
     summary["promoted_rules"] = rules
-    (ROOT / "results" / "summary.json").write_text(json.dumps(summary, indent=1))
     L = ["# Results", "", "60 HMDA 2023 Vermont home-purchase applications per run, in the same order; "
          "3 runs (seeds) per arm; Claude Haiku 5.5 for every agent; Meko 1.20261210.0 local. "
          "Mean of the 3 runs, range in brackets.", "",
@@ -103,6 +102,27 @@ def main():
     for a, s in summary["arms"].items():
         m = s["mean"]
         L.append(f"| {LABEL[a]} | {m['q1_outcome']}% | {m['q2_clause']}% | {m['q3_figures']}% | {m['q4_what_if']}% | {m['team_correct']}% |")
+    L += ["", "| Arm | First try, files 1-12 (first rules promoted after file 6-12) | First try, files 13-60 | Released decisions that differ from the policy |",
+          "|---|---|---|---|"]
+    from .policy import decide
+    apps = {json.loads(l)["id"]: json.loads(l) for l in open(ROOT / "data" / "applications.jsonl")}
+    for a in summary["arms"]:
+        rows = [r for rs in runs[a].values() for r in rs]
+        early = [r for r in rows if r["i"] <= 12]
+        late = [r for r in rows if r["i"] > 12]
+        off = sum(1 for r in rows if not r["held"] and list(r["team_final"]) != list(decide(apps[r["id"]])))
+        summary["arms"][a]["early_late_off"] = [pct(sum(r["first"]["pass"] for r in early) / len(early)),
+                                                 pct(sum(r["first"]["pass"] for r in late) / len(late)), off]
+        L.append(f"| {LABEL[a]} | {summary['arms'][a]['early_late_off'][0]:.1f}% | {summary['arms'][a]['early_late_off'][1]:.1f}% | {off} of {len(rows)} |")
+    used_after = {}
+    for a in ("coldread", "guide+coldread"):
+        for seed, rs in runs.get(a, {}).items():
+            prom = {r["learning"]["id"] for r in rs if r.get("learning") and r["learning"].get("promoted")}
+            used = {i for r in rs for v in r["rules_used"].values() for i in v}
+            used_after[f"{a} run {seed}"] = (len(prom & used), len(prom))
+    summary["promoted_used"] = used_after
+    u = sum(x for x, _ in used_after.values()); t = sum(y for _, y in used_after.values())
+    L += ["", f"Promoted rules that a writer later retrieved (top-6 knowledge-base search per agent): {u} of {t}."]
     if summary["readers"]:
         L += ["", "Reader baselines on the same stored traces (all 4 questions right):", "",
               "| Traces of | No trace (application only) | 2-minute cut | Whole trace, no cut |", "|---|---|---|---|"]
@@ -115,6 +135,7 @@ def main():
               "Rules promoted to collective memory:", ""]
         for r in rules:
             L.append(f"- {LABEL[r['arm']]}, run {r['seed']}, after file {r['at']}: {r['text']} (seen on {', '.join(r['support'])})")
+    (ROOT / "results" / "summary.json").write_text(json.dumps(summary, indent=1))
     (ROOT / "results" / "results.md").write_text("\n".join(L) + "\n")
     print("\n".join(L))
 

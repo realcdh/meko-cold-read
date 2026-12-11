@@ -1,12 +1,12 @@
 # Explain this decision: VT23-057
 
-**Outcome:** Your loan application (VT23-057) was declined.
+**Outcome:** Declined.
 
-**Why:** The policy sets a hard cap: debt-to-income (DTI, the share of your income going to debt payments) must be below 50%. Your reported DTI is 50%-60%, which falls at or above that cap, so the application was declined at the initial screen (rule PS-2). Your other figures passed: loan-to-value (the loan as a share of the property value) is 95.0% against a 97% limit, and the $345,000 loan is under the $726,200 limit. Your reported income of $120,000 was complete.
+**Why:** The debt-to-income ratio (DTI, the share of monthly income going to debt payments) is reported as 50%-60%. The policy caps DTI at 50%, and a range of 50% or more counts as breaching that cap (rule PS-2). Other checks passed: the loan-to-value ratio (LTV, loan as a share of property value) is 95.0% against a 97% limit, and the loan of $345,000 is under the $726,200 limit.
 
-**What would change it:** If your DTI were below 50% but at least 45%, the file would be referred for further review (rule PS-3) rather than declined.
+**What would change it:** If DTI were below 50% but at least 45%, the file would instead be sent for manual review (REFER under PS-3) rather than declined.
 
-**Which agent did what:** The intake agent screened the application and reached the decline. The risk agent independently checked each rule and agreed. The decision agent confirmed the outcome and the reason.
+**Which agent did what:** The intake agent checked completeness and applied the clauses, recording the DTI breach as the primary reason. The risk agent independently re-checked each clause and confirmed the same result. The decision agent confirmed the outcome and reason.
 
 ---
 Built from the Meko trace (conversations 1e92a9c4e771f4e8373017931637318e, 293cdf7a59e59eb787e4c7c210148100, e931415c3322018f6c455d1929452572) by the explainer agent.

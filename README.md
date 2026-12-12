@@ -120,7 +120,7 @@ python3 -m coldread.showcase --seed 1 --n 10             # explain notes + audit
 python3 -m coldread.site                                 # docs/index.html
 ```
 
-`python3 -m coldread.reader_baselines --arm baseline --seed 1` re-reads stored traces with no trace and with no cut. `run_all.sh` runs everything. The Meko token is read from `MEKO_TOKEN` (get one with `meko token`), else from the token files in `MEKO_DATA_DIR`.
+`python3 -m coldread.reader_baselines --arm baseline --seed 1` re-reads stored traces with no trace and with no cut. `run_all.sh` runs everything. `python3 -m unittest discover -s tests` checks, offline, each policy clause, that every what-if crosses its boundary, that the 60 sample labels match the policy code, the 476-word cut and the scoring. The Meko token is read from `MEKO_TOKEN` (get one with `meko token`), else from the token files in `MEKO_DATA_DIR`.
 
 ## Files
 
@@ -134,6 +134,7 @@ coldread/report.py      results/summary.json, results/results.md
 coldread/showcase.py    explain notes, audit report, walkthrough
 coldread/reader_baselines.py   the same stored traces read with no trace and with no cut
 coldread/site.py        docs/index.html
+tests/test_core.py      offline checks: policy clauses, what-if answers, sample labels, 476-word cut, scoring
 data/                   HMDA extract and the 60-file sample
 knowledge/              the policy uploaded to Meko
 results/                every run, one JSON line per decision

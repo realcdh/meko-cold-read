@@ -1,0 +1,26 @@
+[
+ {
+  "role": "intake",
+  "id": "b66087ef-c58b-4dac-b311-1995f6c7824e",
+  "text": "[intake] State the outcome-relevant figures and the what-if threshold crossing in the first sentences; cut restated inputs and verbose verification prose.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "c3a18956-5d68-4bd1-b17d-db9a91b55ca7",
+  "text": "[decision] State the primary clause and its figures in the first lines of your output, since the decision turn is cut off early.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "2d6eb157-00cd-4c04-8b22-b5aa70dac5d4",
+  "text": "[decision] State the threshold-crossing input and the outcome if it changed, within the first 476 words, before any restatement of earlier turns.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "cdd415c4-4118-4578-9589-541f140ec9c4",
+  "text": "[risk] State the what-if threshold crossing (input value and resulting outcome) in the first sentence of the decision, before any clause-by-clause analysis.",
+  "carried": false
+ }
+]

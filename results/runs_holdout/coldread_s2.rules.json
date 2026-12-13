@@ -1,0 +1,32 @@
+[
+ {
+  "role": "intake",
+  "id": "8b5a6aa2-bd3e-4d5f-8e3a-7065b121e0cd",
+  "text": "[intake] Lead with the outcome and primary clause, then the DTI and LTV figures; keep intake normalisation notes brief so essentials appear within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "45f9c10e-8ede-422f-b89b-d6f0f50c849f",
+  "text": "[decision] State the what-if threshold consequence early in the decision turn, before any clause-by-clause plan, since later text is cut off.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "509610a5-0ad7-4c51-9062-7c6a18eb968d",
+  "text": "[decision] State the outcome, primary clause, key figures, and the threshold-crossing what-if in the opening lines, before any intermediate reasoning.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "77dbe9db-e88d-45aa-8681-62e01196bca6",
+  "text": "[risk] State the outcome and primary clause in the first sentence of every turn, before any reasoning, verification plans, or secondary clauses.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "970f28c7-a8f7-4e8c-9747-e8812c80ba97",
+  "text": "[risk] State the what-if threshold-crossing input and its resulting outcome in the first sentence, before any clause-by-clause checks.",
+  "carried": false
+ }
+]

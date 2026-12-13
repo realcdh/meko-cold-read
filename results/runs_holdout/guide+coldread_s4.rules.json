@@ -1,0 +1,14 @@
+[
+ {
+  "role": "decision",
+  "id": "d57a39f7-a938-430e-aafc-7e8bdd88d35c",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV, and one threshold what-if in the first lines; defer repeated clause checks.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "2658dcb4-d539-403c-8f7c-70a704f4dcee",
+  "text": "[intake] State the outcome, primary clause, and DTI and LTV figures in the first sentences; defer policy-order reasoning and secondary clauses until after the essentials.",
+  "carried": false
+ }
+]

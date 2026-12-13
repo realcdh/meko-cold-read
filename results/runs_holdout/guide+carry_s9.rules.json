@@ -1,0 +1,14 @@
+[
+ {
+  "role": "decision",
+  "id": "6a7bfe79-c9f2-4981-b586-8b5dc6a77c4c",
+  "text": "[decision] State the outcome, primary clause, key figures, and the threshold-crossing what-if in the first lines before any reasoning or plan.",
+  "carried": true
+ },
+ {
+  "role": "all",
+  "id": "aa2af30d-fffa-4fe9-a8b1-d71edc4d3042",
+  "text": "[all] State the primary outcome, its clause, and the threshold-crossing what-if within the first 476 words; put repeated clause checks after the essentials.",
+  "carried": true
+ }
+]

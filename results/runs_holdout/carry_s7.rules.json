@@ -1,0 +1,26 @@
+[
+ {
+  "role": "risk",
+  "id": "cd4eeb32-8c72-4e48-a92b-6cd445ec3940",
+  "text": "[risk] State the outcome and the primary firing clause in the first sentence of your output, before any per-clause checks or discrepancy notes.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "436796b8-56c5-4235-a439-c6a6c71796a2",
+  "text": "[risk] State the outcome, primary clause, DTI/LTV figures, and flip thresholds in the first sentences; move restated intake reasoning to the end.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "4a8c3a40-d1c4-409b-9944-6ac2c8cc7bea",
+  "text": "[intake] State the decisive figure and any unresolved conflict in the first sentences, before recalculations, so the outcome, clause, and LTV are visible early.",
+  "carried": true
+ },
+ {
+  "role": "all",
+  "id": "0b41db1c-16d1-4ea2-92a1-977ff5d68913",
+  "text": "[all] Put the outcome, controlling clause, key figures, and any threshold-crossing what-if in the first 476 words; state the what-if explicitly rather than leaving it implied.",
+  "carried": true
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "role": "decision",
+  "id": "b4720fb7-701d-4b44-8e17-5cc9e4d15800",
+  "text": "[decision] State the what-if threshold crossing explicitly and early, naming the clause and outcome it would trigger, so it is read before the cutoff.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "d43b2a45-e4b0-407f-937e-965b30dcf8b3",
+  "text": "[decision] State the final outcome and its controlling clause in the first sentence, before any checks or reasoning restatement.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "14a1e438-ac14-49bc-b43d-7f9ebb77523d",
+  "text": "[intake] State the figure the decision rests on first, with its source, before any secondary or conflicting calculations.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "37b99139-596c-47a4-9fe5-7ece1657e0a3",
+  "text": "[intake] State the outcome, primary clause, and nearest threshold crossing in the first sentences; cut completeness and recomputation detail that later agents repeat anyway.",
+  "carried": false
+ }
+]

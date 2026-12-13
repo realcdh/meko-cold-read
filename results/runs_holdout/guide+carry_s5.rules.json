@@ -1,0 +1,26 @@
+[
+ {
+  "role": "intake",
+  "id": "5abb774f-f97c-4d1b-97a3-cffc7aed7fb2",
+  "text": "[intake] State the outcome and primary clause in the first sentence, before any plan, normalisation, or reasoning detail.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "6e295934-05a2-4331-b07f-fef55584c069",
+  "text": "[intake] State the controlling clause, DTI, and LTV figures in the first sentence, using the exact reported values, before any plan or ordering detail.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "0fb3a188-a846-44da-a238-3e0fb76d69ef",
+  "text": "[intake] Open with the outcome, primary clause, and key DTI/LTV figures in the first 476 words; keep intake plans and clause-by-clause reasoning brief.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "906d7560-f2d2-4b16-b66b-5c77bd527ef4",
+  "text": "[decision] State the outcome, controlling clause, and the threshold-crossing what-if in the first lines before any restated reasoning.",
+  "carried": true
+ }
+]

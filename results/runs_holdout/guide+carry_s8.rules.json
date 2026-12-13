@@ -1,0 +1,14 @@
+[
+ {
+  "role": "intake",
+  "id": "d9c9ac9d-cba0-4b35-826a-cf01d3e691d9",
+  "text": "[intake] Put the outcome, primary clause, DTI and LTV used, and any what-if threshold in the first sentences; defer plans and cross-checks to later turns.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "a4c947b5-62bf-499a-9ad8-fabd2f580ab9",
+  "text": "[decision] Put the outcome, governing clause, key figures, and threshold what-if in the opening lines; never rely on text past the first 476 words.",
+  "carried": true
+ }
+]

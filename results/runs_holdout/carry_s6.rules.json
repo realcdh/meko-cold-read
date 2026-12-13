@@ -1,0 +1,38 @@
+[
+ {
+  "role": "intake",
+  "id": "538b5127-6fa1-426d-a812-3a62673b222e",
+  "text": "[intake] State the outcome-relevant finding first, then trim the file-normalisation detail, so the decision and its primary clause land within the first 476 words.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "223ac829-3faa-4562-ab4c-55a94f4c7b27",
+  "text": "[intake] State the outcome, primary clause, and DTI/LTV figures in the opening lines, and put any what-if threshold analysis before lengthy normalisation notes.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "ce320a84-b3ab-464c-a037-d57855537caf",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV figures, and one threshold what-if in the opening lines of your turn.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "877b5168-82b1-4afe-bd7b-09ab91d353f9",
+  "text": "[risk] State the what-if threshold crossing near the top of each turn, before clause-by-clause reasoning, so it lands in the first 476 words.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "e7d52a77-e8fe-476e-82cf-9e9cc6e781b1",
+  "text": "[risk] State the outcome and primary clause in the first sentence of each turn, before any threshold or what-if checks.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "77da886e-a143-4a55-bb6c-9057ea2e449f",
+  "text": "[risk] Open each turn with outcome, primary clause, and the DTI and LTV figures used; defer restated checks and clause-by-clause reasoning until after these essentials.",
+  "carried": false
+ }
+]

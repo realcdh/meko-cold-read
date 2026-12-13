@@ -1,0 +1,14 @@
+[
+ {
+  "role": "decision",
+  "id": "3bff4e38-a3e0-4ccf-b5d5-f7a2705990da",
+  "text": "[decision] State the what-if explicitly: name the input that would flip the outcome and the threshold it must cross, placed in the opening lines.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "5002e29a-3f89-4a04-ac54-db50efea43ce",
+  "text": "[decision] Open with the outcome, primary clause, DTI and LTV, and the threshold what-if in the first 100 words; move reasoning and plans after.",
+  "carried": true
+ }
+]

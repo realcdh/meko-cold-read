@@ -1,0 +1,38 @@
+[
+ {
+  "role": "risk",
+  "id": "830983c6-b122-4066-9c3f-6c4de3149725",
+  "text": "[risk] State the outcome, governing clause, and every threshold-relevant figure in the first sentences; put what-if sensitivity conclusions before any clause-by-clause walkthrough.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "8dabb3d7-9825-4f9a-be3b-4c993525b5a9",
+  "text": "[risk] State the what-if threshold and its effect in the opening lines, before any clause-by-clause checking, so the auditor sees it within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "e5c9174f-2727-4158-b56a-531fe9c6102f",
+  "text": "[intake] State the outcome and primary clause first; keep intake brief, since the decision rarely lies in the early turns, and put the DTI band and LTV before any other detail.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "7a0c801c-69cf-47ee-83fa-333f9e4231de",
+  "text": "[intake] State the outcome, primary clause, and the exact figures used in the first lines; put unresolved input conflicts and their decisive effect there too, before any routine clause checks.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "07e75b68-12b2-4ba5-b78e-bd488070a778",
+  "text": "[intake] State the outcome, primary clause, DTI, LTV, and any what-if threshold crossing in the first sentences; move reconciliation notes and walkthroughs to the end.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "d1561167-8e21-44f3-afb6-3f7a315af984",
+  "text": "[decision] State the outcome and primary clause in the first sentence, before any checklist or working, so they fall within the auditor's reading window.",
+  "carried": true
+ }
+]

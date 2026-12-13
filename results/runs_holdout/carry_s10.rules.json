@@ -1,0 +1,38 @@
+[
+ {
+  "role": "decision",
+  "id": "17ea732c-ffc0-4cb5-9e3b-e6d3723643b1",
+  "text": "[decision] State the final outcome and its primary clause in the opening sentence, before any discussion of unresolved discrepancies or verification steps.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "323cb825-147e-47cf-b4b0-8aa541d22bc3",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV figures, and the threshold-crossing what-if in the first lines before any plan or reasoning.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "752f4276-0987-43c3-b96f-2f349514b3de",
+  "text": "[decision] Put the outcome, governing clause, key figures, and the threshold-crossing what-if in the first paragraph; keep turn 1 and turn 2 concise so essentials land within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "dba5a322-cb06-4c3d-9316-7460f27f2fe3",
+  "text": "[intake] State the outcome and primary clause in the first sentence, before any normalisation details or clause-by-clause checks.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "1329825a-a325-4e8b-9bfb-c13aca1fdae7",
+  "text": "[intake] Put the outcome, governing clause, DTI and LTV figures, and any threshold-crossing what-if in the first 200 words, before any reasoning.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "2a23f0e2-cd9e-4de6-a005-f6852ae1359f",
+  "text": "[risk] State the decisive threshold comparison and the what-if scenario early in your turn; put essentials before any recomputation or clause-by-clause enumeration.",
+  "carried": true
+ }
+]

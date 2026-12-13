@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "201d93d4-d933-4091-965a-35e2ba2b2cfa",
+  "text": "[decision] State the outcome, primary clause, DTI, LTV, and one threshold what-if in the first 100 words; move plans and reasoning after.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "292ef412-8435-485a-abaf-3b0cfc6e62ff",
+  "text": "[decision] State the flip condition and its outcome in the opening sentence of the decision, before figures or conflict notes.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "e1ed599b-a078-4d6b-9da3-860b3e2ea1e2",
+  "text": "[intake] State the outcome, primary clause, DTI and LTV values, and any what-if threshold in the first sentences; keep reasoning and plans brief.",
+  "carried": true
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "role": "intake",
+  "id": "3432b6e1-ae7f-4e6a-b69c-8c42348ba04e",
+  "text": "[intake] State the outcome and primary clause in the first sentence, then give DTI and LTV; move completeness checks and discrepancy notes after the essentials.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "ddc8df34-7198-48e8-92f0-0e57b33ea343",
+  "text": "[intake] State the outcome, primary clause, and key figures in the first sentence; put reasoning and rounding notes after, so essentials land within the first 476 words.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "14c8f185-5785-42f3-b099-b830b7806610",
+  "text": "[intake] State the final outcome, primary clause, DTI and LTV used in the first sentences; put the LTV discrepancy and recommendation before any clause-by-clause detail.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "f6d4e6b9-8405-4d5f-b152-e4a4f2fdcf3b",
+  "text": "[intake] State the final outcome and its governing clause in the first sentence; put tentative flags and alternative readings after the conclusion, not before it.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "c4df2e51-ebc8-41a3-88d4-ab1c7d3ac374",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV used, and the threshold-crossing what-if in the opening lines before any other reasoning.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "58afdd5f-8995-4e1f-a0a8-e8ef5ba40d8d",
+  "text": "[risk] State the decisive clause, the exact DTI and LTV figures, and the threshold-crossing what-if in the first lines, before any clause-by-clause checks.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "b2dd962b-c4a4-446c-9591-30062af795ff",
+  "text": "[risk] State the decisive clause, key figures, and the what-if threshold in the first sentences; move reconciliation notes and secondary clause checks to the end.",
+  "carried": false
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "role": "intake",
+  "id": "89d0ef2c-59c8-4b82-ad2b-afd3e3f33438",
+  "text": "[intake] State the outcome, primary clause, DTI and LTV figures, and the key threshold result in the opening sentences, before any clause-by-clause reasoning.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "39747ce1-e3cc-43b4-b168-53da37958dd3",
+  "text": "[intake] State the outcome, primary clause, DTI and LTV first, then list clauses that did not fire; keep the what-if threshold within the first 476 words.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "abf91e99-09ab-434c-a1d0-88824eb0f4c8",
+  "text": "[decision] State the what-if threshold crossing explicitly in the decision turn, naming the input value and resulting outcome, placed before any repeated clause-checking.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "dd5dfb9c-d095-4d07-8993-a948612fbc16",
+  "text": "[decision] State the outcome, primary clause, DTI, LTV, and a what-if within the first 150 words, before any reasoning or discrepancy notes.",
+  "carried": true
+ }
+]

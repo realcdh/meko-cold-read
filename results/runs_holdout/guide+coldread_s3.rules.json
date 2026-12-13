@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "9d5903d3-2224-4a1d-9f30-5f530c3ba153",
+  "text": "[decision] State the outcome, primary clause, DTI, LTV, and the threshold-crossing what-if in the opening sentence before any clause-by-clause reasoning.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "28c98da3-02c5-4a5c-a37b-2b59add97c93",
+  "text": "[intake] State the outcome, primary clause, and key figures (DTI, LTV) in the first sentence before any checks or reasoning.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "57ae8902-a8d2-49d8-93a4-082bec77a879",
+  "text": "[intake] State the outcome, primary clause, and threshold-crossing what-if in the opening sentences; keep the clause-by-clause checks brief and after them.",
+  "carried": false
+ }
+]

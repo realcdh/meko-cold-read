@@ -1,0 +1,20 @@
+[
+ {
+  "role": "risk",
+  "id": "e8fe89bc-d1ca-4912-bbd4-62cc8566a5a8",
+  "text": "[risk] State the outcome and the deciding clause in the first sentence of your output, before any per-clause checks or arithmetic.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "f55b4fc1-b8df-4cad-92e5-485b2cfbfb86",
+  "text": "[risk] State the outcome, primary clause, DTI and LTV figures, and the threshold what-if in the first lines, before any step-by-step reasoning.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "bebf509c-9e87-4558-a56d-d317630f17c3",
+  "text": "[decision] State the outcome and governing clause in the first sentence, before any intermediate calculations or normalisation details.",
+  "carried": false
+ }
+]

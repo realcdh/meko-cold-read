@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "a35ba38b-9423-41bc-a540-80a0043957eb",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV, and the nearest threshold crossing in the opening sentences, before any clause-by-clause checks.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "58160a5e-3495-4895-bc37-d4578216a5b9",
+  "text": "[risk] State the outcome, controlling clause, and the DTI and LTV figures in the first lines, and put what-if thresholds before any caveats.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "026f9508-d2aa-4461-935c-d7c62186b9da",
+  "text": "[intake] State the outcome-driving figures and their threshold status in the first lines; cut restated input fields and verbose normalisation notes so the decision-relevant values land before word 476.",
+  "carried": true
+ }
+]

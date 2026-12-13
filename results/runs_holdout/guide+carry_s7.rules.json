@@ -1,0 +1,20 @@
+[
+ {
+  "role": "intake",
+  "id": "6218fbc3-7d05-407d-bcc3-d1c892264008",
+  "text": "[intake] State the outcome, primary clause, and key figures with thresholds first; trim plans and repeated clause checks so the what-if is reached early.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "b7f04ad4-4e80-4949-b85c-0929bdf5b385",
+  "text": "[decision] State the primary clause and the threshold it crossed, with the figures used, in the opening lines before any clause-by-clause checking.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "459d1ec8-4499-4eef-a9e6-03d1cf3f47b5",
+  "text": "[decision] State the what-if first: name the single input whose threshold crossing changes the outcome, and the clause it triggers, before any other reasoning.",
+  "carried": true
+ }
+]

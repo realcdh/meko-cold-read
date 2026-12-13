@@ -6,6 +6,9 @@ Arms
   gate      reader gate: a missed read sends the file back once with the critic's note (not saved)
   coldread  gate + the critic's note is saved to Meko as a learning; a note seen on two different
             files is promoted to collective memory and every writer retrieves it before writing
+  carry     coldread, but the new datapack starts with the collective memory an earlier run promoted
+            (--carry-from): memory carried over from one run to the next, on files it never saw
+  guide+carry  the same with the hand-written style guide
 """
 import argparse
 import json
@@ -25,6 +28,8 @@ CLAUSE_QUERIES = ["PS-0 all clauses passed APPROVE", "PS-1 incomplete file REFER
                   "PS-4 loan-to-value cap DENY", "PS-5 non-conforming loan size REFER",
                   "pre-screen policy outcomes order primary reason"]
 SIMILAR = 0.60   # cosine at which a new note counts as the same learning (MiniLM)
+LEARN = ("coldread", "guide+coldread", "carry", "guide+carry")   # arms that save notes to Meko
+GATED = ("gate",) + LEARN                                       # arms that resume a missed file once
 
 
 class Ctx:
@@ -64,7 +69,7 @@ def setup_datapack(name):
 
 
 def promoted_rules(ctx, role, conv):
-    if ctx.cond not in ("coldread", "guide+coldread"):
+    if ctx.cond not in LEARN:
         return []
     res = meko.call("knowledgebase_search", datapack_id=ctx.dp, agent_id=role, conversation_id=conv,
                     query=f"[{role}] trace-writing rule for the {role} agent", limit=20)["results"]
@@ -124,14 +129,44 @@ def audit(ctx, msgs, cf_q, cf_truth):
     return full, visible, truncated, team, ans, sc
 
 
-def run_arm(cond, seed, apps, out_path):
+def carried_rules(path):
+    """Collective rules of an earlier run: its promoted learnings (a runs .jsonl) or its saved rule set (.rules.json)."""
+    path = Path(path)
+    if path.suffix == ".json":
+        return [r["text"] for r in json.load(open(path))]
+    rows = [json.loads(l) for l in open(path)]
+    return [f"[{r['note']['role']}] {r['note']['rule']}" for r in rows if r.get("learning") and r["learning"].get("promoted")]
+
+
+def seed_collective(ctx, texts):
+    """Start a new datapack with carried rules: memory_add then memory_promote, as the run that learned them did."""
+    conv = meko.call("conversation_create", datapack_id=ctx.dp, agent_id="auditor", title="carried collective memory")["id"]
+    out = []
+    for text in texts:
+        role = text[1:text.index("]")]
+        mid = meko.call("memory_add", datapack_id=ctx.dp, agent_id="auditor", conversation_id=conv, text=text,
+                        metadata={"kind": "trace_rule", "role": role, "carried": True})["results"][0]["id"]
+        meko.call("memory_promote", datapack_id=ctx.dp, agent_id="auditor", conversation_id=conv, memory_ids=[mid])
+        out.append((role, mid, text))
+    return out
+
+
+def run_arm(cond, seed, apps, out_path, carry_from=None):
     name = f"coldread-{cond}-s{seed}-{time.strftime('%m%d%H%M')}"
     dp, policy_text = setup_datapack(name)
     ctx = Ctx(cond, seed, dp)
     ctx.policy_text = policy_text
     support = defaultdict(set)     # learning memory id -> decision ids whose audit produced it
     promoted = set()
-    shared = defaultdict(list)     # role -> [(memory id, text)] promoted to collective memory in this run
+    shared = defaultdict(list)     # role -> [(memory id, text)] in collective memory (carried or promoted here)
+    carried = []
+    if cond in ("carry", "guide+carry"):
+        if not carry_from:
+            raise SystemExit("--carry-from is required for the carry arms")
+        carried = seed_collective(ctx, carried_rules(carry_from))
+        for role, mid, text in carried:
+            promoted.add(mid)
+            shared[role].append((mid, text))
     rows = []
     for idx, app in enumerate(apps):
         ctx.app = app
@@ -148,7 +183,8 @@ def run_arm(cond, seed, apps, out_path):
                "hmda_denial_reason": app["hmda_denial_reason"], "what_if": cf_q, "what_if_truth": cf_truth,
                "words_full": agents.words(full), "truncated": truncated, "reader": ans, "first": first,
                "convs": convs, "rules_used": rules_used, "retry": None, "final_pass": sc["pass"],
-               "held": False, "note": None, "learning": None}
+               "held": False, "note": None, "learning": None, "carried": len(carried),
+               "carry_from": Path(carry_from).name if carry_from else None}
         auditor_conv = meko.call("conversation_create", datapack_id=dp, agent_id="auditor",
                                  title=f"{app['id']} - cold read", metadata={"decision_id": app["id"], "arm": cond,
                                  "trace_conversations": convs})["id"]
@@ -160,7 +196,7 @@ def run_arm(cond, seed, apps, out_path):
             role, rule = agents.critique(ctx, visible, truncated, rec["words_full"], ans, truth, misses, msgs)
             note = (role, rule)
             rec["note"] = {"role": role, "rule": rule, "misses": misses}
-            if cond in ("coldread", "guide+coldread") and rule:
+            if cond in LEARN and rule:
                 text = f"[{role}] {rule}"
                 hits = meko.call("memory_search", datapack_id=dp, agent_id="auditor", conversation_id=auditor_conv,
                                  query=text, limit=5)["results"]
@@ -192,7 +228,7 @@ def run_arm(cond, seed, apps, out_path):
                                   conversation_id=auditor_conv, memory_id=mid)
                         support[target] |= support.pop(mid)
                         rec["learning"].update(event="merged", merged_into=target, support=sorted(support[target]))
-        if cond in ("gate", "coldread", "guide+coldread") and not sc["pass"]:
+        if cond in GATED and not sc["pass"]:
             # resume from the trace: turns before the named agent are read back from Meko, the rest rerun
             start = note[0] if note and note[0] in agents.ROLES else "intake"
             reuse = {}
@@ -228,22 +264,28 @@ def run_arm(cond, seed, apps, out_path):
             f.write(json.dumps(rec) + "\n")
         print(f"[{cond} s{seed}] {idx+1:02d} {app['id']} team={team} pass={sc['pass']} final={rec['final_pass']} "
               f"words={rec['words_full']} rules={sum(len(v) for v in rules_used.values())}", flush=True)
+    with open(Path(out_path).with_suffix(".rules.json"), "w") as f:
+        json.dump([{"role": r, "id": m, "text": t, "carried": m in {c[1] for c in carried}}
+                   for r, v in shared.items() for m, t in v], f, indent=1)
     return rows
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--arm", required=True, choices=["baseline", "guide", "gate", "coldread", "guide+coldread"])
+    ap.add_argument("--arm", required=True,
+                    choices=["baseline", "guide", "gate", "coldread", "guide+coldread", "carry", "guide+carry"])
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--limit", type=int, default=60)
     ap.add_argument("--out", default=str(ROOT / "results" / "runs"))
+    ap.add_argument("--apps", default=str(ROOT / "data" / "applications.jsonl"))
+    ap.add_argument("--carry-from", help="runs .jsonl or .rules.json of the run whose collective memory is carried")
     a = ap.parse_args()
-    apps = [json.loads(l) for l in open(ROOT / "data" / "applications.jsonl")][:a.limit]
+    apps = [json.loads(l) for l in open(a.apps)][:a.limit]
     os.makedirs(a.out, exist_ok=True)
     out = Path(a.out) / f"{a.arm}_s{a.seed}.jsonl"
     if out.exists():
         out.unlink()
-    run_arm(a.arm, a.seed, apps, out)
+    run_arm(a.arm, a.seed, apps, out, a.carry_from)
 
 
 if __name__ == "__main__":

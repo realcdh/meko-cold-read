@@ -1,0 +1,32 @@
+[
+ {
+  "role": "intake",
+  "id": "d7ebcdce-3ef3-4a52-810c-1e5babaf4c74",
+  "text": "[intake] State the outcome-relevant conclusion (triggered clause and outcome) first, then the figures, before any normalisation or process narration.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "753b2255-38c2-40e9-b8ea-da3420bfe2e3",
+  "text": "[intake] State the outcome, primary clause, DTI, LTV, and one threshold what-if in the first lines, before any normalisation or plan steps.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "fc48edae-557d-4204-83aa-12263872c8be",
+  "text": "[intake] State the outcome, governing clause, and key figures in the first sentences; cut derivations and side calculations so essentials appear within the first 476 words.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "c1b5bd28-4d4a-41c4-8317-d77f9298a088",
+  "text": "[decision] State the outcome, primary clause, DTI/LTV used, and one threshold what-if in the first lines, before any reasoning.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "c89ba1ff-e0fc-4555-b77c-c2cc1837f225",
+  "text": "[risk] State the outcome, primary clause, DTI and LTV used, and any threshold-crossing what-if in the first paragraph before any clause-by-clause reasoning.",
+  "carried": true
+ }
+]

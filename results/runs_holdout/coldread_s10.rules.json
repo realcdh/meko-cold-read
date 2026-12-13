@@ -1,0 +1,26 @@
+[
+ {
+  "role": "risk",
+  "id": "f3f7284b-a8e5-4098-b0d2-736055a71719",
+  "text": "[risk] State the what-if threshold and resulting outcome in the first lines, before per-clause checks, so the key counterfactual is read within the budget.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "8a529850-5754-4c55-9ffa-14c38b657a28",
+  "text": "[risk] State the outcome, controlling clause, DTI and LTV figures, and the what-if in the first lines, before any clause-by-clause verification.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "6b8f8829-e9b6-4c4b-81ed-09669d042680",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV used, and the closest threshold crossing in the first paragraph before any other reasoning.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "1d757b7a-d38c-4b46-9c99-aa666949f0cb",
+  "text": "[intake] State the decision-relevant figures (DTI, LTV as used, outcome-driving values) in the first lines, before normalisation notes and verification details.",
+  "carried": false
+ }
+]

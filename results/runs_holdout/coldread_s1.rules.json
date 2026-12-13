@@ -1,0 +1,26 @@
+[
+ {
+  "role": "risk",
+  "id": "4ec0b254-0e09-4725-97be-59b678b0273c",
+  "text": "[risk] State the outcome, governing clause, DTI and LTV figures, and the nearest threshold-crossing what-if in the first lines, before any clause-by-clause reasoning.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "6ec7820b-5127-4930-bd1c-2864753f240b",
+  "text": "[intake] State the outcome-relevant figures and any conflicts, with the final decision, in the first sentences before any routine clause checks.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "0ca3cf11-f19a-43c6-bc57-5ebd910c138d",
+  "text": "[intake] State the outcome, governing clause, and key figures (DTI, LTV) in the first sentences, and keep what-if conditions brief so essentials land within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "f19836e0-09f0-43ca-9dc6-0614b456d6b4",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV used, and any threshold-crossing what-if in the opening lines before any other reasoning.",
+  "carried": false
+ }
+]

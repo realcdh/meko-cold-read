@@ -1,0 +1,14 @@
+[
+ {
+  "role": "decision",
+  "id": "e9fbded3-1357-4755-9808-6e6f7db46e6b",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV used, and one threshold what-if in the first lines of the final turn, not buried at its end.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "44c1583b-68f0-4541-9fbb-de77a017198e",
+  "text": "[risk] State the outcome, governing clause, DTI/LTV used, and the threshold-crossing what-if in the first lines, before any clause-by-clause or reconciliation detail.",
+  "carried": false
+ }
+]

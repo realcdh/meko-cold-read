@@ -72,7 +72,7 @@ def stored_messages(dp, conv, agent):
 def write_turn(ctx, role, conv, prior, rules, feedback=None):
     """One writer turn: retrieve rules from Meko, ask Claude, store the turn in the trace."""
     system = ROLE_TASK[role] + "\n\nPolicy (from the team's Meko knowledge base):\n" + ctx.policy_text
-    if ctx.cond in ("guide", "guide+coldread"):
+    if ctx.cond in ("guide", "guide+coldread", "guide+carry"):
         system += "\n\n" + GUIDE
     if rules:
         system += "\n\nTeam trace-writing rules learned from past audits (apply them):\n" + \

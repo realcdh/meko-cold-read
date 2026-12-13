@@ -1,0 +1,50 @@
+[
+ {
+  "role": "decision",
+  "id": "496e072c-7358-4295-978d-31ed7706798f",
+  "text": "[decision] State the what-if threshold crossing near the top of the decision, since the auditor's reading budget ends before the closing reasoning.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "581c020a-6d64-4995-9815-c7383fdcb5bb",
+  "text": "[intake] State the figures the policy uses (DTI and LTV) in the first lines, and keep the mismatch note brief, so the key values land before the cutoff.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "cf8ba226-64a5-4b9a-b653-0ecbc0ac81f9",
+  "text": "[intake] State the outcome, primary clause, and key figures in the opening sentence, and keep reasoning terse so the answer sits within the first 476 words.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "6804d0c5-e09a-4644-8979-9c091e4688ec",
+  "text": "[intake] State the outcome, primary clause, and the DTI and LTV used in the first sentences; put what-if threshold analysis before clause-by-clause checks and reconciliation notes.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "f5094054-fcd5-466d-9a4b-0b9e788794f7",
+  "text": "[risk] State the outcome and primary clause in the first sentence of your output, before any per-clause checks, so they survive the two-minute cut.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "8d1ace6d-711f-4b4e-807d-4fdd88835f3b",
+  "text": "[risk] State the outcome, primary clause, and the DTI and LTV figures used in the first sentences, before any clause-by-clause checks or side notes.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "a5e81808-b16d-4413-9a67-3964a37a3072",
+  "text": "[risk] State the what-if threshold crossing and its outcome in the first 476 words, right after the primary clause and key figures.",
+  "carried": false
+ },
+ {
+  "role": "all",
+  "id": "6b2dd0c0-d7e9-41af-a26a-2ae807092950",
+  "text": "[all] Lead each turn with the outcome, its primary clause, and the threshold-crossing what-if, then supporting figures; repeat no checks already settled.",
+  "carried": false
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "4591a784-bc0e-4c60-a004-31c6f19484fe",
+  "text": "[decision] State the what-if directly: name the threshold each input must cross to change the outcome, and the resulting outcome, early in the trace.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "e6dea977-6459-4904-9609-099dccae26f6",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV used, and any what-if threshold flip in the first lines, before any reasoning or plan.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "4415ca34-ade0-4058-965b-89ce52c05981",
+  "text": "[intake] State the outcome, governing clause, DTI and LTV figures, and any threshold-crossing sensitivity in the opening lines, before completeness checks and arithmetic.",
+  "carried": true
+ }
+]

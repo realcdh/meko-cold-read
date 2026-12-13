@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "a3d09547-1718-4e4b-b86e-5eba00eaa835",
+  "text": "[decision] State the final outcome, primary clause, DTI and LTV figures, and one threshold what-if in the opening lines of the decision turn.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "4606ee12-08ea-4f33-9a9f-bdecae873acb",
+  "text": "[intake] State the decisive figures and threshold-crossing facts in the first sentences: the DTI and LTV values as reported, and the clause-relevant status.",
+  "carried": true
+ },
+ {
+  "role": "risk",
+  "id": "b74a5d8b-fb81-45c5-a525-605bb319e9e1",
+  "text": "[risk] State the outcome, primary clause, DTI and LTV figures, and one threshold what-if in the first lines, before any clause-by-clause checking.",
+  "carried": false
+ }
+]

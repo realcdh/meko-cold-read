@@ -1,0 +1,26 @@
+[
+ {
+  "role": "risk",
+  "id": "310224c6-2707-4f35-bf47-e331aba46833",
+  "text": "[risk] State the outcome, primary clause, DTI and LTV figures, and the threshold that would flip the result in the first 300 words.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "b83b3d46-42d6-465a-aaa5-4557ccc16ae8",
+  "text": "[intake] State the outcome, governing clause, DTI and LTV first, then keep normalisation notes terse so the decision appears within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "53b6b751-5639-49ee-93db-2a63e0adb69d",
+  "text": "[intake] State the outcome, governing clause, and nearest threshold crossing first, before any completeness checks or restated reasoning, so the auditor sees the what-if.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "f53cfd42-8288-47e0-86d6-40f816631369",
+  "text": "[decision] State the outcome, governing clause, DTI and LTV used, and the threshold that would flip the outcome in the first 150 words, before any reasoning.",
+  "carried": false
+ }
+]

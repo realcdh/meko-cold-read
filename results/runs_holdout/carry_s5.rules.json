@@ -1,0 +1,32 @@
+[
+ {
+  "role": "decision",
+  "id": "8505ad96-f25f-4c21-b5b6-48715b6842f4",
+  "text": "[decision] State the outcome, primary clause, and DTI/LTV figures in the opening sentence, then compress the clause-by-clause checks that follow.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "424c3ef5-0f4c-4ef7-9e5a-16dcd57e9eb3",
+  "text": "[decision] State the outcome, primary clause, DTI, LTV, and the threshold-crossing what-if in the first lines of your turn.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "4cc00f75-b271-4067-bfe2-3c3bf8e005f3",
+  "text": "[intake] Lead with the outcome, governing clause, and key figures (DTI, LTV) in the first lines; keep reasoning and restated checks brief.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "48e625a7-bd9d-4219-8d7f-11fdd027b510",
+  "text": "[intake] State the governing clause and its outcome first; write the clause result explicitly, even when no clause fires, before any data-quality notes.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "1c7f9b73-b86b-4269-9a6a-633a3be5856b",
+  "text": "[risk] State the outcome, firing clause, DTI, LTV, and threshold-crossing what-if in the first lines of each turn, before clause-by-clause detail.",
+  "carried": true
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "role": "intake",
+  "id": "1cd72f76-fdc4-456b-8629-7a8cc74decb5",
+  "text": "[intake] State the outcome, governing clause, DTI and LTV figures, and the main what-if threshold in the first sentences, before any normalisation or discrepancy notes.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "2ce2fe45-aa9a-4a13-83b3-2befc2aac984",
+  "text": "[intake] Lead with the outcome, the primary clause, and the DTI and LTV used; state any unresolved conflict in the first sentences, not later.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "da6c3133-4f32-4400-a122-9668a9f2f457",
+  "text": "[decision] State the outcome and primary clause in the first sentence, before any restating of inputs, so they fall within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "f6f6a275-22ec-4ca5-be86-f8408c18ec44",
+  "text": "[decision] Open the decision turn with outcome, primary clause, and the DTI and LTV figures before any restatement of the reasoning.",
+  "carried": false
+ }
+]

@@ -1,0 +1,14 @@
+[
+ {
+  "role": "all",
+  "id": "42456c1e-8b36-46be-927c-a4952874586c",
+  "text": "[all] Open each turn with the outcome, governing clause, and key figures with their thresholds, then put what-if and secondary notes last.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "22bd6654-753c-49d9-9033-6b18ef820804",
+  "text": "[intake] State the outcome and controlling clause first in the opening lines, before any normalisation, plan or reasoning, so they fall within the first 476 words.",
+  "carried": false
+ }
+]

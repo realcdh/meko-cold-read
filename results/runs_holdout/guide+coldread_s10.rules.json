@@ -1,0 +1,14 @@
+[
+ {
+  "role": "intake",
+  "id": "dee54bbd-c5ff-4cf1-8e18-3b3ab4843bff",
+  "text": "[intake] Put the primary clause, the DTI and LTV figures used, and the outcome in the first sentence of your output, before any reasoning.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "9f4413d4-27e5-48d0-839b-a0bcce6cfeb0",
+  "text": "[decision] State the outcome, primary clause, DTI, LTV, and one threshold what-if in the opening lines before any clause-by-clause checks.",
+  "carried": false
+ }
+]

@@ -6,7 +6,7 @@ ContextCon: Remember Everything, Theme 07 (Best auditability). Built on [Meko](h
 
 Theme 07 asks: *can a judge who has never seen the system explain one decision from its trace within 2 minutes?* Cold Read turns that sentence into a check that runs on every decision. A three-agent team pre-screens real mortgage applications. A fourth agent, the cold reader, gets the first 476 words of the team's trace and nothing else. If it can't answer four plain questions about the decision, a critic writes down one rule about how to write traces and the team is resumed from its trace. If the second read fails too, the decision is held for a human. Once the same rule has come up on two different files, it is promoted to the team's shared knowledge, unless it only rewords a rule that is already shared; then it is folded into that rule and deleted. Before each turn every writer pulls the shared rules for its role from Meko's knowledge-base search.
 
-Over 10 runs of 60 real applications, the style guide plus Cold Read released no decision that a first-time reader could not explain (a guide alone released 30% of them), had the highest first-try pass rate of any arm (71.8%, though only 2 points above the guide alone, within run-to-run noise), and held about 9 of 60 files per run for a human, at $0.15 per 100 decisions.
+Over 10 runs of 60 real applications, the style guide plus Cold Read released no decision that a first-time reader could not explain (a guide alone released 30% of them), had the highest first-try pass rate of any arm (71.8%, though only 2 points above the guide alone, within run-to-run noise), and held about 9 of 60 files per run for a human, at $0.15 per 100 decisions. A second test carried each run's shared rules into a fresh datapack and ran 60 applications none of the runs had seen: the gate again released nothing unexplainable while the guide alone released 27.8%, but starting with carried rules did not raise the first-try pass rate by a measurable amount.
 
 ## Why 476 words
 
@@ -74,6 +74,8 @@ Same 60 files in the same order, 10 runs per arm (`--seed` is a run label; model
 | Cold Read | yes | yes | no |
 | Style guide + Cold Read | yes | yes | yes |
 
+A second test, on 60 more files (below, point 5), adds two arms that start with the shared rules an earlier run promoted.
+
 ## Results
 
 Full tables, per-run numbers and every promoted rule: [`results/results.md`](results/results.md). Page with the chart and one decision read side by side: [`docs/index.html`](docs/index.html).
@@ -93,6 +95,18 @@ Mean of 10 runs, range in brackets; intervals below are 95% bootstrap intervals 
 3. **The guide and the memory work on different parts of the trace.** The guide cuts length (480 words against 658). The learned rules don't shorten traces (721 words); they move the outcome, clause, figures and what-if to the top, and the what-if question gains most (65.7% to 74.0%). Together they had the best first-try rate, 71.8%: 5.0 points above Cold Read alone (interval +1.0 to +9.5) and 2.2 above the guide alone, a lead within run-to-run noise (interval -2.0 to +6.5). They also held the fewest files for a human, 9.3 of 60, and unlike the guide alone they released nothing unexplainable.
 4. **The 476-word cut hurts the baseline.** On the stored traces of run 1, the baseline passes 80.0% read whole and 58.3% cut at word 476. Cold Read traces pass 68.3% cut and 65.0% whole, because their answers sit near the top. With no trace at all the reader gets 0% right.
 
+5. **Shared rules carried to 60 new files did not raise the first-try rate by a measurable amount; the gate still released nothing unexplainable.** `run_carry.sh` takes 60 more applications from the same HMDA file (VT23-101..160, the next rows of the same seeded shuffle, none overlapping the first 60). The carry arms open a fresh datapack, add the collective rules that run k promoted on files 1-60 (`memory_add`, then `memory_promote`; 4.1 rules on average, 2.7 with the guide), and then learn as usual. Ten runs per arm, full table in [`results/transfer.md`](results/transfer.md):
+
+| Arm, 60 new files | Read correctly, first try | Files 1-12 | Released, not explainable | Held for a human (of 60) | New rules promoted / folded in |
+|---|---|---|---|---|---|
+| Cold Read, empty memory | 68.0% | 73.3% | 0.0% | 11.3 | 3.6 / 4.6 |
+| Cold Read, rules carried | 71.8% | 72.5% | 0.0% | 9.2 | 1.2 / 6.2 |
+| Hand-written style guide | 72.2% | 76.7% | 27.8% | 0.0 | - |
+| Style guide + Cold Read, empty memory | 75.0% | 72.5% | 0.0% | 7.8 | 2.6 / 4.0 |
+| Style guide + Cold Read, rules carried | 73.2% | 80.0% | 0.0% | 8.5 | 0.1 / 6.9 |
+
+   On the new files the guide alone again released about three in ten decisions a first-time reader could not explain (27.8%, against 30.3% on the first 60), and every gated arm released none. Carried rules did not move the first-try rate by a measurable amount: +3.8 points without the guide (95% interval -1.7 to +9.8) and -1.8 with it (-6.5 to +3.3). With the guide, files 1-12 went from 72.5% to 80.0%, but that interval (-2.5 to +18.3) includes zero too. With carried rules the memory grew differently: almost every new critic note turned out to reword a rule already shared and was folded into it (6.2 folded, 1.2 promoted per run, against 4.6 and 3.6 from an empty memory; with the guide 6.9 and 0.1). The critic kept naming the same faults on the new files, so the shared set stayed at four or five rules.
+
 The team's decision matched the policy-as-code in 98.0-98.3% of files in every arm. Across all runs, 11 of 1,800 decisions released through the gate differed from the policy; a decision that disagrees with the policy still passes if the reader can explain it.
 
 ### Limits
@@ -101,7 +115,7 @@ The team's decision matched the policy-as-code in 98.0-98.3% of files in every a
 - The policy is illustrative. HMDA has no credit scores, so the policy only uses DTI, LTV and loan size.
 - Some learned rules tell the intake agent to open with the outcome, so its turn starts to read like a decision. The decision agent still decides, but the line between roles gets blurrier.
 - Local Meko shares one token across clients, so agents are told apart by `agent_id`. Postgres inside the context (Meko Cloud) was not used.
-- Ten runs per arm, 60 files each, one model (Haiku 5.5), one state's applications.
+- Ten runs per arm, 60 files each, one model (Haiku 5.5), one state's applications. The carryover test moves rules once, from a run on files 1-60 to a run on files 101-160; it does not chain runs, and its 60 new files have no PS-1 case (both eligible ones are in the first set).
 - Consolidation is a model call, so it sometimes keeps two close rules (run 1 shares two intake rules).
 - Q3 is easy: turn 1 quotes the application, so the HMDA figures sit in the first 40 words. Q4's wording follows the deciding clause (a DTI question for a DTI clause), which can hint at Q2.
 - HMDA's `loan_to_value_ratio` is the combined LTV; the policy uses it as LTV.
@@ -118,9 +132,10 @@ python3 -m coldread.run --arm coldread --seed 1          # one arm, one run, wri
 python3 -m coldread.report                               # results/summary.json and results/results.md
 python3 -m coldread.showcase --seed 1 --n 10             # explain notes + audit report as Meko artifacts
 python3 -m coldread.site                                 # docs/index.html
+sh run_carry.sh                                          # carryover test on 60 new files, results/transfer.md
 ```
 
-`python3 -m coldread.reader_baselines --arm baseline --seed 1` re-reads stored traces with no trace and with no cut. `run_all.sh` runs everything. `python3 -m unittest discover -s tests` checks, offline, each policy clause, that every what-if crosses its boundary, that the 60 sample labels match the policy code, the 476-word cut and the scoring. The Meko token is read from `MEKO_TOKEN` (get one with `meko token`), else from the token files in `MEKO_DATA_DIR`.
+`python3 -m coldread.reader_baselines --arm baseline --seed 1` re-reads stored traces with no trace and with no cut. `run_all.sh` runs everything. `python3 -m unittest discover -s tests` checks, offline, each policy clause, that every what-if crosses its boundary, that the 60 sample labels match the policy code, the 476-word cut and the scoring. The Meko token is read from `MEKO_TOKEN` (get one with `meko token`), else from the token files in `MEKO_DATA_DIR`. Meko's address is read from `MEKO_URL` (default `http://127.0.0.1:7791`; `meko status` prints yours).
 
 ## Files
 
@@ -134,10 +149,13 @@ coldread/report.py      results/summary.json, results/results.md
 coldread/showcase.py    explain notes, audit report, walkthrough
 coldread/reader_baselines.py   the same stored traces read with no trace and with no cut
 coldread/site.py        docs/index.html
-tests/test_core.py      offline checks: policy clauses, what-if answers, sample labels, 476-word cut, scoring
-data/                   HMDA extract and the 60-file sample
+coldread/transfer.py    results/transfer.md: shared rules carried to 60 new files
+run_carry.sh            the carryover test (50 runs: 5 arms x 10)
+tests/test_core.py      offline checks: policy clauses, what-if answers, sample labels, 476-word cut, scoring,
+                        the new files never overlap the first 60, carried rules are the promoted ones
+data/                   HMDA extract, the 60-file sample and 60 more files for the carryover test
 knowledge/              the policy uploaded to Meko
-results/                every run, one JSON line per decision
+results/                every run, one JSON line per decision (runs_holdout/: the carryover test)
 results/earlier_v2_no_merge/   Cold Read runs (3 per memory arm) from before rules were consolidated: about 9
                         near-identical rules were promoted per run. Kept for the record, not in the tables.
 results/discarded_v1/   gate and Cold Read runs with the first critic prompt, which only saw the cut trace

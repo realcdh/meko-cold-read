@@ -1,0 +1,26 @@
+[
+ {
+  "role": "intake",
+  "id": "95cbabec-8406-44f9-b33e-5d61344e7b71",
+  "text": "[intake] State the outcome, governing clause, DTI and LTV figures, and one threshold what-if in the opening sentences, before any step-by-step checks.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "edcbde65-c305-4725-85cd-4bf526c68f53",
+  "text": "[intake] State the outcome, governing clause, and key figures with thresholds first; cut restated checks and plans so essentials land in the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "54a654d5-33ce-4a2f-bec0-5a822f0cd012",
+  "text": "[decision] State the outcome, primary clause, and key figures in the first sentence of each turn, before any calculations or secondary findings.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "b9873445-c3bb-48c3-add1-0b872452ad32",
+  "text": "[decision] State the outcome, primary clause, DTI, LTV and threshold what-if in the first sentences; put checks and reasoning after.",
+  "carried": false
+ }
+]

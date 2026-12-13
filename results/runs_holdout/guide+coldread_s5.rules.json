@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "767c6a73-d3fa-4fb9-9941-f9905b0150ac",
+  "text": "[decision] State the what-if threshold crossing explicitly and name its resulting outcome (e.g., DENY) near the top of the trace, not buried in clause reasoning.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "4cb1afd7-3304-4838-8bdc-bdfcc1c07fb5",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV figures, and the what-if at the top of your output, before any reasoning.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "6b1c4ebc-6b4b-48d4-97e3-cd0cb6285f9f",
+  "text": "[intake] Lead with outcome, primary clause, and key figures (DTI, LTV) in the first 100 words; move plans and secondary checks after.",
+  "carried": false
+ }
+]

@@ -63,6 +63,25 @@ def main():
     rows = []
     CMP = {(c['a'], c['b'], c['key']): c for c in summary['compare']}
     M = {k: v["mean"] for k, v in summary["arms"].items()}
+    tf = ROOT / "results" / "transfer.json"
+    transfer_html = ""
+    if tf.exists():
+        T = json.loads(tf.read_text())
+        TL = {"coldread": "Cold Read, empty memory", "carry": "Cold Read, rules carried", "guide": "Hand-written style guide",
+              "guide+coldread": "Style guide + Cold Read, empty memory", "guide+carry": "Style guide + Cold Read, rules carried"}
+        trs = "".join(f"<tr><td>{TL[a]}</td><td>{v['mean']['first_pass']:.1f}%</td><td>{v['mean']['early']:.1f}%</td>"
+                      f"<td>{v['mean']['released_unexplained']:.1f}%</td><td>{v['mean']['held']:.1f}</td>"
+                      f"<td>{v['mean']['promoted']:.1f} / {v['mean']['merged']:.1f}</td></tr>"
+                      for a, v in T["arms"].items())
+        C = {(c["a"], c["b"], c["key"]): c for c in T["compare"]}
+        c1, c2 = C[("carry", "coldread", "first_pass")], C[("guide+carry", "guide+coldread", "first_pass")]
+        transfer_html = (f"<h2>Shared rules carried to 60 new files</h2><p>Files VT23-101..160 (none overlaps the first 60). "
+                         f"The carry arms start a fresh datapack with the rules run k promoted on files 1-60, then learn as usual. "
+                         f"Carried rules did not move the first-try rate by a measurable amount ({c1['diff']:+.1f} points, interval "
+                         f"{c1['lo']:+.1f} to {c1['hi']:+.1f}; with the guide {c2['diff']:+.1f}, {c2['lo']:+.1f} to {c2['hi']:+.1f}). "
+                         f"New critic notes were mostly folded into the carried rules instead of becoming new ones.</p>"
+                         f"<table><tr><th>Arm, 60 new files</th><th>Pass, first try</th><th>Files 1-12</th><th>Released, not explainable</th>"
+                         f"<th>Held (of 60)</th><th>New rules promoted / folded in</th></tr>{trs}</table>")
     for a in ARMS:
         if a not in summary["arms"]:
             continue
@@ -125,6 +144,7 @@ ol.flow li{{margin:6px 0}} code{{background:#f0eee8;padding:1px 5px;border-radiu
 <table><tr><th>Arm</th><th>Pass, first try (all 60)</th><th>Files 41-60</th><th>Trace words</th><th>Over budget</th><th>Released, explainable</th><th>Released, not explainable</th><th>Held (of 60)</th><th>$ / 100 decisions</th></tr>{''.join(rows)}</table>
 <h3>Reader baselines on the same stored traces</h3>
 <table><tr><th>Traces of</th><th>No trace (application only)</th><th>2-minute cut</th><th>Whole trace, no cut</th></tr>{reader_rows}</table>
+{transfer_html}
 <h2>Rules the agents learned</h2><ul>{rules}</ul>
 {w_html}
 <h2>Limits</h2><ul>
@@ -134,7 +154,7 @@ ol.flow li{{margin:6px 0}} code{{background:#f0eee8;padding:1px 5px;border-radiu
 <li>Learned rules reorder traces but do not shorten them: Cold Read traces average {M['coldread']['words']:.0f} words, still over the {agents.BUDGET_WORDS}-word budget. Only the hand-written guide cuts length.</li>
 <li>Some learned rules tell the intake agent to open with the outcome, so the intake turn starts to read like a decision. The decision agent still decides; the role line got blurrier.</li>
 <li>Guide + Cold Read leads the guide alone on first-try pass by {CMP[('guide+coldread','guide','first_pass')]['diff']:.1f} points, within run-to-run noise; its clear gains are releasing nothing unexplainable and holding fewer files than Cold Read alone.</li>
-<li>One model (Haiku 5.5) and one state's applications.</li></ul>
+<li>One model (Haiku 5.5) and one state's applications; the carryover test moves rules once, from files 1-60 to files 101-160.</li></ul>
 <h2>Full numbers</h2><pre class="trace">{esc(results_md)}</pre>
 </main></body></html>"""
     (ROOT / "docs" / "index.html").write_text(page)

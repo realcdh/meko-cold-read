@@ -1,0 +1,14 @@
+[
+ {
+  "role": "decision",
+  "id": "5b892268-693d-468a-8d7a-959a33f7e87a",
+  "text": "[decision] State the outcome, primary clause, DTI, LTV, and the threshold-crossing what-if in the first sentences, before any restated clause checks.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "96ee7d05-ebd4-4552-a97e-675d45ca169b",
+  "text": "[intake] State the decisive policy clause, the DTI and LTV figures used, and the threshold each input would need to cross, all within the first sentences.",
+  "carried": false
+ }
+]

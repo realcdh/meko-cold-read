@@ -1,0 +1,14 @@
+[
+ {
+  "role": "decision",
+  "id": "369caa57-7d24-4ec1-91e6-1e178b6b5791",
+  "text": "[decision] State the outcome, primary clause, DTI/LTV used, and one threshold what-if in the first lines before any clause-by-clause checks.",
+  "carried": true
+ },
+ {
+  "role": "intake",
+  "id": "80f66608-67d7-4ec9-9b78-d723588c0b93",
+  "text": "[intake] State the primary denial clause and its figures in the first sentence of each turn, before any secondary clause analysis or alternate calculations.",
+  "carried": true
+ }
+]

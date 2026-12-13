@@ -1,0 +1,26 @@
+[
+ {
+  "role": "risk",
+  "id": "41062fac-e3a3-4114-9692-d0bd2bce707f",
+  "text": "[risk] State each threshold crossing and its resulting outcome in the first sentence of your output, so the what-if is visible within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "cb6e2186-3878-4dba-ad17-1f56a0ec4f72",
+  "text": "[risk] State the outcome and primary clause first, then the figures, before any discussion; put any unresolved conflict and its effect on the outcome within the first 476 words.",
+  "carried": false
+ },
+ {
+  "role": "intake",
+  "id": "dd1413f7-ceed-40d5-a498-6469a64b7252",
+  "text": "[intake] State the outcome, primary clause, and DTI/LTV figures in the first sentences, before any normalisation, checks, or reconciliation notes.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "635df5b8-83b6-41ed-af28-1b5700697836",
+  "text": "[decision] State the final outcome and its controlling clause in the first sentences of the trace, before any intake or risk detail.",
+  "carried": false
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "edee6fc6-a3ac-40ee-9874-30bf6a3d6110",
+  "text": "[decision] State the what-if explicitly: name the input that would cross its threshold and the resulting outcome, placed before the reasoning.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "0ebb27bc-6439-4765-89f9-b935eeaf8784",
+  "text": "[decision] Put the outcome, primary clause, and threshold what-if in the first sentence of each turn, before any reasoning or plan text.",
+  "carried": true
+ },
+ {
+  "role": "decision",
+  "id": "94ecbb68-57db-4ce9-9e14-8220b9d56e4b",
+  "text": "[decision] Put the outcome, governing clause, key figures, and what-if in the first lines of each turn; defer working notes and discrepancies to the end.",
+  "carried": true
+ }
+]

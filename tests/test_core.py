@@ -77,5 +77,25 @@ class Scoring(unittest.TestCase):
         self.assertFalse(r["pass"])
 
 
+class CarryOver(unittest.TestCase):
+    def test_holdout_never_overlaps(self):
+        key = lambda x: (x["loan_amount"], x["property_value"], x["income"], x["dti"], x["county_code"], x["applicant_age"])
+        first = [json.loads(l) for l in open(ROOT / "data" / "applications.jsonl")]
+        later = [json.loads(l) for l in open(ROOT / "data" / "applications_holdout.jsonl")]
+        self.assertEqual(len(later), 60)
+        self.assertFalse({key(a) for a in first} & {key(a) for a in later})
+        self.assertTrue(all(a["policy_clause"] == policy.decide(a)[1] for a in later))
+
+    def test_carried_rules_are_the_promoted_ones(self):
+        from coldread.run import carried_rules
+        f = ROOT / "results" / "runs" / "coldread_s1.jsonl"
+        if not f.exists():
+            self.skipTest("no run file")
+        texts = carried_rules(f)
+        rows = [json.loads(l) for l in open(f)]
+        self.assertEqual(len(texts), sum(1 for r in rows if r.get("learning") and r["learning"].get("promoted")))
+        self.assertTrue(all(t.startswith("[") and "] " in t for t in texts))
+
+
 if __name__ == "__main__":
     unittest.main()

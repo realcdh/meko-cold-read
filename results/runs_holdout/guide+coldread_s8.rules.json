@@ -1,0 +1,20 @@
+[
+ {
+  "role": "decision",
+  "id": "6431451a-20d5-46ed-8656-e3208f820b7e",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV figures, and one threshold what-if in the opening lines before any clause-by-clause checks.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "124266b4-4dcc-4723-a1a2-4b17422422d6",
+  "text": "[decision] State the what-if threshold crossing near the top of the trace, before restating the outcome, so it survives the two-minute cut.",
+  "carried": false
+ },
+ {
+  "role": "risk",
+  "id": "fb6eb8d8-adb3-48a6-9164-ea65427b5bd0",
+  "text": "[risk] State the what-if threshold crossing in the first sentence, naming the input and the outcome it would flip, so it survives a short read.",
+  "carried": false
+ }
+]

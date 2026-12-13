@@ -1,0 +1,14 @@
+[
+ {
+  "role": "decision",
+  "id": "3df6bcc2-4f30-47d3-8a44-853857023d65",
+  "text": "[decision] State the what-if threshold crossing and resulting outcome in the first paragraph, before clause-by-clause checks.",
+  "carried": false
+ },
+ {
+  "role": "decision",
+  "id": "c929f633-1657-45e5-a17b-c6116e8a9597",
+  "text": "[decision] State the outcome, primary clause, DTI and LTV, and the what-if in the first paragraph before any reasoning.",
+  "carried": false
+ }
+]
